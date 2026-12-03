@@ -1,0 +1,31 @@
+                               
+
+.admissions-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: #827a75;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.admissions-breadcrumb a:hover,
+.admissions-breadcrumb strong {
+  color: var(--ad-red);
+}
+
+.admissions-breadcrumb strong {
+  font-weight: 800;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+  border: 1px solid var(--ad-line);
+  border-right: 0;
+  border-color: #ded7d2;
+}

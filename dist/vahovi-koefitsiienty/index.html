@@ -1,0 +1,225 @@
+<!doctype html>
+
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Вагові коефіцієнти 2026</title>
+    <meta
+      content="Коефіцієнти конкурсних предметів і вступних випробувань з Правил прийому 2026."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="../js/main.js?v=20260716-4" type="module"></script>
+    <link href="../css/main.css" rel="stylesheet" />
+    <link href="../css/pages/coefficients-calculator.css?v=coefficients-directory-clean-20260715" rel="stylesheet" />
+    <link href="../css/components/route-normalization.css?v=pagination-modern-20260715" rel="stylesheet" />
+    <link href="../css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="../css/components/data-system.css" rel="stylesheet" />
+      <link href="../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+    <link href="../css/components/shared-ui-contract.css?v=20260716-reset-visibility-1" rel="stylesheet" />
+    <link href="../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+    <link href="../css/components/registry-blocks.css?v=20260716-3" rel="stylesheet" />
+</head>
+  <body class="coefficients-page admissions-layout site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section
+        aria-labelledby="page-title"
+        class="coefficients-hero page-hero site-page-hero"
+        id="top"
+      >
+        <div class="container faq-standard-shell site-hero-shell">
+          <span class="page-kicker">Калькулятор вступника</span>
+          <h1 class="page-title" id="page-title">Вагові коефіцієнти</h1>
+          <p>
+            Дізнайтеся, як працюють вагові коефіцієнти, перегляньте додатки до Правил прийому та
+            розрахуйте орієнтовний зважений бал для участі в конкурсі.
+          </p>
+        </div>
+      </section>
+      <section class="faq-main-section site-page-main" id="main">
+        <div class="container content-layout faq-standard-layout inner site-layout">
+          <applicant-sidebar></applicant-sidebar>
+          <article class="content-card article-content site-content-column">
+            <section class="coefficient-page">
+              <section
+                aria-labelledby="coefficient-intro-title"
+                class="coefficient-intro unified-info-block site-info-block primary-info-block"
+              >
+                <div class="unified-info-head site-info-head">
+                  <span aria-hidden="true" class="unified-info-icon"
+                    ><i class="fa-solid fa-percent"></i></span
+                  ><span class="rz-kicker">Як це працює</span>
+                  <h2 id="coefficient-intro-title">Як працюють вагові коефіцієнти</h2>
+                </div>
+                <div class="coefficient-intro-body">
+                  <p>
+                    Коефіцієнт показує, яку частку має конкретний конкурсний предмет або вступне
+                    випробування у підсумковому конкурсному балі. Чим більший коефіцієнт, тим
+                    сильніше цей результат впливає на розрахунок.
+                  </p>
+                  <div aria-hidden="true" class="coefficient-balance-visual">
+                    <div class="balance-side balance-side-strong">
+                      <strong>Більший коефіцієнт</strong
+                      ><span>сильніший вплив предмета на результат</span>
+                    </div>
+                    <div class="balance-pill balance-pill-main">0,50</div>
+                    <div class="balance-line"><span></span></div>
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <div class="balance-line"><span></span></div>
+                    <div class="balance-pill">0,10</div>
+                    <div class="balance-side">
+                      <strong>Менший коефіцієнт</strong
+                      ><span>менший вплив предмета на результат</span>
+                    </div>
+                  </div>
+                  <div aria-label="Огляд даних" class="coefficient-stat-grid">
+                    <article class="coefficient-stat">
+                      <strong>444</strong><span>освітніх програм у довіднику</span>
+                    </article>
+                    <article class="coefficient-stat">
+                      <strong>266</strong><span>груп бакалаврату</span>
+                    </article>
+                    <article class="coefficient-stat">
+                      <strong>178</strong><span>груп магістратури</span>
+                    </article>
+                  </div>
+                </div>
+              </section>
+              <section
+                aria-labelledby="coefficient-calculator-title"
+                class="coefficient-calculator site-info-block secondary-info-block"
+                data-coefficient-calculator=""
+                data-coefficient-source="../data/coefficient-data.json"
+              >
+                <h2 id="coefficient-calculator-title">Калькулятор зваженого бала</h2>
+                <p>
+                  Оберіть рівень і програму, введіть результати тільки за тими предметами або
+                  випробуваннями, які складаєте. Калькулятор рахує орієнтовний нормалізований
+                  зважений бал за введеними значеннями.
+                </p>
+                <div class="coefficient-controls">
+                  <label class="coefficient-field">
+                    <span>Рівень</span>
+                    <select data-coefficient-level="">
+                      <option value="bachelor">Бакалавр</option>
+                      <option value="master">Магістр</option>
+                    </select>
+                  </label>
+                  <label class="coefficient-field">
+                    <span>Програма</span>
+                    <select data-coefficient-program=""></select>
+                  </label>
+                </div>
+                <div class="coefficient-fields" data-coefficient-fields="">
+                  <p>Поля для балів з’являться після вибору програми.</p>
+                </div>
+                <div aria-live="polite" class="coefficient-result" data-coefficient-result="">
+                  <span>Введіть бали, щоб побачити розрахунок.</span>
+                </div>
+              </section>
+              <section
+                aria-labelledby="coefficient-directory-title"
+                class="coefficient-directory coefficient-directory-rebuilt"
+                data-coefficient-directory=""
+                data-programs-source="../data/home-programs.json"
+                data-rules-pdf="../assets/document/649f1149daef_rules.pdf"
+                data-source="../data/coefficient-data.json"
+              >
+                <div class="coeff-directory-shell">
+                  <div
+                    aria-label="Пошук у довіднику коефіцієнтів"
+                    class="coeff-directory-toolbar"
+                    role="search"
+                  >
+                    <div class="ui-filter-heading">
+                      <h2 id="coefficient-directory-title">Довідник коефіцієнтів</h2>
+                    </div>
+                    <label class="coeff-directory-field">
+                      <span>Пошук</span>
+                      <span class="coeff-directory-control coeff-directory-control-search">
+                        <input
+                          aria-label="Назва, код, спеціальність або предмет"
+                          data-coeff-search=""
+                          placeholder="Назва, код, спеціальність, предмет"
+                          type="search"
+                        />
+                        <i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i>
+                      </span>
+                    </label>
+                    <label class="coeff-directory-field">
+                      <span>Рівень</span>
+                      <span class="coeff-directory-control">
+                        <select aria-label="Рівень вступу" data-coeff-level="">
+                          <option value="all">Усі рівні</option>
+                          <option value="bachelor">Бакалавр</option>
+                          <option value="master">Магістр</option>
+                        </select>
+                      </span>
+                    </label>
+                    <label class="coeff-directory-field">
+                      <span>Підрозділ</span>
+                      <span class="coeff-directory-control">
+                        <select aria-label="Підрозділ" data-coeff-unit="">
+                          <option value="all">Усі підрозділи</option>
+                        </select>
+                      </span>
+                    </label>
+                    <label class="coeff-directory-field">
+                      <span>Складова</span>
+                      <span class="coeff-directory-control">
+                        <select aria-label="Складова конкурсного бала" data-coeff-exam="">
+                          <option value="all">Усі складові</option>
+                        </select>
+                      </span>
+                    </label>
+                    <label class="coeff-directory-field">
+                      <span>Сортування</span>
+                      <span class="coeff-directory-control">
+                        <select aria-label="Сортування" data-coeff-sort="">
+                          <option value="faculty">За підрозділами</option>
+                          <option value="catalog">За порядком у додатку</option>
+                          <option value="title">За назвою програми</option>
+                          <option value="coefficient">За найбільшим коефіцієнтом</option>
+                        </select>
+                      </span>
+                    </label>
+                    <div class="coeff-directory-tools">
+                      <button class="coeff-directory-reset" data-coeff-reset="" type="button">
+                        <span>Скинути фільтри</span
+                        ><i aria-hidden="true" class="fa-solid fa-rotate-right"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="coeff-directory-panel">
+                    <div class="coeff-directory-list" data-coeff-list="">
+                      <div class="coeff-directory-loading">
+                        Завантажуємо повний довідник коефіцієнтів…
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button aria-label="Повернутися нагору" data-icon="↑" id="btt" type="button">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script defer src="../js/pages/coefficient-directory.js"></script>
+  </body>
+</html>

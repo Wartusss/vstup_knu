@@ -1,0 +1,91 @@
+                        
+
+.site-shell :is(.btn-cab, .form-notice a, .phone-link) {
+  border-width: 2px !important;
+}
+
+.site-shell :is(.btn-cab, .form-notice a, .phone-link) {
+  border-style: solid !important;
+  background-clip: padding-box !important;
+  outline: 0 !important;
+}
+
+.article-content .btn-primary {
+  background: #8e1116 !important;
+  border-color: #8e1116 !important;
+  color: #fff !important;
+  min-width: max-content;
+  white-space: nowrap;
+}
+
+.open-days-page .content-card.article-content {
+  padding: clamp(16px, 2vw, 22px) !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+}
+
+.open-days-page .open-days-list {
+  display: grid !important;
+  gap: 14px !important;
+}
+
+.oly2-winner-list {
+  display: grid;
+  gap: 18px;
+}
+
+.oly2-winner-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.oly2-winner-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.oly2-winner-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.oly2-winner-badges span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: #5c524f;
+  font-size: 12px;
+  font-weight: 900;
+  box-shadow: inset 0 0 0 1px rgba(42, 32, 30, 0.11);
+}
+
+.oly2-winner-title {
+  align-items: center !important;
+}
+
+@media (max-width: 420px) {
+  .article-content .btn-primary {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 820px) {
+  .oly2-results-head,
+  .oly2-winner-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .oly2-winner-badges {
+    justify-content: flex-start;
+  }
+}

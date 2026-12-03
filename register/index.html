@@ -1,0 +1,248 @@
+<!doctype html>
+
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Реєстрація облікового запису</title>
+    <meta
+      content="Створення особистого кабінету вступника з логічною структурою даних і підказками."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="../js/main.js?v=20260716-4" type="module"></script>
+    <link href="../css/main.css" rel="stylesheet" />
+    <link href="../css/components/route-normalization.css?v=pagination-modern-20260715" rel="stylesheet" />
+    <link href="../css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="../css/components/data-system.css" rel="stylesheet" />
+      <link href="../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+      <link href="../css/pages/account.css?v=20260716-auth-2" rel="stylesheet" />
+    <link href="../css/components/shared-ui-contract.css?v=20260716-reset-visibility-1" rel="stylesheet" />
+    <link href="../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+</head>
+  <body class="auth-page account-register-page admissions-layout site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section aria-labelledby="page-title" class="page-hero site-page-hero" id="top">
+        <div class="container faq-standard-shell site-hero-shell">
+          <h1 class="page-title" id="page-title">Реєстрація облікового запису</h1>
+          <p>Створення особистого кабінету вступника з логічною структурою даних і підказками.</p>
+        </div>
+      </section>
+      <section class="faq-main-section site-page-main" id="main">
+        <div class="container content-layout faq-standard-layout inner site-layout">
+          <applicant-sidebar></applicant-sidebar>
+          <article class="account-auth-shell content-card article-content site-content-column">
+            <section
+              class="account-lead-card unified-info-block unified-info-lead site-info-block primary-info-block"
+            >
+              <div class="unified-info-head site-info-head">
+                <span aria-hidden="true" class="unified-info-icon"
+                  ><i class="fa-solid fa-user-plus"></i></span
+                ><span class="account-eyebrow rz-kicker">Старт роботи</span>
+                <h2>Створіть обліковий запис вступника без зайвих кроків</h2>
+              </div>
+              <div class="site-info-description">
+                <p>
+                  Реєстрація поділена на логічні блоки: контактні дані, реквізити доступу та
+                  підтвердження правил користування. Така структура зменшує помилки під час введення
+                  й одразу пояснює, для чого потрібні дані.
+                </p>
+              </div>
+              <section class="account-status-card">
+                <div class="account-status-item">
+                  <span class="account-status-icon"
+                    ><i class="fa-solid fa-envelope-circle-check"></i
+                  ></span>
+                  <div>
+                    <span class="account-status-label">Email</span
+                    ><strong>Використовується для підтвердження та відновлення</strong>
+                  </div>
+                </div>
+                <div class="account-status-item">
+                  <span class="account-status-icon"><i class="fa-solid fa-mobile-screen"></i></span>
+                  <div>
+                    <span class="account-status-label">Телефон</span
+                    ><strong>Потрібен для оперативного зв’язку</strong>
+                  </div>
+                </div>
+              </section>
+            </section>
+            <div class="account-workspace">
+              <div class="account-main-stack">
+                <section aria-labelledby="register-form-title" class="account-form-card">
+                  <div class="account-form-card__head">
+                    <div>
+                      <span class="account-eyebrow">Реєстрація</span>
+                      <h2 id="register-form-title">Дані облікового запису</h2>
+                      <p>
+                        Заповніть поля українською мовою. Email має бути активним: на нього
+                        надходитимуть службові повідомлення.
+                      </p>
+                    </div>
+                  </div>
+                  <form
+                    action="#"
+                    class="account-form account-form--two"
+                    method="post"
+                    novalidate=""
+                  >
+                    <div class="account-field">
+                      <label for="surname">Прізвище</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-address-card"></i
+                        ><input
+                          autocomplete="family-name"
+                          id="surname"
+                          name="surname"
+                          placeholder="Шевченко"
+                          required=""
+                          type="text"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="name">Ім’я</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-user"></i
+                        ><input
+                          autocomplete="given-name"
+                          id="name"
+                          name="name"
+                          placeholder="Тарас"
+                          required=""
+                          type="text"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="email">Email <small>для підтвердження</small></label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-envelope"></i
+                        ><input
+                          autocomplete="email"
+                          id="email"
+                          name="email"
+                          placeholder="name@example.com"
+                          required=""
+                          type="email"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="phone">Телефон <small>у міжнародному форматі</small></label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-phone"></i
+                        ><input
+                          autocomplete="tel"
+                          id="phone"
+                          name="phone"
+                          placeholder="+380 XX XXX XX XX"
+                          required=""
+                          type="tel"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="login">Логін</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-at"></i
+                        ><input
+                          autocomplete="username"
+                          id="login"
+                          name="login"
+                          placeholder="abit2026"
+                          required=""
+                          type="text"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="password">Пароль</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-key"></i
+                        ><input
+                          autocomplete="new-password"
+                          id="password"
+                          name="password"
+                          placeholder="Мінімум 8 символів"
+                          required=""
+                          type="password"
+                        />
+                      </div>
+                      <div aria-hidden="true" class="account-password-meter">
+                        <span class="account-meter-track"><span></span></span
+                        ><small>Рекомендовано: літери, цифри та спецсимвол.</small>
+                      </div>
+                    </div>
+                    <div class="account-field account-field--confirm">
+                      <label for="password2">Повторіть пароль</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-key"></i
+                        ><input
+                          autocomplete="new-password"
+                          id="password2"
+                          name="password2"
+                          placeholder="Повторіть пароль"
+                          required=""
+                          type="password"
+                        />
+                      </div>
+                    </div>
+                    <label class="account-check-row"
+                      ><input id="rules" name="rules" required="" type="checkbox" />
+                      <span
+                        >Підтверджую, що ознайомився/ознайомилася з
+                        <a href="../rules/index.html">правилами прийому</a> та погоджуюся на обробку
+                        персональних даних у межах вступної кампанії.</span
+                      ></label
+                    >
+                    <div class="account-actions site-action-group">
+                      <button class="account-btn-primary site-action-button" type="submit">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Зареєструватися</button
+                      ><a class="account-btn-secondary site-action-button" href="../vkhid/index.html"
+                        ><i class="fa-solid fa-arrow-right-to-bracket"></i> Уже маю кабінет</a
+                      >
+                    </div>
+                  </form>
+                </section>
+              </div>
+              <section class="account-side-stack">
+                <section
+                  class="account-aside-card unified-info-block unified-info-compact site-info-block secondary-info-block"
+                >
+                  <div class="account-aside-head unified-info-head site-info-head">
+                    <span aria-hidden="true" class="unified-info-icon"
+                      ><i class="fa-solid fa-triangle-exclamation"></i></span
+                    ><span class="rz-kicker">Підказка</span>
+                    <h3>Як уникнути помилок</h3>
+                  </div>
+                  <ul class="account-checklist">
+                    <li>Не використовуйте чужий email або телефон.</li>
+                    <li>Перевірте транслітерацію та написання ПІБ.</li>
+                    <li>Збережіть логін у безпечному місці.</li>
+                  </ul>
+                </section>
+              </section>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button aria-label="Повернутися нагору" data-icon="↑" id="btt" type="button">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </body>
+</html>

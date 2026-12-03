@@ -1,0 +1,594 @@
+                                              
+
+body.faq-registry-page {
+  --faq-red: var(--data-accent, #e01b24);
+  --faq-red-dark: var(--data-accent-dark, #b70f17);
+  --faq-ink: #17181b;
+  --faq-text: #50555e;
+  --faq-muted: #828996;
+  --faq-line: #e6e8ec;
+  --faq-head: #f7f7f9;
+  background: #fbfbfc;
+}
+
+body.faq-registry-page .faq-pagehead {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body.faq-registry-page .faq-kicker {
+  display: none;
+}
+
+body.faq-registry-page .faq-title-block h1 {
+  max-width: 920px;
+  margin: 0;
+  color: var(--faq-ink);
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+body.faq-registry-page .faq-title-block p {
+  max-width: 900px;
+  margin: 15px 0 0;
+  color: #625f60;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+body.faq-registry-page .faq-main {
+  display: grid;
+  min-width: 0;
+  gap: 0;
+}
+
+                 
+body.faq-registry-page .faq-filterbar {
+  --ui-filter-cols: 4;
+}
+
+body.faq-registry-page .faq-filterbar .faq-search-field {
+  position: relative;
+}
+
+body.faq-registry-page .faq-filterbar .faq-search-field > i {
+  top: auto !important;
+  bottom: 15px;
+  left: 9px !important;
+  transform: none !important;
+}
+
+body.faq-registry-page .faq-reset > i {
+  order: 0;
+}
+
+body.faq-registry-page .faq-reset > span {
+  order: 1;
+}
+
+                                                                               
+body.faq-registry-page .faq-results {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+body.faq-registry-page .faq-results-head {
+  display: none;
+}
+
+body.faq-registry-page .faq-results > .site-info-description {
+  margin: 0 0 20px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+}
+
+body.faq-registry-page .faq-result-count {
+  margin: 0;
+  color: #303238;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+body.faq-registry-page .faq-list {
+  display: grid;
+  min-width: 0;
+  gap: 24px;
+}
+
+body.faq-registry-page .faq-group {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--faq-line);
+  border-radius: var(--data-radius, 11px);
+  background: #fff;
+  box-shadow: var(--data-shadow-soft, 0 6px 20px rgba(26, 31, 41, 0.055));
+}
+
+body.faq-registry-page .faq-group[hidden],
+body.faq-registry-page .faq-row[hidden] {
+  display: none !important;
+}
+
+body.faq-registry-page .faq-group-title {
+  display: flex;
+  min-height: 73px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px 27px;
+  border-bottom: 1px solid var(--faq-line);
+  background: #fff;
+}
+
+body.faq-registry-page .faq-group-title span {
+  color: var(--faq-ink);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.018em;
+  line-height: 1.2;
+}
+
+body.faq-registry-page .faq-group-title strong {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 17px;
+  border: 1px solid rgba(224, 27, 36, 0.22);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--faq-red);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+body.faq-registry-page .faq-group-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(280px, 1fr);
+  min-height: 49px;
+  align-items: center;
+  padding-left: 72px;
+  border-bottom: 1px solid var(--faq-line);
+  background: var(--faq-head);
+}
+
+body.faq-registry-page .faq-group-head > span {
+  display: flex;
+  min-height: 49px;
+  align-items: center;
+  padding: 0 24px;
+  color: #757d8b;
+  font-size: 10.5px;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+body.faq-registry-page .faq-group-rows {
+  min-width: 0;
+}
+
+body.faq-registry-page .faq-row {
+  position: relative;
+  display: block;
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: #fff;
+}
+
+body.faq-registry-page .faq-row:last-child {
+  border-bottom: 0;
+}
+
+body.faq-registry-page .faq-row::before {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background: transparent;
+  content: '';
+  transition: background-color 0.16s ease;
+}
+
+body.faq-registry-page .faq-row:hover,
+body.faq-registry-page .faq-row[open] {
+  background: #fffafa;
+}
+
+body.faq-registry-page .faq-row[open]::before {
+  background: var(--faq-red);
+}
+
+body.faq-registry-page .faq-row-summary {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1.28fr) minmax(280px, 1fr);
+  min-height: 126px;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+  list-style: none;
+  outline: 0;
+}
+
+body.faq-registry-page .faq-row-summary::-webkit-details-marker {
+  display: none;
+}
+
+body.faq-registry-page .faq-row-summary:focus-visible {
+  box-shadow: inset 0 0 0 2px rgba(224, 27, 36, 0.28);
+}
+
+body.faq-registry-page .faq-toggle-mark {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 33px;
+  color: var(--faq-red);
+}
+
+body.faq-registry-page .faq-toggle-mark i {
+  font-size: 14px;
+  transition: transform 0.18s ease;
+}
+
+body.faq-registry-page .faq-row[open] .faq-toggle-mark i {
+  transform: rotate(180deg);
+}
+
+body.faq-registry-page .faq-main-cell,
+body.faq-registry-page .faq-preview-cell {
+  display: flex;
+  min-width: 0;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px;
+  border-right: 1px solid var(--faq-line);
+}
+
+body.faq-registry-page .faq-preview-cell {
+  border-right: 0;
+  color: #686e78;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+body.faq-registry-page .faq-question-title {
+  color: var(--faq-ink);
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.35;
+  transition: color 0.16s ease;
+}
+
+body.faq-registry-page .faq-row:hover .faq-question-title,
+body.faq-registry-page .faq-row[open] .faq-question-title {
+  color: #121316;
+}
+
+body.faq-registry-page .faq-question-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+
+body.faq-registry-page .faq-question-meta > span {
+  display: inline-flex;
+  min-height: 27px;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #f1f2f4;
+  color: #6e747e;
+  font-size: 10.5px;
+  font-weight: 650;
+  line-height: 1;
+}
+
+body.faq-registry-page .faq-row-hint {
+  margin-top: 10px;
+  color: var(--faq-red);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+body.faq-registry-page .faq-answer-panel {
+  border-top: 1px solid var(--faq-line);
+  background: #fff;
+}
+
+body.faq-registry-page .faq-answer-content {
+  max-width: 940px;
+  padding: 27px 48px 31px 96px;
+  color: #565c66;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+body.faq-registry-page .faq-answer-content p {
+  margin: 0 0 16px;
+}
+
+body.faq-registry-page .faq-answer-content p:last-child {
+  margin-bottom: 0;
+}
+
+body.faq-registry-page .faq-answer-content strong {
+  color: #26292f;
+  font-weight: 750;
+}
+
+body.faq-registry-page .faq-answer-content a {
+  color: var(--faq-red);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+body.faq-registry-page .faq-answer-content a:hover,
+body.faq-registry-page .faq-answer-content a:focus-visible {
+  color: var(--faq-red-dark);
+}
+
+body.faq-registry-page .faq-answer-list {
+  margin: 14px 0 18px;
+  padding-left: 20px;
+}
+
+body.faq-registry-page .faq-answer-list li {
+  margin: 8px 0;
+}
+
+body.faq-registry-page .faq-answer-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 24px !important;
+  padding-top: 18px;
+  border-top: 1px solid var(--faq-line);
+}
+
+body.faq-registry-page .faq-answer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid currentColor;
+  text-decoration: none !important;
+}
+
+body.faq-registry-page .faq-answer-link::after {
+  content: '→';
+  font-size: 17px;
+  line-height: 1;
+}
+
+@media (max-width: 980px) {
+  body.faq-registry-page .faq-group-head,
+  body.faq-registry-page .faq-row-summary {
+    grid-template-columns: 62px minmax(0, 1.15fr) minmax(235px, 0.85fr);
+  }
+
+  body.faq-registry-page .faq-group-head {
+    padding-left: 62px;
+  }
+}
+
+@media (max-width: 760px) {
+  body.faq-registry-page .faq-group-head {
+    display: none;
+  }
+
+  body.faq-registry-page .faq-row-summary {
+    grid-template-columns: 52px minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  body.faq-registry-page .faq-toggle-mark {
+    padding-top: 25px;
+  }
+
+  body.faq-registry-page .faq-main-cell {
+    min-height: 104px;
+    padding: 20px 18px;
+    border-right: 0;
+  }
+
+  body.faq-registry-page .faq-preview-cell {
+    grid-column: 2;
+    padding: 0 18px 20px;
+    border-right: 0;
+  }
+
+  body.faq-registry-page .faq-answer-content {
+    padding: 24px 22px 28px 70px;
+  }
+}
+
+@media (max-width: 560px) {
+  body.faq-registry-page .faq-group-title {
+    min-height: 64px;
+    padding: 14px 18px;
+  }
+
+  body.faq-registry-page .faq-group-title span {
+    font-size: 16px;
+  }
+
+  body.faq-registry-page .faq-group-title strong {
+    min-height: 30px;
+    padding-inline: 12px;
+    font-size: 10px;
+  }
+
+  body.faq-registry-page .faq-row-summary {
+    grid-template-columns: 42px minmax(0, 1fr);
+  }
+
+  body.faq-registry-page .faq-toggle-mark {
+    padding-top: 23px;
+  }
+
+  body.faq-registry-page .faq-main-cell {
+    padding: 18px 14px;
+  }
+
+  body.faq-registry-page .faq-preview-cell {
+    grid-column: 1 / -1;
+    padding: 0 18px 18px 42px;
+  }
+
+  body.faq-registry-page .faq-answer-content {
+    padding: 22px 18px 26px 42px;
+  }
+}
+
+                                                                                                                         
+html body.faq-registry-page main#content .faq-support.site-info-block.primary-info-block {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 0 30px !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links.site-action-group {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 28px 28px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button {
+  position: relative !important;
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 64px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #2d292b !important;
+  box-shadow: none !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 13.5px !important;
+  font-weight: 850 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.02em !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  transform: none !important;
+  transition: color 0.18s ease, background-color 0.18s ease !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button::after {
+  content: '' !important;
+  position: absolute !important;
+  right: 18px !important;
+  bottom: 0 !important;
+  left: 18px !important;
+  height: 2px !important;
+  background: var(--faq-red) !important;
+  transform: scaleX(0) !important;
+  transform-origin: left center !important;
+  transition: transform 0.22s ease !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button i {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  color: var(--faq-red) !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  transform: none !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button span {
+  min-width: 0 !important;
+  color: inherit !important;
+  white-space: nowrap !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button:hover,
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button:focus-visible {
+  border-color: transparent !important;
+  background: transparent !important;
+  color: var(--faq-red-dark) !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+  text-decoration: none !important;
+  transform: none !important;
+}
+
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button:hover::after,
+html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button:focus-visible::after {
+  transform: scaleX(1) !important;
+}
+
+@media (max-width: 760px) {
+  html body.faq-registry-page main#content .faq-support .faq-support-links.site-action-group {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body.faq-registry-page main#content .faq-support .faq-support-links > .site-action-button {
+    width: 100% !important;
+    min-height: 60px !important;
+    justify-content: flex-start !important;
+  }
+
+}
+
+@media (max-width: 560px) {
+  html body.faq-registry-page main#content .faq-support.site-info-block.primary-info-block {
+    margin: 0 0 24px !important;
+  }
+
+  html body.faq-registry-page main#content .faq-support .faq-support-links.site-action-group {
+    margin: 0 18px 18px !important;
+  }
+}
+
+                                                                                     
+html body.faq-registry-page main#content
+  .faq-support.site-info-block.primary-info-block
+  > .site-info-description {
+  border-bottom: 0 !important;
+}

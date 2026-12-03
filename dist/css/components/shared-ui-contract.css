@@ -1,0 +1,1599 @@
+body.site-shell #hdr .brand-crest,
+body.site-shell #hdr .brand-crest img.knu-logo-img,
+body.site-shell #hdr .site-brand img.knu-logo-img {
+width: 66px !important;
+  height: 66px !important;
+  min-width: 66px !important;
+  max-width: 66px !important;
+}
+
+body.site-shell #hdr .brand-crest img.knu-logo-img,
+body.site-shell #hdr .site-brand img.knu-logo-img,
+body.site-shell #footer .ft-logo-ico img.knu-logo-img {
+display: block !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.site-shell #footer .ft-logo-ico,
+body.site-shell #footer .ft-logo-ico img.knu-logo-img {
+width: 62px !important;
+  height: 62px !important;
+  min-width: 62px !important;
+  max-width: 62px !important;
+  border-radius: 50% !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu {
+width: 326px !important;
+  max-width: min(326px, calc(100vw - 32px)) !important;
+  padding: 8px !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 3px !important;
+  border: 1px solid rgba(118, 9, 16, 0.12) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: 0 18px 44px rgba(37, 18, 20, 0.18) !important;
+}
+
+body.site-shell #hdr .dd-menu-label {
+display: none !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu a,
+body.site-shell #hdr .hdr-nav .dd-menu a.is-current,
+body.site-shell #hdr .hdr-nav .dd-menu a[aria-current="page"],
+body.site-shell #hdr .hdr-nav .dd-menu a[aria-current="location"] {
+min-height: 52px !important;
+  padding: 10px 11px !important;
+  display: grid !important;
+  grid-template-columns: 28px minmax(0, 1fr) 14px !important;
+  align-items: center !important;
+  gap: 10px !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  color: #252129 !important;
+  background: transparent !important;
+  transform: none !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu a::before,
+body.site-shell #hdr .hdr-nav .dd-menu a::after {
+content: none !important;
+  display: none !important;
+}
+
+body.site-shell #hdr .dd-menu-icon {
+width: 28px !important;
+  height: 28px !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  color: #760910 !important;
+  font-size: 14px !important;
+}
+
+body.site-shell #hdr .dd-menu-icon i {
+font-size: 14px !important;
+}
+
+body.site-shell #hdr .dd-menu-copy,
+body.site-shell #hdr .dd-menu-copy strong {
+min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1.25 !important;
+}
+
+body.site-shell #hdr .dd-menu-copy small {
+display: none !important;
+}
+
+body.site-shell #hdr .dd-menu-arrow {
+display: block !important;
+  color: #760910 !important;
+  font-size: 10px !important;
+  opacity: 0.72 !important;
+  transition: transform 180ms ease, opacity 180ms ease !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu a.is-current,
+body.site-shell #hdr .hdr-nav .dd-menu a[aria-current="page"],
+body.site-shell #hdr .hdr-nav .dd-menu a[aria-current="location"],
+body.home-page.site-shell #hdr .hdr-nav .dd-menu a:first-child {
+color: #760910 !important;
+  background: rgba(118, 9, 16, 0.085) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+body.site-shell #hdr .hdr-nav .dd-menu a:hover,
+body.site-shell #hdr .hdr-nav .dd-menu a:focus-visible {
+color: #760910 !important;
+    background: rgba(118, 9, 16, 0.085) !important;
+    transform: none !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu a:hover .dd-menu-copy,
+body.site-shell #hdr .hdr-nav .dd-menu a:focus-visible .dd-menu-copy,
+body.site-shell #hdr .hdr-nav .dd-menu a:hover .dd-menu-icon,
+body.site-shell #hdr .hdr-nav .dd-menu a:focus-visible .dd-menu-icon {
+transform: none !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu a:hover .dd-menu-arrow,
+body.site-shell #hdr .hdr-nav .dd-menu a:focus-visible .dd-menu-arrow {
+opacity: 1 !important;
+    transform: translateX(2px) !important;
+}
+}
+
+html body.site-shell main#content :is(
+  .news-source-pagination,
+  .ui-pagination,
+  .pagination,
+  .docs-pagination,
+  .documents-pagination,
+  .sc-pagination,
+  .meeting-source-pagination,
+  .generated-pagination-controls
+).visual-pagination {
+box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 64px !important;
+  margin: 14px 0 0 !important;
+  padding: 10px 0 14px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+html body.site-shell main#content .visual-pagination .visual-pagination-pages,
+html body.site-shell main#content .visual-pagination > .news-source-pages {
+box-sizing: border-box !important;
+  width: min(100%, 920px) !important;
+  min-height: 44px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: clamp(6px, 1vw, 12px) !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+html body.site-shell main#content .visual-pagination :where(button, a, span, label, form, input)::before,
+html body.site-shell main#content .visual-pagination :where(button, a, span, label, form, input)::after {
+box-sizing: border-box !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page,
+html body.site-shell main#content .visual-pagination .pagination-number {
+position: relative !important;
+  box-sizing: border-box !important;
+  width: 38px !important;
+  min-width: 38px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  color: #211f23 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  font: 700 15px/1 "Montserrat", sans-serif !important;
+  text-decoration: none !important;
+  transform: none !important;
+  transition: color 120ms ease, background-color 120ms ease, border-color 120ms ease !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-number::before,
+html body.site-shell main#content .visual-pagination .pagination-number::after,
+html body.site-shell main#content .visual-pagination .news-source-page:not(.is-current)::before,
+html body.site-shell main#content .visual-pagination .news-source-page:not(.is-current)::after {
+content: none !important;
+  display: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-current,
+html body.site-shell main#content .visual-pagination .news-source-page[aria-current="page"],
+html body.site-shell main#content .visual-pagination .pagination-number.is-current,
+html body.site-shell main#content .visual-pagination .pagination-number[aria-current="page"] {
+color: #fff !important;
+  background: #b70712 !important;
+  box-shadow: 0 4px 10px rgba(183, 7, 18, 0.18) !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-current::after,
+html body.site-shell main#content .visual-pagination .news-source-page[aria-current="page"]::after,
+html body.site-shell main#content .visual-pagination .pagination-number.is-current::after,
+html body.site-shell main#content .visual-pagination .pagination-number[aria-current="page"]::after {
+content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 50% !important;
+  bottom: -9px !important;
+  width: 26px !important;
+  height: 3px !important;
+  border-radius: 999px !important;
+  background: #b70712 !important;
+  transform: translateX(-50%) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+) {
+position: relative !important;
+  box-sizing: border-box !important;
+  width: 42px !important;
+  min-width: 42px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  border: 1px solid #ddd5d1 !important;
+  border-radius: 9px !important;
+  background: #fff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: border-color 120ms ease, box-shadow 120ms ease !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+) > input {
+box-sizing: border-box !important;
+  width: 40px !important;
+  min-width: 0 !important;
+  height: 36px !important;
+  min-height: 36px !important;
+  margin: 0 !important;
+  padding: 0 3px !important;
+  display: block !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  outline: 0 !important;
+  color: #211f23 !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  font: 700 14px/36px "Montserrat", sans-serif !important;
+  text-align: center !important;
+  appearance: textfield !important;
+  -moz-appearance: textfield !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+) > input::placeholder {
+color: #5e5754 !important;
+  opacity: 1 !important;
+  letter-spacing: 0.03em !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+) > input::-webkit-inner-spin-button,
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+) > input::-webkit-outer-spin-button {
+margin: 0 !important;
+  appearance: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+):focus-within {
+border-color: #b70712 !important;
+  box-shadow: 0 0 0 3px rgba(183, 7, 18, 0.1) !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-ellipsis {
+box-sizing: border-box !important;
+  width: 42px !important;
+  min-width: 42px !important;
+  height: 38px !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  border: 1px solid #ddd5d1 !important;
+  border-radius: 9px !important;
+  color: #5e5754 !important;
+  background: #fff !important;
+  font: 700 15px/1 "Montserrat", sans-serif !important;
+  letter-spacing: 0.03em !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-side,
+html body.site-shell main#content .visual-pagination .pagination-prev,
+html body.site-shell main#content .visual-pagination .pagination-next {
+box-sizing: border-box !important;
+  width: auto !important;
+  min-width: 112px !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  color: #2b292d !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  font: 700 14px/1.2 "Montserrat", sans-serif !important;
+  white-space: nowrap !important;
+  transform: none !important;
+  transition: color 120ms ease !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-arrow {
+box-sizing: border-box !important;
+  width: 40px !important;
+  min-width: 40px !important;
+  height: 40px !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  border: 1px solid rgba(30, 24, 27, 0.08) !important;
+  border-radius: 50% !important;
+  color: #19171a !important;
+  background: #fff !important;
+  background-image: none !important;
+  box-shadow: 0 3px 10px rgba(42, 33, 37, 0.1) !important;
+  font-size: 14px !important;
+  transform: none !important;
+  transition: color 120ms ease, border-color 120ms ease, background-color 120ms ease !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-arrow i {
+margin: 0 !important;
+  font-size: 14px !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page:focus-visible,
+html body.site-shell main#content .visual-pagination .pagination-number:focus-visible {
+outline: 0 !important;
+  box-shadow: 0 0 0 3px rgba(183, 7, 18, 0.11) !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page:disabled,
+html body.site-shell main#content .visual-pagination .news-source-page[aria-disabled="true"] {
+opacity: 0.34 !important;
+  cursor: default !important;
+  pointer-events: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side:disabled,
+  button.news-source-page.is-side[aria-disabled="true"],
+  button.news-source-page.is-side.is-disabled,
+  a.news-source-page.is-side[aria-disabled="true"],
+  a.news-source-page.is-side.is-disabled,
+  .pagination-prev:disabled,
+  .pagination-prev[aria-disabled="true"],
+  .pagination-prev.is-disabled,
+  .pagination-next:disabled,
+  .pagination-next[aria-disabled="true"],
+  .pagination-next.is-disabled
+) {
+opacity: 1 !important;
+  color: #9b9794 !important;
+  cursor: default !important;
+  pointer-events: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side:disabled,
+  button.news-source-page.is-side[aria-disabled="true"],
+  button.news-source-page.is-side.is-disabled,
+  a.news-source-page.is-side[aria-disabled="true"],
+  a.news-source-page.is-side.is-disabled,
+  .pagination-prev:disabled,
+  .pagination-prev[aria-disabled="true"],
+  .pagination-prev.is-disabled,
+  .pagination-next:disabled,
+  .pagination-next[aria-disabled="true"],
+  .pagination-next.is-disabled
+) > .pagination-label {
+color: #9b9794 !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side:disabled,
+  button.news-source-page.is-side[aria-disabled="true"],
+  button.news-source-page.is-side.is-disabled,
+  a.news-source-page.is-side[aria-disabled="true"],
+  a.news-source-page.is-side.is-disabled,
+  .pagination-prev:disabled,
+  .pagination-prev[aria-disabled="true"],
+  .pagination-prev.is-disabled,
+  .pagination-next:disabled,
+  .pagination-next[aria-disabled="true"],
+  .pagination-next.is-disabled
+) > .pagination-arrow {
+color: #9b9794 !important;
+  border-color: #d9d3cf !important;
+  background: #f3f1ef !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side:disabled,
+  button.news-source-page.is-side[aria-disabled="true"],
+  button.news-source-page.is-side.is-disabled,
+  a.news-source-page.is-side[aria-disabled="true"],
+  a.news-source-page.is-side.is-disabled,
+  .pagination-prev:disabled,
+  .pagination-prev[aria-disabled="true"],
+  .pagination-prev.is-disabled,
+  .pagination-next:disabled,
+  .pagination-next[aria-disabled="true"],
+  .pagination-next.is-disabled
+) > .pagination-arrow > i {
+color: inherit !important;
+  transform: none !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html body.site-shell main#content .visual-pagination .pagination-number:hover:not(.is-current),
+html body.site-shell main#content .visual-pagination .news-source-page:not(.is-side):hover:not(.is-current) {
+color: #760910 !important;
+    background: rgba(118, 9, 16, 0.065) !important;
+    transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-side:hover,
+html body.site-shell main#content .visual-pagination .pagination-prev:hover,
+html body.site-shell main#content .visual-pagination .pagination-next:hover {
+color: #b70712 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-side:hover .pagination-arrow,
+html body.site-shell main#content .visual-pagination .pagination-prev:hover .pagination-arrow,
+html body.site-shell main#content .visual-pagination .pagination-next:hover .pagination-arrow {
+color: #b70712 !important;
+    border-color: rgba(183, 7, 18, 0.28) !important;
+    background: rgba(183, 7, 18, 0.045) !important;
+    box-shadow: 0 3px 10px rgba(42, 33, 37, 0.1) !important;
+    transform: none !important;
+}
+}
+
+@media (max-width: 820px) {
+html body.site-shell main#content .visual-pagination .visual-pagination-pages,
+html body.site-shell main#content .visual-pagination > .news-source-pages {
+gap: 6px !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page,
+html body.site-shell main#content .visual-pagination .pagination-number {
+width: 36px !important;
+    min-width: 36px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+    font-size: 14px !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-side,
+html body.site-shell main#content .visual-pagination .pagination-prev,
+html body.site-shell main#content .visual-pagination .pagination-next {
+min-width: 102px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    font-size: 13px !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-arrow {
+width: 38px !important;
+    min-width: 38px !important;
+    height: 38px !important;
+}
+}
+
+@media (max-width: 680px) {
+html body.site-shell main#content .visual-pagination {
+min-height: 56px !important;
+    padding: 8px 0 12px !important;
+}
+
+html body.site-shell main#content .visual-pagination .visual-pagination-pages,
+html body.site-shell main#content .visual-pagination > .news-source-pages {
+gap: 4px !important;
+}
+
+html body.site-shell main#content .visual-pagination .news-source-page.is-side,
+html body.site-shell main#content .visual-pagination .pagination-prev,
+html body.site-shell main#content .visual-pagination .pagination-next {
+min-width: 36px !important;
+    width: 36px !important;
+    gap: 0 !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-label {
+display: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-arrow {
+width: 36px !important;
+    min-width: 36px !important;
+    height: 36px !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    .ui-pagination-jump,
+    .news-page-jump-inline,
+    .pagination-jump-inline,
+    .docs-pagination-jump-inline,
+    .pagination-jump,
+    .pagination-ellipsis
+  ) {
+width: 38px !important;
+    min-width: 38px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    .ui-pagination-jump,
+    .news-page-jump-inline,
+    .pagination-jump-inline,
+    .docs-pagination-jump-inline,
+    .pagination-jump
+  ) > input {
+width: 36px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+    line-height: 34px !important;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+html body.site-shell main#content .visual-pagination * {
+transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+}
+}
+
+@media (max-width: 760px) {
+body.site-shell #hdr .hdr-nav .dd-menu {
+width: 100% !important;
+    max-width: none !important;
+    padding: 6px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    border-radius: 10px !important;
+    background: rgba(255, 255, 255, 0.96) !important;
+}
+
+body.site-shell #hdr .hdr-nav .dd-menu a,
+body.site-shell #hdr .hdr-nav .dd-menu a.is-current,
+body.site-shell #hdr .hdr-nav .dd-menu a[aria-current="page"],
+body.site-shell #hdr .hdr-nav .dd-menu a[aria-current="location"] {
+min-height: 48px !important;
+    padding: 9px 10px !important;
+    grid-template-columns: 26px minmax(0, 1fr) 12px !important;
+}
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump,
+  .pagination-ellipsis
+) {
+border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+):hover,
+html body.site-shell main#content .visual-pagination :is(
+  .ui-pagination-jump,
+  .news-page-jump-inline,
+  .pagination-jump-inline,
+  .docs-pagination-jump-inline,
+  .pagination-jump
+):focus-within {
+border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.news-article-page .news-detail-column {
+width: 100% !important;
+  max-width: min(100%, 980px) !important;
+  min-width: 0 !important;
+  display: grid !important;
+  gap: 24px !important;
+  align-items: start !important;
+}
+
+body.news-article-page .news-detail-column > .news-detail-toolbar.primary-info-block {
+width: 100% !important;
+  margin: 0 !important;
+}
+
+body.news-article-page .news-detail-column > .news-detail-content-card {
+width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  background: #fff !important;
+  background-image: none !important;
+}
+
+html body.news-archive-page .site-content-column > .news-modern-registry,
+html body.news-archive-page .news-registry-results,
+html body.documents-page .site-content-column > .docs-registry-shell,
+html body.documents-page .docs-results,
+html body.documents-page .docs-footer {
+background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+),
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):hover,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):focus-visible,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):active {
+border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+)::before,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+)::after,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > .pagination-label::before,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > .pagination-label::after {
+content: none !important;
+  display: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-label,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):hover .pagination-label,
+html body.site-shell main#content .visual-pagination :is(
+  .news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):focus-visible .pagination-label {
+border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html body.site-shell main#content .visual-pagination :is(
+    .news-source-page.is-side,
+    .pagination-prev,
+    .pagination-next
+  ):hover .pagination-arrow {
+transform: scale(1.04) !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-prev:hover .pagination-arrow i {
+transform: translateX(-1px) !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-next:hover .pagination-arrow i {
+transform: translateX(1px) !important;
+}
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+),
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):is(:hover, :focus, :focus-visible, :active) {
+border: 0 !important;
+  border-color: transparent !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  text-shadow: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+)::before,
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+)::after,
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > :not(.pagination-arrow)::before,
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > :not(.pagination-arrow)::after {
+content: none !important;
+  display: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > :not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):is(:hover, :focus, :focus-visible, :active) > :not(.pagination-arrow) {
+border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  text-shadow: none !important;
+  transform: none !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side,
+    a.news-source-page.is-side,
+    .pagination-prev,
+    .pagination-next
+  ):hover > .pagination-arrow {
+color: #b70712 !important;
+    border-color: rgba(183, 7, 18, 0.28) !important;
+    background: rgba(183, 7, 18, 0.045) !important;
+    box-shadow: 0 3px 10px rgba(42, 33, 37, 0.1) !important;
+    transform: scale(1.04) !important;
+}
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) {
+position: relative !important;
+  isolation: auto !important;
+  overflow: visible !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #2b292d !important;
+  transition: color 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+)::before,
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+)::after,
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > .pagination-label::before,
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > .pagination-label::after {
+content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > .pagination-label {
+position: relative !important;
+  z-index: auto !important;
+  border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: currentColor !important;
+  transition:
+    color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+) > .pagination-arrow {
+position: relative !important;
+  z-index: auto !important;
+  border-color: rgba(43, 41, 45, 0.12) !important;
+  background: #fff !important;
+  background-image: none !important;
+  box-shadow: 0 3px 10px rgba(42, 33, 37, 0.1) !important;
+  transition:
+    color 190ms ease,
+    border-color 190ms ease,
+    background-color 190ms ease,
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-arrow > i {
+transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side,
+    a.news-source-page.is-side,
+    .pagination-prev,
+    .pagination-next
+  ):not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) {
+border: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    color: #b70712 !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side.pagination-next,
+    a.news-source-page.is-side.pagination-next,
+    .pagination-next
+  ):not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-label {
+transform: translateX(-2px) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side.pagination-prev,
+    a.news-source-page.is-side.pagination-prev,
+    .pagination-prev
+  ):not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-label {
+transform: translateX(2px) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side,
+    a.news-source-page.is-side,
+    .pagination-prev,
+    .pagination-next
+  ):not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-arrow {
+color: #b70712 !important;
+    border-color: rgba(183, 7, 18, 0.34) !important;
+    background: #fff3f4 !important;
+    box-shadow: 0 7px 18px rgba(72, 29, 34, 0.14) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side.pagination-next,
+    a.news-source-page.is-side.pagination-next,
+    .pagination-next
+  ):not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-arrow {
+transform: translateX(2px) !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side.pagination-prev,
+    a.news-source-page.is-side.pagination-prev,
+    .pagination-prev
+  ):not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-arrow {
+transform: translateX(-2px) !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-next:not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-arrow > i {
+transform: translateX(2px) !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-prev:not(:disabled):not([aria-disabled="true"]):is(:hover, :focus-visible) > .pagination-arrow > i {
+transform: translateX(-2px) !important;
+}
+}
+
+html body.site-shell main#content .visual-pagination :is(
+  button.news-source-page.is-side,
+  a.news-source-page.is-side,
+  .pagination-prev,
+  .pagination-next
+):not(:disabled):not([aria-disabled="true"]):active > .pagination-arrow {
+box-shadow: 0 2px 7px rgba(72, 29, 34, 0.12) !important;
+  transform: scale(0.96) !important;
+  transition-duration: 90ms !important;
+}
+
+@media (max-width: 680px) {
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side,
+    a.news-source-page.is-side,
+    .pagination-prev,
+    .pagination-next
+  ):is(:hover, :focus-visible) > .pagination-arrow {
+transform: none !important;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+html body.site-shell main#content .visual-pagination :is(
+    button.news-source-page.is-side,
+    a.news-source-page.is-side,
+    .pagination-prev,
+    .pagination-next,
+    .pagination-label,
+    .pagination-arrow,
+    .pagination-arrow > i
+  ) {
+transition-duration: 0.01ms !important;
+}
+}
+
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side,
+html body.site-shell main#content .visual-pagination .pagination-prev,
+html body.site-shell main#content .visual-pagination .pagination-next,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side:hover,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side:hover,
+html body.site-shell main#content .visual-pagination .pagination-prev:hover,
+html body.site-shell main#content .visual-pagination .pagination-next:hover,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side:focus,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side:focus,
+html body.site-shell main#content .visual-pagination .pagination-prev:focus,
+html body.site-shell main#content .visual-pagination .pagination-next:focus,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side:focus-visible,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side:focus-visible,
+html body.site-shell main#content .visual-pagination .pagination-prev:focus-visible,
+html body.site-shell main#content .visual-pagination .pagination-next:focus-visible,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side:active,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side:active,
+html body.site-shell main#content .visual-pagination .pagination-prev:active,
+html body.site-shell main#content .visual-pagination .pagination-next:active {
+border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  text-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side::before,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side::after,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side::before,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side::after,
+html body.site-shell main#content .visual-pagination .pagination-prev::before,
+html body.site-shell main#content .visual-pagination .pagination-prev::after,
+html body.site-shell main#content .visual-pagination .pagination-next::before,
+html body.site-shell main#content .visual-pagination .pagination-next::after,
+html body.site-shell main#content .visual-pagination .pagination-label::before,
+html body.site-shell main#content .visual-pagination .pagination-label::after {
+content: none !important;
+  display: none !important;
+  background: transparent !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-label,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination .pagination-prev > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination .pagination-next > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination .pagination-label:hover,
+html body.site-shell main#content .visual-pagination .pagination-label:focus,
+html body.site-shell main#content .visual-pagination .pagination-label:active {
+border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-label::selection,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side::selection,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side::selection,
+html body.site-shell main#content .visual-pagination .pagination-prev::selection,
+html body.site-shell main#content .visual-pagination .pagination-next::selection {
+background: transparent !important;
+  color: currentColor !important;
+}
+
+html
+  body.site-shell
+  main#content#content#content
+  :where(
+    [class$="-icon"],
+    [class*="-icon "],
+    [class$="__icon"],
+    [class*="__icon "],
+    [class$="-ico"],
+    [class*="-ico "],
+    [class$="-mark"],
+    [class*="-mark "],
+    .timeline-icon,
+    .coeff-level-icon,
+    .coeff-program-toggle-mark,
+    .oly2-subject-icon,
+    .olyw-summary-icon,
+    .rz-row-icon,
+    .rz-eligibility-icon,
+    .sc-step-icon,
+    .faq-toggle-mark,
+    .commission-control-icon,
+    .ec-work-card__icon,
+    .account-status-icon
+  ):not(button):not(a):not(input):not(select):not(textarea) {
+border-color: transparent !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+html
+  body.site-shell
+  main#content#content#content
+  :where(
+    [class$="-icon"],
+    [class*="-icon "],
+    [class$="__icon"],
+    [class*="__icon "],
+    [class$="-ico"],
+    [class*="-ico "],
+    [class$="-mark"],
+    [class*="-mark "],
+    .timeline-icon,
+    .coeff-program-toggle-mark,
+    .olyw-summary-icon,
+    .sc-step-icon,
+    .faq-toggle-mark
+  ):not(button):not(a):not(input):not(select):not(textarea)::before,
+html
+  body.site-shell
+  main#content#content#content
+  :where(
+    [class$="-icon"],
+    [class*="-icon "],
+    [class$="__icon"],
+    [class*="__icon "],
+    [class$="-ico"],
+    [class*="-ico "],
+    [class$="-mark"],
+    [class*="-mark "],
+    .timeline-icon,
+    .coeff-program-toggle-mark,
+    .olyw-summary-icon,
+    .sc-step-icon,
+    .faq-toggle-mark
+  ):not(button):not(a):not(input):not(select):not(textarea)::after {
+border-color: transparent !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content#content#content .unified-info-icon {
+border: 0 !important;
+  color: var(
+    --account-red,
+    var(--ow-red, var(--site-info-red, var(--uib-red, var(--data-accent, #b5121b))))
+  ) !important;
+}
+
+html body.site-shell main#content#content#content .unified-info-icon > i,
+html body.site-shell main#content#content#content .unified-info-icon > svg {
+border: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  font-size: max(1em, 13px) !important;
+}
+
+html body.site-shell main#content#content#content .coeff-program-toggle-mark {
+color: var(--site-red, #b5121b) !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-reset,
+    .catalog-reset,
+    .meeting-reset,
+    .news-reset,
+    .sc-reset,
+    .sc-reset-btn,
+    .coeff-directory-reset,
+    .filter-reset,
+    .commission-reset,
+    .faq-reset,
+    .docs-reset,
+    .oly2-reset,
+    [data-registry-reset],
+    [data-faq-reset],
+    [data-doc-reset],
+    [data-reset],
+    [class*="reset-filter"]
+  ) > i[class*="fa-"]::before {
+animation: none !important;
+  transform: rotate(0deg) !important;
+  transform-origin: 50% 50% !important;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+  will-change: transform !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-reset,
+    .catalog-reset,
+    .meeting-reset,
+    .news-reset,
+    .sc-reset,
+    .sc-reset-btn,
+    .coeff-directory-reset,
+    .filter-reset,
+    .commission-reset,
+    .faq-reset,
+    .docs-reset,
+    .oly2-reset,
+    [data-registry-reset],
+    [data-faq-reset],
+    [data-doc-reset],
+    [data-reset],
+    [class*="reset-filter"]
+  ):is(:hover, :focus-visible) > i[class*="fa-"]::before {
+animation: none !important;
+  transform: rotate(-180deg) !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-reset,
+    .catalog-reset,
+    .meeting-reset,
+    .news-reset,
+    .sc-reset,
+    .sc-reset-btn,
+    .coeff-directory-reset,
+    .filter-reset,
+    .commission-reset,
+    .faq-reset,
+    .docs-reset,
+    .oly2-reset,
+    [data-registry-reset],
+    [data-faq-reset],
+    [data-doc-reset],
+    [data-reset],
+    [class*="reset-filter"]
+  ).is-resetting > i[class*="fa-"]::before {
+animation: reset-click-turn 620ms cubic-bezier(0.16, 1, 0.3, 1) both !important;
+  transition: none !important;
+}
+
+@keyframes reset-click-turn {
+  0% { transform: rotate(0deg) scale(1); }
+  55% { transform: rotate(-225deg) scale(0.94); }
+  100% { transform: rotate(-360deg) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+html body.site-shell main#content
+    :where(
+      .ui-reset,
+      .catalog-reset,
+      .meeting-reset,
+      .news-reset,
+      .sc-reset,
+      .sc-reset-btn,
+      .coeff-directory-reset,
+      .filter-reset,
+      .commission-reset,
+      .faq-reset,
+      .docs-reset,
+      .oly2-reset,
+      [data-registry-reset],
+      [data-faq-reset],
+      [data-doc-reset],
+      [data-reset],
+      [class*="reset-filter"]
+    ) > i[class*="fa-"]::before {
+animation: none !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+}
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-reset,
+    .catalog-reset,
+    .meeting-reset,
+    .news-reset,
+    .sc-reset,
+    .sc-reset-btn,
+    .coeff-directory-reset,
+    .filter-reset,
+    .commission-reset,
+    .faq-reset,
+    .docs-reset,
+    .oly2-reset,
+    [data-registry-reset],
+    [data-faq-reset],
+    [data-doc-reset],
+    [data-reset],
+    [class*="reset-filter"]
+  ):not(.is-visible),
+html body.site-shell main#content
+  :where(
+    .ui-reset,
+    .catalog-reset,
+    .meeting-reset,
+    .news-reset,
+    .sc-reset,
+    .sc-reset-btn,
+    .coeff-directory-reset,
+    .filter-reset,
+    .commission-reset,
+    .faq-reset,
+    .docs-reset,
+    .oly2-reset,
+    [data-registry-reset],
+    [data-faq-reset],
+    [data-doc-reset],
+    [data-reset],
+    [class*="reset-filter"]
+  )[hidden] {
+display: none !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit {
+min-width: 154px !important;
+  min-height: 54px !important;
+  padding: 0 22px !important;
+  overflow: hidden !important;
+  border: 1px solid var(--registry-block-line, #e3ddd8) !important;
+  border-radius: 6px !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #2d292b !important;
+  box-shadow: 0 12px 34px rgba(37, 30, 25, 0.045) !important;
+  transform: none !important;
+  transition:
+    color 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease,
+    box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit::after {
+content: "" !important;
+  position: absolute !important;
+  right: 14px !important;
+  bottom: 0 !important;
+  left: 14px !important;
+  display: block !important;
+  height: 2px !important;
+  background: var(--data-accent-dark, #ae1218) !important;
+  opacity: 0.95 !important;
+  transform: scaleX(0) !important;
+  transform-origin: left center !important;
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit :is(i, svg) {
+color: var(--data-accent-dark, #ae1218) !important;
+  transform: none !important;
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit:is(:hover, :focus-visible) {
+border-color: rgba(181, 18, 27, 0.28) !important;
+  background: rgba(181, 18, 27, 0.045) !important;
+  color: var(--data-accent-dark, #ae1218) !important;
+  box-shadow: 0 16px 28px rgba(181, 18, 27, 0.1) !important;
+  transform: translateY(-1px) !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit:is(:hover, :focus-visible)::after {
+transform: scaleX(1) !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit:is(:hover, :focus-visible) :is(i, svg) {
+transform: translateX(3px) !important;
+}
+
+html body.site-shell.search-page main#content .site-search-form .site-search-submit:active {
+box-shadow: 0 8px 18px rgba(181, 18, 27, 0.08) !important;
+  transform: translateY(0) !important;
+}
+
+@media (max-width: 820px) {
+html body.site-shell.search-page main#content .site-search-form .site-search-submit {
+width: 100% !important;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+html body.site-shell.search-page main#content .site-search-form .site-search-submit,
+html body.site-shell.search-page main#content .site-search-form .site-search-submit::after,
+html body.site-shell.search-page main#content .site-search-form .site-search-submit :is(i, svg) {
+transition-duration: 0.01ms !important;
+}
+}
+
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side,
+html body.site-shell main#content .visual-pagination .pagination-prev,
+html body.site-shell main#content .visual-pagination .pagination-next,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side:is(:hover,:focus,:focus-visible,:active),
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side:is(:hover,:focus,:focus-visible,:active),
+html body.site-shell main#content .visual-pagination .pagination-prev:is(:hover,:focus,:focus-visible,:active),
+html body.site-shell main#content .visual-pagination .pagination-next:is(:hover,:focus,:focus-visible,:active) {
+border: 0 !important;
+        outline: 0 !important;
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        filter: none !important;
+        text-shadow: none !important;
+        -webkit-tap-highlight-color: transparent !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-label,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination .pagination-prev > span:not(.pagination-arrow),
+html body.site-shell main#content .visual-pagination .pagination-next > span:not(.pagination-arrow) {
+border: 0 !important;
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        filter: none !important;
+        text-shadow: none !important;
+}
+
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side::before,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side::after,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side::before,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side::after,
+html body.site-shell main#content .visual-pagination .pagination-prev::before,
+html body.site-shell main#content .visual-pagination .pagination-prev::after,
+html body.site-shell main#content .visual-pagination .pagination-next::before,
+html body.site-shell main#content .visual-pagination .pagination-next::after,
+html body.site-shell main#content .visual-pagination .pagination-label::before,
+html body.site-shell main#content .visual-pagination .pagination-label::after {
+content: none !important;
+        display: none !important;
+}
+
+html body.site-shell main#content .visual-pagination .pagination-label::selection,
+html body.site-shell main#content .visual-pagination button.news-source-page.is-side::selection,
+html body.site-shell main#content .visual-pagination a.news-source-page.is-side::selection {
+background: transparent !important;
+        color: currentColor !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+        button.news-source-page.is-side:disabled,
+        button.news-source-page.is-side[aria-disabled="true"],
+        button.news-source-page.is-side.is-disabled,
+        a.news-source-page.is-side[aria-disabled="true"],
+        a.news-source-page.is-side.is-disabled,
+        .pagination-prev:disabled,
+        .pagination-prev[aria-disabled="true"],
+        .pagination-prev.is-disabled,
+        .pagination-next:disabled,
+        .pagination-next[aria-disabled="true"],
+        .pagination-next.is-disabled
+      ) {
+opacity: 1 !important;
+        color: #9b9794 !important;
+        cursor: default !important;
+        pointer-events: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+        button.news-source-page.is-side:disabled,
+        button.news-source-page.is-side[aria-disabled="true"],
+        button.news-source-page.is-side.is-disabled,
+        a.news-source-page.is-side[aria-disabled="true"],
+        a.news-source-page.is-side.is-disabled,
+        .pagination-prev:disabled,
+        .pagination-prev[aria-disabled="true"],
+        .pagination-prev.is-disabled,
+        .pagination-next:disabled,
+        .pagination-next[aria-disabled="true"],
+        .pagination-next.is-disabled
+      ) > .pagination-label {
+color: #9b9794 !important;
+        transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+        button.news-source-page.is-side:disabled,
+        button.news-source-page.is-side[aria-disabled="true"],
+        button.news-source-page.is-side.is-disabled,
+        a.news-source-page.is-side[aria-disabled="true"],
+        a.news-source-page.is-side.is-disabled,
+        .pagination-prev:disabled,
+        .pagination-prev[aria-disabled="true"],
+        .pagination-prev.is-disabled,
+        .pagination-next:disabled,
+        .pagination-next[aria-disabled="true"],
+        .pagination-next.is-disabled
+      ) > .pagination-arrow {
+color: #9b9794 !important;
+        border-color: #d9d3cf !important;
+        background: #f3f1ef !important;
+        box-shadow: none !important;
+        transform: none !important;
+}
+
+html body.site-shell main#content .visual-pagination :is(
+        button.news-source-page.is-side:disabled,
+        button.news-source-page.is-side[aria-disabled="true"],
+        button.news-source-page.is-side.is-disabled,
+        a.news-source-page.is-side[aria-disabled="true"],
+        a.news-source-page.is-side.is-disabled,
+        .pagination-prev:disabled,
+        .pagination-prev[aria-disabled="true"],
+        .pagination-prev.is-disabled,
+        .pagination-next:disabled,
+        .pagination-next[aria-disabled="true"],
+        .pagination-next.is-disabled
+      ) > .pagination-arrow > i {
+color: inherit !important;
+        transform: none !important;
+}

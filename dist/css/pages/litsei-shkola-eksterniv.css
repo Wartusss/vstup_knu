@@ -1,0 +1,502 @@
+                                               
+
+body.route-school-page #main.route-page-main {
+  padding-top: 16px !important;
+}
+
+body.route-school-page .route-section-card.litsei-documents {
+  padding-bottom: 22px !important;
+}
+
+body.route-school-page .litsei-documents-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+  border: 1px solid var(--service-border) !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  background: #fff !important;
+}
+
+body.route-school-page .litsei-document-card {
+  min-width: 0 !important;
+  padding: 24px 24px 22px !important;
+  background: #fff !important;
+}
+
+body.route-school-page .litsei-document-card + .litsei-document-card {
+  border-left: 1px solid var(--service-border) !important;
+}
+
+body.route-school-page .litsei-document-card__head {
+  display: grid !important;
+  grid-template-columns: 42px minmax(0, 1fr) !important;
+  gap: 14px !important;
+  align-items: center !important;
+  margin: 0 0 18px !important;
+}
+
+body.route-school-page .litsei-document-card__head i {
+  color: var(--service-red) !important;
+  font-size: 22px !important;
+}
+
+body.route-school-page .litsei-document-card__head h3 {
+  margin: 0 !important;
+  color: var(--service-ink) !important;
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.03em !important;
+}
+
+body.route-school-page .route-check-list {
+  display: grid !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+body.route-school-page .route-check-list li {
+  position: relative !important;
+  padding-left: 24px !important;
+  color: var(--service-text) !important;
+  font-size: 13.5px !important;
+  font-weight: 550 !important;
+  line-height: 1.5 !important;
+}
+
+body.route-school-page .route-check-list li::before {
+  content: '' !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 0.62em !important;
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 999px !important;
+  background: var(--service-red) !important;
+  box-shadow: 0 0 0 5px #fff0ee !important;
+}
+
+body.route-school-page .litsei-contact-card {
+  margin: 0 !important;
+}
+
+body.route-school-page .ec-commission-card__actions {
+  max-width: 620px !important;
+}
+
+@media (max-width: 980px) {
+  body.route-school-page .litsei-documents-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.route-school-page .litsei-document-card + .litsei-document-card {
+    border-left: 0 !important;
+    border-top: 1px solid var(--service-border) !important;
+  }
+}
+
+@media (max-width: 760px) {
+  body.route-school-page .litsei-document-card {
+    padding: 20px 18px !important;
+  }
+}
+
+
+body.route-school-page .route-lead-card.route-lead-card--split,
+body.route-school-page .route-section-card,
+body.route-school-page .litsei-contact-card {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+body.route-school-page .route-section-card,
+body.route-school-page .litsei-contact-card {
+  border-top: 1px solid var(--service-border) !important;
+  padding-top: 28px !important;
+}
+
+body.route-school-page .route-lead-card.route-lead-card--split::before,
+body.route-school-page .route-section-card::before,
+body.route-school-page .litsei-contact-card::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 4px !important;
+  background: linear-gradient(
+    90deg,
+    rgba(124, 15, 19, 1) 0%,
+    rgba(181, 18, 27, 0.95) 42%,
+    rgba(235, 170, 154, 0.9) 100%
+  ) !important;
+}
+
+
+body.route-school-page .litsei-page-hero {
+  border-bottom: 0 !important;
+}
+
+body.route-school-page .litsei-page-hero .page-kicker,
+body.route-school-page .route-eyebrow,
+body.route-school-page .route-section-head .route-eyebrow {
+  color: #a70f17 !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.095em !important;
+  line-height: 1.2 !important;
+  text-transform: uppercase !important;
+}
+
+body.route-school-page .litsei-page-hero .page-title {
+  margin-top: 8px !important;
+}
+
+body.route-school-page .litsei-page-hero p {
+  margin-top: 20px !important;
+}
+
+body.route-school-page .route-lead-card.route-lead-card--split {
+  margin-bottom: 16px !important;
+}
+
+body.route-school-page .route-lead-card h2 {
+  margin-top: 6px !important;
+}
+
+body.route-school-page .route-lead-card p {
+  margin-top: 14px !important;
+}
+
+@media (max-width: 760px) {
+  body.route-school-page .litsei-page-hero {
+    padding: 36px 0 58px !important;
+  }
+  body.route-school-page .route-page-main {
+    margin-top: -18px !important;
+  }
+  body.route-school-page .route-lead-card.route-lead-card--split {
+    padding: 22px 18px !important;
+  }
+}
+
+
+body.route-school-page .litsei-page-hero {
+  min-height: 226px !important;
+  padding: 48px 0 78px !important;
+  border: 0 !important;
+  background: linear-gradient(180deg, #fbf6f3 0%, #fff 86%) !important;
+}
+
+body.route-school-page .litsei-page-hero .ec-hero-copy {
+  max-width: 1020px !important;
+}
+
+body.route-school-page .litsei-page-hero .page-kicker,
+body.route-school-page .route-eyebrow,
+body.route-school-page .route-section-head .route-eyebrow,
+body.route-school-page .ec-work-card__label {
+  color: #a70f17 !important;
+  font-size: 11.5px !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.11em !important;
+  text-transform: uppercase !important;
+}
+
+body.route-school-page .litsei-page-hero .page-title {
+  max-width: 890px !important;
+  margin: 8px 0 0 !important;
+  color: #171718 !important;
+  font-size: clamp(44px, 5.2vw, 70px) !important;
+  font-weight: 900 !important;
+  line-height: 0.94 !important;
+  letter-spacing: -0.066em !important;
+}
+
+body.route-school-page .litsei-page-hero p {
+  max-width: 920px !important;
+  margin: 20px 0 0 !important;
+  color: #343438 !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 1.62 !important;
+}
+
+body.route-school-page .route-page-main {
+  margin-top: -30px !important;
+  padding-top: 0 !important;
+  background: #fff !important;
+}
+
+body.route-school-page .litsei-content {
+  gap: 16px !important;
+}
+
+body.route-school-page .route-lead-card.route-lead-card--split {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 306px) !important;
+  gap: 28px !important;
+  align-items: stretch !important;
+  min-height: 218px !important;
+  margin: 0 0 16px !important;
+  padding: 22px 24px !important;
+  border: 1px solid #ddd8d5 !important;
+  border-top: 4px solid #b5121b !important;
+  border-radius: 6px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+body.route-school-page .route-lead-card.route-lead-card--split::before,
+body.route-school-page .route-lead-card.route-lead-card--split::after {
+  display: none !important;
+}
+
+body.route-school-page .route-lead-card h2 {
+  max-width: 710px !important;
+  margin: 6px 0 0 !important;
+  color: #171718 !important;
+  font-size: clamp(30px, 3.1vw, 43px) !important;
+  font-weight: 900 !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.058em !important;
+}
+
+body.route-school-page .route-lead-card p {
+  max-width: 760px !important;
+  margin: 14px 0 0 !important;
+  color: #343438 !important;
+  font-size: 15.5px !important;
+  font-weight: 500 !important;
+  line-height: 1.58 !important;
+}
+
+body.route-school-page .litsei-school-card.ec-work-card {
+  align-self: stretch !important;
+  display: grid !important;
+
+  gap: 0 !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__item {
+  border-radius: 0 !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__body {
+  min-width: 0 !important;
+}
+
+body.route-school-page .litsei-school-card strong {
+  display: block !important;
+}
+
+body.route-school-page .route-section-head h2 {
+  margin-top: 10px !important;
+  color: #171718 !important;
+  font-size: clamp(30px, 3.1vw, 44px) !important;
+  font-weight: 900 !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.058em !important;
+}
+
+@media (max-width: 1180px) {
+  body.route-school-page .route-lead-card.route-lead-card--split {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 780px) {
+  body.route-school-page .litsei-page-hero {
+    padding: 36px 0 58px !important;
+  }
+
+  body.route-school-page .route-page-main {
+    margin-top: -18px !important;
+  }
+
+  body.route-school-page .route-lead-card.route-lead-card--split {
+    padding: 22px 18px !important;
+  }
+}
+
+                                                                 
+
+
+body.route-school-page .litsei-school-card.ec-work-card {
+  align-content: start !important;
+  padding: 22px 24px !important;
+
+  border-radius: 6px !important;
+
+  overflow: hidden !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__item {
+  display: grid !important;
+  grid-template-columns: 24px minmax(0, 1fr) !important;
+  gap: 18px !important;
+  align-items: start !important;
+  min-height: 0 !important;
+  padding: 18px 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__item:first-child {
+  padding-top: 0 !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__item:last-child {
+  padding-bottom: 0 !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__item + .ec-work-card__item {
+  border-top: 1px solid #eee7e4 !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__icon {
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  margin-top: 3px !important;
+  border-radius: 0 !important;
+
+  color: #b5121b !important;
+  font-size: 22px !important;
+  line-height: 1 !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__body {
+  display: grid !important;
+  gap: 9px !important;
+  align-content: start !important;
+  text-align: left !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__label {
+  color: #a70f17 !important;
+  font-size: 12px !important;
+  font-weight: 900 !important;
+  line-height: 1.1 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+}
+
+body.route-school-page .litsei-school-card strong {
+  max-width: 100% !important;
+  color: #111114 !important;
+  font-size: 16px !important;
+  font-weight: 900 !important;
+  line-height: 1.32 !important;
+  letter-spacing: -0.025em !important;
+}
+
+
+body.route-school-page .route-section-card,
+body.route-school-page .litsei-contact-card,
+body.route-school-page .litsei-school-card.ec-work-card {
+  position: relative !important;
+  border-top: 0 !important;
+  overflow: hidden !important;
+}
+
+body.route-school-page .route-section-card::before,
+body.route-school-page .litsei-contact-card::before,
+body.route-school-page .litsei-school-card.ec-work-card::before {
+  content: '' !important;
+  display: block !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 4px !important;
+  background: var(--litsei-accent-gradient) !important;
+}
+
+body.route-school-page .route-section-card:not(.litsei-logistics-panel),
+body.route-school-page .litsei-contact-card,
+body.route-school-page .litsei-school-card.ec-work-card {
+  padding-top: max(24px, calc(var(--card-padding, 24px))) !important;
+}
+
+
+body.route-school-page {
+  --litsei-accent-gradient: linear-gradient(90deg, #7c0f13 0%, #b5121b 46%, #f0aa96 100%);
+}
+
+body.route-school-page .route-content-card,
+body.route-school-page .route-section-card,
+body.route-school-page .ec-center-card,
+body.route-school-page .ec-commission-card,
+body.route-school-page .litsei-contact-card,
+body.route-school-page .litsei-documents .litsei-document-card,
+body.route-school-page .litsei-school-card.ec-work-card {
+  border-top-color: transparent !important;
+  border-image: var(--litsei-accent-gradient) 1 !important;
+}
+
+body.route-school-page .route-content-card::before,
+body.route-school-page .route-section-card::before,
+body.route-school-page .ec-center-card::before,
+body.route-school-page .ec-commission-card::before,
+body.route-school-page .litsei-contact-card::before,
+body.route-school-page .litsei-documents .litsei-document-card::before,
+body.route-school-page .litsei-school-card.ec-work-card::before {
+  background: var(--litsei-accent-gradient) !important;
+}
+
+
+body.route-school-page .litsei-school-card.ec-work-card {
+  border: 1px solid rgba(124, 15, 19, 0.18) !important;
+  border-top: 1px solid rgba(124, 15, 19, 0.18) !important;
+  border-image: none !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+body.route-school-page .litsei-school-card.ec-work-card::before {
+  display: none !important;
+  content: none !important;
+}
+
+body.route-school-page .litsei-school-card .ec-work-card__icon {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+
+                                                                        
+body.route-school-page .litsei-map-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  width: fit-content !important;
+  margin-top: 10px !important;
+  padding-bottom: 2px !important;
+  border: 0 !important;
+  border-bottom: 1px solid transparent !important;
+  color: #111114 !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  transition: color 0.18s ease, border-color 0.18s ease !important;
+}
+
+body.route-school-page .litsei-map-link:hover,
+body.route-school-page .litsei-map-link:focus-visible {
+  border-bottom-color: #a70f17 !important;
+  color: #a70f17 !important;
+  outline: 0 !important;
+}

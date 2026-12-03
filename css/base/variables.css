@@ -1,0 +1,35 @@
+                        
+
+:root {
+  --cr: #a5151a;
+  --dk: #2a0708;
+  --txt: #25201f;
+  --muted: #756b65;
+  --bg: #faf7f2;
+  --bg2: #fff3e9;
+  --white: #fff;
+  --bd: #eaded2;
+  --soft-shadow: 0 14px 34px rgba(82, 18, 15, 0.1);
+  --hero-image: url('../../assets/red-building.png');
+  --interaction-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --knu-red: #970d16;
+  --knu-red-dark: #6f050b;
+  --knu-border: #e6d4ce;
+  --knu-action-red: #8e1116;
+  --knu-action-red-dark: #6f0b13;
+  --knu-action-border: #dec7c1;
+  --knu-border-strong: rgba(157, 16, 24, 0.34);
+  --knu-primary: #9d1018;
+  --knu-primary-dark: #760910;
+  --knu-primary-soft: rgba(157, 16, 24, 0.08);
+  --knu-border-soft: rgba(151, 13, 22, 0.22);
+  --knu-radius-btn: 14px;
+  --knu-border-warm: #ead7d0;
+  --knu-motion: cubic-bezier(0.22, 0.8, 0.28, 1);
+  --montserrat-weight-text: 400;
+  --montserrat-weight-muted: 400;
+  --montserrat-weight-ui: 500;
+  --montserrat-weight-action: 600;
+  --montserrat-weight-heading: 700;
+  --montserrat-weight-subheading: 600;
+}

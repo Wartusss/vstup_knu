@@ -1,0 +1,1373 @@
+                                                                          
+
+body.special-conditions-page.special-conditions-page {
+  --sc-red: #a5151a;
+  --sc-red-dark: #7b0f13;
+  --sc-ink: #241817;
+  --sc-text: #463936;
+  --sc-muted: #766d68;
+  --sc-line: #e9dfd8;
+  --sc-soft: #fff8f3;
+  --sc-bg: #f7f3f1;
+  background: var(--sc-bg);
+}
+
+body.special-conditions-page.special-conditions-page .sc-page-main,
+body.special-conditions-page.special-conditions-page .sc-content {
+  min-width: 0;
+}
+
+body.special-conditions-page.special-conditions-page .sc-page-hero {
+  background:
+    linear-gradient(
+      115deg,
+      rgba(42, 7, 8, 0.96),
+      rgba(123, 15, 19, 0.92) 52%,
+      rgba(165, 21, 26, 0.78)
+    ),
+    var(--hero-image, url("../../assets/main-building.jpg")) center/cover no-repeat;
+}
+
+body.special-conditions-page.special-conditions-page .sc-content {
+  display: grid;
+  gap: 20px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-link-flow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-link-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+body.special-conditions-page.special-conditions-page .sc-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 16px;
+  border: 1px solid rgba(165, 21, 26, 0.2);
+  border-radius: 12px;
+  background: #fff7f1;
+  color: var(--sc-text);
+  line-height: 1.5;
+}
+
+body.special-conditions-page.special-conditions-page .sc-alert-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 22px;
+  padding: 16px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #2f3136;
+  line-height: 1.45;
+  text-align: center;
+}
+
+body.special-conditions-page.special-conditions-page .sc-alert-line i {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: transparent;
+  color: var(--sc-red);
+  box-shadow: none;
+  font-size: 14px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-note i {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--sc-red);
+  color: #fff;
+  font-size: 11px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-alert-line strong {
+  display: block;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-toolbar p {
+  margin: 0;
+  color: var(--sc-muted);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-toolbar strong {
+  color: var(--sc-red);
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-card {
+  width: 100%;
+
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-scroll {
+  margin-inline: -1px;
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th,
+body.special-conditions-page.special-conditions-page .sc-table td {
+  color: #3f3531;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(7),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(7) {
+  width: 9%;
+  text-align: right;
+}
+
+body.special-conditions-page.special-conditions-page .sc-category-cell strong {
+  max-width: none;
+}
+
+body.special-conditions-page.special-conditions-page .sc-category-cell span {
+  margin-top: 8px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #f7eee7;
+  color: #5c443d;
+  font-size: 10.5px;
+  font-weight: 850;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-cell {
+  min-width: 0;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  color: var(--sc-ink);
+  background: #f4eee8;
+
+  font-weight: 850;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip--quota1,
+body.special-conditions-page.special-conditions-page .sc-type-chip--quota2 {
+  background: #fff3e9;
+  color: var(--sc-red-dark);
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip--interview {
+  background: #f0f6ff;
+  color: #173b70;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip--transfer {
+  background: #f0f7ef;
+  color: #285d2b;
+}
+
+body.special-conditions-page.special-conditions-page .sc-action-cell {
+  white-space: normal;
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action {
+  font: inherit;
+
+  cursor: pointer;
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action i {
+  transition: transform 0.18s ease;
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action:hover,
+body.special-conditions-page.special-conditions-page .sc-row-action:focus-visible {
+  color: var(--sc-red-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: none;
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action:hover i,
+body.special-conditions-page.special-conditions-page .sc-row-action:focus-visible i {
+  transform: translateX(3px);
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action[aria-expanded="true"] i {
+  transform: rotate(90deg);
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-card {
+  padding: 20px;
+  background: #fbfaf8;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-head {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-code {
+  display: inline-flex;
+  min-width: 46px;
+  justify-content: center;
+  padding: 6px 10px;
+  border: 1px solid #eaded2;
+  border-radius: 6px;
+  background: #fffaf6;
+  color: var(--sc-red-dark);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-head h3 {
+  margin: 0;
+  color: var(--sc-ink);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.18;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+  gap: 18px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-grid section {
+  padding: 16px;
+  border: 1px solid var(--sc-line);
+  border-radius: 14px;
+  background: #fff;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-grid h4 {
+  margin: 0 0 10px;
+  color: var(--sc-red-dark);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+body.special-conditions-page.special-conditions-page .sc-detail-block + .sc-detail-block {
+  margin-top: 12px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-detail-block ul,
+body.special-conditions-page.special-conditions-page .sc-doc-list {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--sc-text);
+  line-height: 1.55;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-note {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 0;
+  color: var(--sc-muted);
+  font-size: 14px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-empty-state {
+  display: grid;
+  gap: 4px;
+  padding: 24px;
+  text-align: center;
+  color: var(--sc-muted);
+}
+
+body.special-conditions-page.special-conditions-page .sc-empty-state[hidden] {
+  display: none !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-pagination {
+  justify-items: center;
+}
+
+body.special-conditions-page.special-conditions-page .sc-pagination[hidden] {
+  display: none !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-pagination .news-source-page:hover,
+body.special-conditions-page.special-conditions-page
+  .sc-pagination
+  .news-source-page:focus-visible {
+  border-color: rgba(181, 18, 27, 0.32);
+  color: var(--sc-red);
+  outline: none;
+}
+
+body.special-conditions-page.special-conditions-page .sc-pagination .news-source-page.is-current {
+  border-color: var(--sc-red);
+  background: linear-gradient(180deg, #c91b25, var(--sc-red));
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(181, 18, 27, 0.18);
+}
+
+body.special-conditions-page.special-conditions-page .sc-pagination .news-source-page[disabled] {
+  cursor: not-allowed;
+  background: #fff;
+  color: #c9c2be;
+  border-color: rgba(32, 29, 28, 0.07);
+  box-shadow: none;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-section {
+  overflow: hidden;
+
+  border: 1px solid rgba(234, 222, 210, 0.95);
+  border-radius: 18px;
+  background: linear-gradient(180deg, #fff, #fffaf6);
+  box-shadow: 0 16px 36px rgba(42, 7, 8, 0.06);
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-section .rz-section-head {
+  margin-bottom: 18px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-section .rz-kicker {
+  display: inline-flex;
+  margin: 0 0 7px;
+  color: var(--sc-red);
+  line-height: 1.2;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-section h2 {
+  margin: 0;
+  color: #201d1c;
+  font-size: clamp(26px, 3.2vw, 42px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-grid {
+  display: grid;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-box {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+
+  border: 1px solid #eaded2;
+  border-radius: 18px;
+  background: #fff;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-box h3 {
+  margin: 0 0 12px;
+  color: var(--sc-ink);
+  font-size: 20px;
+  font-weight: 850;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-box ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #5d514d;
+  line-height: 1.55;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-ring {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  border-radius: 50%;
+  background: conic-gradient(from -90deg, var(--sc-red) 0 10%, #edc5c7 10% 100%);
+  color: var(--sc-red);
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-ring::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  z-index: -1;
+  border-radius: inherit;
+  background: #fff;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-ring strong {
+  font-size: 16px;
+  line-height: 1;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-ring small {
+  margin-top: 6px;
+  color: #8e1116;
+  font-size: 11px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-section .sc-note {
+  margin-top: 16px;
+}
+
+@media (max-width: 1100px) {
+  body.special-conditions-page.special-conditions-page .sc-table th,
+  body.special-conditions-page.special-conditions-page .sc-table td {
+    padding: 9px 8px;
+    font-size: 10.8px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-table th {
+    font-size: 9.5px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-category-cell strong {
+    font-size: 11.2px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-row-action {
+    font-size: 0;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-row-action i {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 860px) {
+
+
+  body.special-conditions-page.special-conditions-page .sc-table,
+  body.special-conditions-page.special-conditions-page .sc-table thead,
+  body.special-conditions-page.special-conditions-page .sc-table tbody,
+  body.special-conditions-page.special-conditions-page .sc-table tr,
+  body.special-conditions-page.special-conditions-page .sc-table td {
+    display: block;
+    width: 100% !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-table thead {
+    display: none;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-row {
+    margin-bottom: 12px;
+    border: 1px solid #eaded2;
+    border-radius: 14px;
+    background: #fff;
+    overflow: hidden;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-action-cell {
+    text-align: left !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-row-action {
+    font-size: 13px;
+  }
+}
+
+@media print {
+  body.special-conditions-page.special-conditions-page .sc-details-grid {
+    display: block !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-table th,
+  body.special-conditions-page.special-conditions-page .sc-table td {
+    font-size: 9px;
+  }
+}
+
+
+body.special-conditions-page.special-conditions-page .sc-content {
+  width: 100%;
+}
+
+body.special-conditions-page.special-conditions-page .sc-registry-card,
+body.special-conditions-page.special-conditions-page .sc-quota-section {
+  width: 100%;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-toolbar {
+  gap: 16px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-summary strong {
+  color: #302723;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-card {
+  margin-top: 0;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-scroll {
+  width: 100%;
+  margin: 0;
+
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:first-child,
+body.special-conditions-page.special-conditions-page .sc-table td.sc-code-cell {
+  display: table-cell;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th,
+body.special-conditions-page.special-conditions-page .sc-table td {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+body.special-conditions-page.special-conditions-page .sc-category-cell span {
+  display: none;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip-wrap {
+  margin-bottom: 10px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-action-cell {
+  text-align: right;
+  vertical-align: middle;
+}
+
+body.special-conditions-page.special-conditions-page .sc-pagination {
+  padding-top: 22px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-section {
+  padding: 28px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 176px;
+  padding: 26px 22px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-box > div {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+body.special-conditions-page.special-conditions-page .sc-quota-ring {
+  flex: 0 0 92px;
+  width: 92px;
+  height: 92px;
+  margin-left: 18px;
+}
+
+@media (max-width: 1260px) {
+  body.special-conditions-page.special-conditions-page .sc-table th,
+  body.special-conditions-page.special-conditions-page .sc-table td {
+    padding: 10px 10px;
+    font-size: 12px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-category-cell strong {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 980px) {
+  body.special-conditions-page.special-conditions-page .sc-table-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-quota-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-quota-box {
+    min-height: 0;
+  }
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-card {
+  gap: 14px;
+
+  margin: 0;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-no {
+  display: block;
+  margin-top: 2px;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-text strong {
+  padding: 0;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-text p {
+  display: block;
+
+  padding: 0;
+
+  font-weight: 500;
+}
+
+@media (max-width: 1100px) {
+  body.special-conditions-page.special-conditions-page .sc-step-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-card,
+  body.special-conditions-page.special-conditions-page .sc-step-card:last-child {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid #e9dfd8;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-card:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  body.special-conditions-page.special-conditions-page .sc-step-card {
+    gap: 12px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 19px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-text strong {
+    font-size: 16px;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-text p {
+    font-size: 13px;
+  }
+}
+
+body.special-conditions-page.special-conditions-page .sc-content,
+body.special-conditions-page.special-conditions-page article.sc-content,
+body.special-conditions-page.special-conditions-page .rz-content.sc-content {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 22px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  gap: 0 !important;
+  border: 1px solid #e9dfd8 !important;
+  border-radius: 8px !important;
+  background: #fffdfc !important;
+  overflow: hidden !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-card {
+  display: grid !important;
+  grid-template-columns: 32px minmax(0, 1fr) !important;
+  grid-template-areas:
+    "no icon"
+    "no text" !important;
+  column-gap: 12px !important;
+  row-gap: 8px !important;
+  align-items: start !important;
+  min-width: 0 !important;
+  min-height: 170px !important;
+  padding: 18px 16px !important;
+  border-right: 1px solid #e9dfd8 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-card:last-child {
+  border-right: 0 !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-no {
+  grid-area: no !important;
+  position: static !important;
+  margin: 3px 0 0 !important;
+  color: #9c8e89 !important;
+  font-size: 12px !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.08em !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-icon {
+  grid-area: icon !important;
+  position: static !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: auto !important;
+  height: 30px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--sc-red, #a5151a) !important;
+  font-size: 22px !important;
+  line-height: 1 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-text {
+  grid-area: text !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-text strong {
+  display: block !important;
+  max-width: 100% !important;
+  margin: 0 0 8px !important;
+  color: var(--sc-ink, #241817) !important;
+  font-size: 17px !important;
+  font-weight: 850 !important;
+  line-height: 1.24 !important;
+  letter-spacing: -0.01em !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-step-text p {
+  max-width: 100% !important;
+  margin: 0 !important;
+  color: var(--sc-text, #463936) !important;
+  font-size: 13.5px !important;
+  line-height: 1.5 !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+}
+
+@media (max-width: 1320px) {
+  body.special-conditions-page.special-conditions-page .sc-step-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-card,
+  body.special-conditions-page.special-conditions-page .sc-step-card:last-child {
+    min-height: 0 !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid #e9dfd8 !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-step-card:last-child {
+    border-bottom: 0 !important;
+  }
+}
+
+@media (max-width: 640px) {
+
+  body.special-conditions-page.special-conditions-page .sc-step-card {
+    grid-template-columns: 30px minmax(0, 1fr) !important;
+    padding: 16px !important;
+  }
+}
+
+body.special-conditions-page.special-conditions-page .sc-registry-card {
+  padding: 0 !important;
+
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-registry-topline {
+  padding: 24px 28px 0 !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-toolbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  min-height: 72px !important;
+  margin: 0 !important;
+  padding: 0 28px !important;
+
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-summary {
+  margin: 0 !important;
+  color: #2d2825 !important;
+  font-size: 14px !important;
+  font-weight: 850 !important;
+  line-height: 1.2 !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-card,
+body.special-conditions-page.special-conditions-page .sc-table-scroll {
+  width: 100% !important;
+  margin: 0 !important;
+
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-card {
+  overflow: hidden !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-summary strong {
+  color: inherit !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table {
+  width: 100% !important;
+  min-width: 0 !important;
+  table-layout: fixed !important;
+
+
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th,
+body.special-conditions-page.special-conditions-page .sc-table td {
+  box-sizing: border-box !important;
+  padding: 16px 14px !important;
+
+
+  text-align: left !important;
+  vertical-align: middle !important;
+
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+  hyphens: manual !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th {
+  height: 58px !important;
+  border-bottom: 1px solid #dfe3ea !important;
+  background: #f5f6f8 !important;
+  color: #7e756f !important;
+  font-size: 10.5px !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.07em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table td {
+  min-height: 112px !important;
+  border-bottom: 1px solid #dfe3ea !important;
+  background: #ffffff !important;
+  color: #514742 !important;
+  font-size: 12.5px !important;
+  line-height: 1.42 !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table tbody tr:last-child > td {
+  border-bottom: 0 !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(1),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(1) {
+  width: 76px !important;
+  text-align: center !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(2),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(2) {
+  width: 32% !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(3),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(3) {
+  width: 27% !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(4),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(4) {
+  width: 105px !important;
+  text-align: center !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(5),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(5) {
+  width: 18% !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table th:nth-child(6),
+body.special-conditions-page.special-conditions-page .sc-table td:nth-child(6) {
+  width: 130px !important;
+  text-align: right !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-code-cell {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-code-cell .sc-code {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 52px !important;
+  height: 40px !important;
+  padding: 0 9px !important;
+  border: 1px solid #eaded2 !important;
+  border-radius: 8px !important;
+  background: #fffaf6 !important;
+  color: #8f1117 !important;
+  font-size: 14px !important;
+  font-weight: 900 !important;
+  white-space: nowrap !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-category-cell strong {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 4 !important;
+  -webkit-box-orient: vertical !important;
+  max-height: 5.6em !important;
+  color: #2d2825 !important;
+  font-size: 13.5px !important;
+  font-weight: 850 !important;
+  line-height: 1.4 !important;
+  overflow: hidden !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip-wrap {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 6px !important;
+  margin: 0 0 8px !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 4px 7px !important;
+  border-radius: 6px !important;
+  font-size: 10.5px !important;
+  line-height: 1.15 !important;
+  white-space: nowrap !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-condition-summary {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 3 !important;
+  -webkit-box-orient: vertical !important;
+  color: #5d554f !important;
+  font-size: 12px !important;
+  line-height: 1.42 !important;
+  overflow: hidden !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-level-cell {
+  text-align: center !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-level-badge {
+  display: inline-flex !important;
+  justify-content: center !important;
+  max-width: 100% !important;
+  padding: 6px 8px !important;
+  border-radius: 7px !important;
+  background: #f4ece6 !important;
+  color: #594a44 !important;
+  font-size: 11.5px !important;
+  font-weight: 850 !important;
+  line-height: 1.18 !important;
+  text-align: center !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 7px !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+
+
+  color: #a5151a !important;
+  font-size: 12.5px !important;
+  font-weight: 850 !important;
+  line-height: 1.2 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-row-action i {
+  flex: 0 0 auto !important;
+  font-size: 11px !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-details-row > td {
+  display: table-cell !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+
+@media (max-width: 1280px) {
+  body.special-conditions-page.special-conditions-page .sc-table th,
+  body.special-conditions-page.special-conditions-page .sc-table td {
+    padding: 13px 10px !important;
+    font-size: 11.5px !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-category-cell strong {
+    font-size: 12.2px !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-row-action {
+    font-size: 11.5px !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-table th:nth-child(1),
+  body.special-conditions-page.special-conditions-page .sc-table td:nth-child(1) {
+    width: 68px !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-table th:nth-child(4),
+  body.special-conditions-page.special-conditions-page .sc-table td:nth-child(4) {
+    width: 92px !important;
+  }
+
+  body.special-conditions-page.special-conditions-page .sc-table th:nth-child(6),
+  body.special-conditions-page.special-conditions-page .sc-table td:nth-child(6) {
+    width: 112px !important;
+  }
+}
+
+@media (max-width: 980px) {
+
+
+  body.special-conditions-page.special-conditions-page .sc-table {
+    min-width: 900px !important;
+  }
+}
+
+                                                                                            
+body.special-conditions-page.special-conditions-page .sc-registry-card {
+  margin-bottom: 26px !important;
+}
+
+body.special-conditions-page.special-conditions-page .sc-table-card {
+  padding-bottom: 0 !important;
+}
+
+                                                                      
+body.special-conditions-page .sc-registry-card {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+body.special-conditions-page .sc-registry-topline {
+  border: 0;
+}
+
+body.special-conditions-page .sc-table-card {
+  border: 1px solid #e1e5eb;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+}
+
+body.special-conditions-page .sc-row-action,
+body.special-conditions-page .sc-row-action:hover,
+body.special-conditions-page .sc-row-action:focus-visible {
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
+
+body.special-conditions-page .sc-type-chip {
+  border: 0;
+  border-radius: 999px;
+  padding: 5px 9px;
+}
+
+body.special-conditions-page .sc-type-chip--interview {
+  background: #e9f2ff;
+  color: #24558d;
+}
+
+body.special-conditions-page .sc-type-chip--transfer {
+  background: #e7f5ea;
+  color: #2f7438;
+}
+
+body.special-conditions-page .sc-type-chip--quota1,
+body.special-conditions-page .sc-type-chip--quota2 {
+  background: #fff0dd;
+  color: #9a5712;
+}
+
+body.special-conditions-page .sc-condition-summary {
+  -webkit-line-clamp: 4;
+  max-height: 5.7em;
+  font-size: 11.5px;
+  line-height: 1.42;
+}
+
+body.special-conditions-page .sc-type-cell {
+  vertical-align: top;
+}
+
+                                                                                 
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel {
+  display: block;
+  margin: 0 0 30px;
+  padding: 38px 40px 34px;
+  border: 1px solid #e2e5ea;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: none;
+}
+
+body.special-conditions-page.site-shell .sc-filter-heading.ui-filter-heading {
+  display: block;
+  margin: 0 0 30px;
+}
+
+body.special-conditions-page.site-shell .sc-filter-heading.ui-filter-heading h3 {
+  margin: 0;
+  color: #211d1b;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+body.special-conditions-page.site-shell .sc-filter-heading.ui-filter-heading h3::after {
+  content: none;
+}
+
+body.special-conditions-page.site-shell .sc-filter-heading.ui-filter-heading::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 24px;
+  border-radius: 999px;
+  background: #c91f2a;
+}
+
+body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.18fr) repeat(4, minmax(0, 1fr));
+  column-gap: 36px;
+  row-gap: 24px;
+  align-items: end;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding-right: 8px;
+}
+
+body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid > label.ui-field {
+  display: grid;
+  min-width: 0;
+  width: 100%;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-left: 0;
+  border-right: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid > label.ui-field > span:first-child {
+  color: #858d9c;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-search-box.ui-control,
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-search-box.ui-search-control {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  outline: 0;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel select.ui-input,
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-search-box input.ui-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  min-height: 48px;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid #cfd5df;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  outline: 0;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel select.ui-input {
+  padding: 0 34px 0 16px;
+  color: #211d1b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-search-box input.ui-input {
+  padding: 0 14px 0 38px;
+  color: #211d1b;
+  font-size: 14px;
+  font-weight: 500;
+  appearance: none;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-search-box input.ui-input::placeholder {
+  color: #a1a8b4;
+  opacity: 1;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-search-box > i {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  right: auto;
+  left: 10px;
+  margin: 0;
+  color: #cf1f2a;
+  font-size: 17px;
+  line-height: 1;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel :is(input.ui-input, select.ui-input):hover {
+  border-color: transparent;
+  border-bottom-color: #aeb6c2;
+  background: transparent;
+  box-shadow: none;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel :is(input.ui-input, select.ui-input):focus,
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel :is(input.ui-input, select.ui-input):focus-visible {
+  border-color: transparent;
+  border-bottom-color: #c91f2a;
+  background: transparent;
+  box-shadow: 0 2px 0 -1px #c91f2a;
+  outline: 0;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-filter-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 30px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel .sc-reset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #d1202b;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+@media (max-width: 1180px) {
+  body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 32px;
+  }
+
+  body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid .sc-search-field {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  body.special-conditions-page.site-shell .sc-filter-panel.ui-filter-panel {
+    padding: 26px 20px 24px;
+  }
+
+  body.special-conditions-page.site-shell .sc-filter-heading.ui-filter-heading h3 {
+    font-size: 22px;
+  }
+
+  body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  body.special-conditions-page.site-shell .sc-filter-row--top.ui-filter-grid .sc-search-field {
+    grid-column: auto;
+  }
+}
+
+                                           
+body.special-conditions-page.special-conditions-page .sc-type-chip.sc-type-chip--interview {
+  background: #e9f2ff;
+  color: #24558d;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip.sc-type-chip--transfer {
+  background: #e7f5ea;
+  color: #2f7438;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip.sc-type-chip--quota1,
+body.special-conditions-page.special-conditions-page .sc-type-chip.sc-type-chip--quota2 {
+  background: #fff0dd;
+  color: #9a5712;
+}
+
+body.special-conditions-page.special-conditions-page .sc-type-chip i,
+body.special-conditions-page.special-conditions-page .sc-type-chip svg {
+  color: inherit;
+}

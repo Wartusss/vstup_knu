@@ -1,0 +1,2494 @@
+:root {
+  --coeff-accent: #c40f19;
+  --coeff-accent-dark: #8e0d14;
+  --coeff-accent-soft: #fff1f1;
+  --coeff-border: #e7dad2;
+  --coeff-text: #241f1d;
+  --coeff-muted: #6d625d;
+  --coeff-panel: #fffcfb;
+  --coeff-panel-alt: #fff7f7;
+  --coeff-shadow: 0 22px 54px rgba(78, 38, 26, 0.08);
+}
+
+                       
+body.coefficients-page .article-content .coefficient-calculator {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.22fr) minmax(340px, 430px) !important;
+  gap: 30px !important;
+  align-items: start !important;
+}
+
+body.coefficients-page .article-content .coefficient-calculator > h2,
+body.coefficients-page .article-content .coefficient-calculator > p,
+body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls,
+body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields {
+  grid-column: 1 !important;
+}
+
+body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+  grid-column: 2 !important;
+  grid-row: 1 / span 4 !important;
+  position: sticky !important;
+  top: 96px !important;
+}
+
+                                                                 
+body.coefficients-page .article-content .coefficient-table-head,
+body.coefficients-page .article-content .coefficient-score-field {
+  display: grid !important;
+  width: 100% !important;
+  align-items: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head {
+  border: 1px solid var(--coeff-border) !important;
+  border-radius: 18px 18px 0 0 !important;
+  background: #f4efeb !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head > span {
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  color: var(--coeff-text) !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head > span:first-child,
+body.coefficients-page .article-content .coefficient-score-field > *:first-child {
+  padding-left: 16px !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field {
+  border: 1px solid var(--coeff-border) !important;
+  border-top: 0 !important;
+  background: #fff !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field:last-child {
+  border-radius: 0 0 18px 18px !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > * {
+  min-width: 0 !important;
+  border-right: 1px solid rgba(109, 98, 93, 0.1) !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name {
+  min-width: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name i {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: var(--coeff-accent) !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name span {
+  min-width: 0 !important;
+  font-weight: 700 !important;
+  color: var(--coeff-text) !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > small,
+body.coefficients-page .article-content .coefficient-score-field > .coefficient-minimum,
+body.coefficients-page .article-content .coefficient-impact-value {
+  font-weight: 700 !important;
+  color: var(--coeff-text) !important;
+  text-align: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-input-wrap {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-input-wrap input {
+  border: 1px solid #d8cac0 !important;
+  background: #fffaf8 !important;
+  font-weight: 800 !important;
+  color: var(--coeff-text) !important;
+  text-align: center !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-input-wrap input:focus {
+  outline: none !important;
+  border-color: rgba(196, 15, 25, 0.45) !important;
+  box-shadow: 0 0 0 4px rgba(196, 15, 25, 0.12) !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact {
+  display: grid !important;
+  align-items: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar {
+  display: grid !important;
+  grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+  align-items: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar span {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  border-radius: 999px !important;
+  background: #e8dfdb !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar span::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: 0 auto 0 0 !important;
+  width: var(--dot-fill, 0%) !important;
+  border-radius: inherit !important;
+  background: linear-gradient(90deg, var(--coeff-accent) 0%, #df2029 100%) !important;
+}
+
+
+body.coefficients-page .article-content .coefficient-result {
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-result::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: 0 auto auto 0 !important;
+  width: 100% !important;
+  height: 12px !important;
+  background: linear-gradient(
+    90deg,
+    rgba(196, 15, 25, 0.95) 0%,
+    rgba(196, 15, 25, 0.18) 74%,
+    rgba(196, 15, 25, 0) 100%
+  ) !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-header {
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-heading {
+  min-width: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-score {
+  gap: 16px !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter {
+  background: linear-gradient(180deg, #fffefe 0%, #fff7f7 100%) !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-track {
+  position: relative !important;
+  width: 100% !important;
+  height: 18px !important;
+  border-radius: 999px !important;
+  background: #e7ddd8 !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-fill {
+  display: block !important;
+  height: 100% !important;
+  border-radius: inherit !important;
+  background: linear-gradient(90deg, var(--coeff-accent) 0%, #ee2020 100%) !important;
+  box-shadow: 0 8px 18px rgba(196, 15, 25, 0.2) !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row {
+  border-bottom: 1px solid rgba(109, 98, 93, 0.12) !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row:last-child {
+  padding-bottom: 0 !important;
+  border-bottom: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-bar {
+  position: relative !important;
+  width: 100% !important;
+  height: 18px !important;
+  border-radius: 999px !important;
+  background: #ece1dc !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-bar span {
+  display: block !important;
+  height: 100% !important;
+  border-radius: inherit !important;
+  background: linear-gradient(90deg, var(--coeff-accent) 0%, #ef2121 100%) !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-empty {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  background: var(--coeff-panel-alt) !important;
+  color: var(--coeff-muted) !important;
+  line-height: 1.4 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-empty i {
+  color: var(--coeff-accent) !important;
+}
+
+@media (max-width: 1180px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    position: static !important;
+  }
+}
+
+@media (max-width: 860px) {
+  body.coefficients-page .article-content .coefficient-table-head,
+  body.coefficients-page .article-content .coefficient-score-field {
+    grid-template-columns: minmax(170px, 1fr) 82px 82px 94px minmax(140px, 0.9fr) !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-table-head > span,
+  body.coefficients-page .article-content .coefficient-score-field > * {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result {
+    padding: 22px !important;
+    border-radius: 28px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-value {
+    font-size: 64px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.coefficients-page .article-content .coefficient-table-head {
+    display: none !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-fields {
+    display: grid !important;
+    gap: 12px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-score-field {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0 !important;
+    border: 1px solid var(--coeff-border) !important;
+    border-radius: 20px !important;
+    overflow: hidden !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-score-field > .coefficient-exam-name {
+    grid-column: 1 / -1 !important;
+    border-bottom: 1px solid rgba(109, 98, 93, 0.1) !important;
+    background: #fffaf8 !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-score-field
+    > :is(small, .coefficient-minimum, .coefficient-input-wrap, .coefficient-impact) {
+    position: relative !important;
+    padding-top: 28px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-score-field
+    > :is(small, .coefficient-minimum, .coefficient-input-wrap, .coefficient-impact)::before {
+    position: absolute !important;
+    top: 10px !important;
+    left: 10px !important;
+    font-size: 11px !important;
+    line-height: 1 !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    color: var(--coeff-muted) !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-score-field > small::before {
+    content: 'Коефіцієнт' !important;
+  }
+  body.coefficients-page .article-content .coefficient-score-field > .coefficient-minimum::before {
+    content: 'Мінімум' !important;
+  }
+  body.coefficients-page
+    .article-content
+    .coefficient-score-field
+    > .coefficient-input-wrap::before {
+    content: 'Ваш бал' !important;
+  }
+  body.coefficients-page .article-content .coefficient-score-field > .coefficient-impact::before {
+    content: 'Вплив' !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-impact {
+    grid-column: 1 / -1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-meta,
+  body.coefficients-page .article-content .coefficient-result-header,
+  body.coefficients-page .article-content .coefficient-result-score-main {
+    gap: 12px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-meta,
+  body.coefficients-page .article-content .coefficient-result-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-max,
+  body.coefficients-page .article-content .coefficient-meter-percent {
+    font-size: 22px !important;
+  }
+}
+
+
+@media (max-width: 1540px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: 1fr !important;
+    gap: 22px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > h2,
+  body.coefficients-page .article-content .coefficient-calculator > p,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-row: auto !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+@media (min-width: 1181px) {
+  body.coefficients-page .article-content .coefficient-result-header {
+    align-items: flex-start !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-heading {
+    display: grid !important;
+    grid-template-columns: 52px minmax(0, 1fr) !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-label {
+    min-width: 0 !important;
+    font-size: 18px !important;
+    line-height: 1.25 !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+@media (max-width: 1540px) and (min-width: 641px) {
+  body.coefficients-page .article-content .coefficient-table-head,
+  body.coefficients-page .article-content .coefficient-score-field {
+    grid-template-columns: minmax(220px, 1.35fr) 102px 90px 112px minmax(180px, 1fr) !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-table-head > span,
+  body.coefficients-page .article-content .coefficient-score-field > * {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-exam-name span {
+    font-size: 16px !important;
+  }
+}
+
+                                                             
+                                                                             
+                                                                           
+body.coefficients-page .article-content .coefficient-page {
+  container-type: inline-size;
+}
+
+@container (max-width: 1100px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > h2,
+  body.coefficients-page .article-content .coefficient-calculator > p,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-row: auto !important;
+    position: relative !important;
+    top: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+                                                      
+@media (max-width: 1600px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    position: relative !important;
+    top: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
+
+                                                                 
+body.coefficients-page .article-content .coefficient-result-heading,
+body.coefficients-page .article-content .coefficient-result .result-label {
+  min-width: 0 !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-label {
+  white-space: normal !important;
+}
+
+                                                                              
+body.coefficients-page .article-content .coefficient-fields {
+  overflow-x: auto !important;
+  scrollbar-width: thin !important;
+}
+
+                                                                               
+body.coefficients-page .article-content .coefficient-exam-name {
+  white-space: normal !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name span {
+  display: -webkit-box !important;
+  white-space: normal !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  -webkit-box-orient: vertical !important;
+}
+
+@media (max-width: 720px) {
+  body.coefficients-page .article-content .coefficient-table-head,
+  body.coefficients-page .article-content .coefficient-score-field {
+    min-width: 0 !important;
+  }
+}
+
+
+@media (min-width: 641px) {
+  body.coefficients-page .article-content .coefficient-table-head,
+  body.coefficients-page .article-content .coefficient-score-field {
+    grid-template-columns: minmax(190px, 0.95fr) 98px 86px 104px minmax(162px, 0.88fr) !important;
+  }
+}
+
+body.coefficients-page .article-content .coefficient-result::before {
+  display: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-header {
+  display: block !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-icon {
+  flex: 0 0 auto !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #e11019 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-label {
+  color: #241f1d !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-score-main {
+  flex-wrap: nowrap !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-value {
+  margin: 0 !important;
+  font-weight: 900 !important;
+  color: #e11019 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-max {
+  font-weight: 700 !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter,
+body.coefficients-page .article-content .coefficient-result-breakdown {
+  margin: 0 !important;
+  border: 1px solid #d8d1cb !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-meta {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  margin-bottom: 28px !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-label-wrap {
+  display: grid !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-title,
+body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+  display: block !important;
+  margin: 0 !important;
+  font-size: 26px !important;
+  line-height: 1.15 !important;
+  font-weight: 800 !important;
+  color: #241f1d !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-note {
+  display: block !important;
+  margin: 0 !important;
+  max-width: 560px !important;
+  font-size: 18px !important;
+  line-height: 1.45 !important;
+  color: #241f1d !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-percent {
+  display: block !important;
+  margin: 0 !important;
+  font-size: 48px !important;
+  line-height: 1 !important;
+  font-weight: 900 !important;
+  color: #e11019 !important;
+  white-space: nowrap !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-track,
+body.coefficients-page .article-content .coefficient-result-row-bar {
+  position: relative !important;
+  width: 100% !important;
+  height: 20px !important;
+  border-radius: 999px !important;
+  background: #ddd7d4 !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-fill,
+body.coefficients-page .article-content .coefficient-result-row-bar span {
+  display: block !important;
+  height: 100% !important;
+  border-radius: inherit !important;
+  background: #e11019 !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row {
+  display: grid !important;
+  padding: 0 !important;
+  margin: 0 0 22px !important;
+  border: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row:last-child {
+  margin-bottom: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-top {
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-top span {
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+  color: #241f1d !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-top strong {
+  line-height: 1 !important;
+  font-weight: 800 !important;
+  color: #241f1d !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 640px) {
+  body.coefficients-page .article-content .coefficient-result-heading {
+    gap: 14px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-icon {
+    font-size: 42px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-label {
+    font-size: 22px !important;
+    max-width: 240px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-score-main {
+    gap: 12px !important;
+    flex-wrap: wrap !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-max {
+    margin-bottom: 8px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter,
+  body.coefficients-page .article-content .coefficient-result-breakdown {
+    padding: 20px 18px 18px !important;
+    border-radius: 22px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-meta {
+    flex-direction: column !important;
+    gap: 12px !important;
+    margin-bottom: 20px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-title,
+  body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+    font-size: 22px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-note,
+  body.coefficients-page .article-content .coefficient-result-row-top span {
+    font-size: 16px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-percent {
+    font-size: 38px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-row-top strong {
+    font-size: 20px !important;
+  }
+}
+
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-meta {
+  justify-content: stretch !important;
+  margin: 0 0 28px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-label-wrap {
+  display: contents !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-title {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  color: #241f1d !important;
+  font-size: 26px !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-percent {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: end !important;
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  color: #e11019 !important;
+  font-weight: 900 !important;
+  letter-spacing: normal !important;
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-note {
+  grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
+  text-align: left !important;
+  white-space: normal !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-track {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-track
+  > .coefficient-meter-fill {
+  position: absolute !important;
+  inset: 0 auto 0 0 !important;
+  display: block !important;
+  width: var(--meter-fill, 0%) !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: inherit !important;
+  background: #e11019 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: width 0.2s ease !important;
+}
+
+@media (max-width: 640px) {
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-meta {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    column-gap: 14px !important;
+    row-gap: 12px !important;
+    margin-bottom: 20px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-title {
+    font-size: 22px !important;
+    white-space: normal !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-percent {
+    font-size: 38px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-note {
+    font-size: 16px !important;
+  }
+}
+
+
+body.coefficients-page .article-content .coefficient-exam-name i {
+  background: transparent !important;
+  border-radius: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  padding: 0 !important;
+}
+
+@media (min-width: 1181px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    gap: 30px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > h2,
+  body.coefficients-page .article-content .coefficient-calculator > p,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields {
+    grid-column: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    max-width: none !important;
+  }
+}
+
+
+body.coefficients-page .article-content .coefficient-calculator {
+  grid-template-areas: none !important;
+  padding: 22px !important;
+  column-gap: 20px !important;
+  row-gap: 14px !important;
+}
+
+body.coefficients-page .article-content .coefficient-calculator > h2,
+body.coefficients-page .article-content .coefficient-calculator > p,
+body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls,
+body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields,
+body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+  grid-area: auto !important;
+}
+
+body.coefficients-page .article-content .coefficient-calculator > h2 {
+  font-size: clamp(34px, 4.1cqi, 42px) !important;
+  line-height: 1.02 !important;
+}
+
+body.coefficients-page .article-content .coefficient-calculator > p {
+  max-width: 620px !important;
+  font-size: 14px !important;
+  line-height: 1.42 !important;
+}
+
+body.coefficients-page .article-content .coefficient-fields {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head,
+body.coefficients-page .article-content .coefficient-score-field {
+  min-width: 0 !important;
+  grid-template-columns: 28% 21% 18% 17% 16% !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head > span {
+  padding: 12px 7px !important;
+  font-size: 9px !important;
+  line-height: 1.08 !important;
+  letter-spacing: 0.015em !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field {
+  min-height: 66px !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > * {
+  padding: 10px 7px !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name {
+  gap: 7px !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name span {
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+  -webkit-line-clamp: 1 !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name i {
+  font-size: 12px !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > small,
+body.coefficients-page .article-content .coefficient-score-field > .coefficient-minimum,
+body.coefficients-page .article-content .coefficient-impact-value {
+  font-size: 12px !important;
+}
+
+body.coefficients-page .article-content .coefficient-input-wrap input {
+  width: 54px !important;
+  height: 38px !important;
+  padding: 0 5px !important;
+  border-radius: 10px !important;
+  font-size: 15px !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact {
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 6px !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar {
+  gap: 3px !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar span {
+  height: 6px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result {
+  margin: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-label {
+  max-width: 205px !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter,
+body.coefficients-page .article-content .coefficient-result-breakdown {
+  padding: 20px 20px 18px !important;
+  border-radius: 22px !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter {
+  margin-bottom: 18px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-track,
+body.coefficients-page .article-content .coefficient-result-row-bar {
+  height: 14px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+  margin-bottom: 18px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-empty {
+  padding: 12px 14px !important;
+  border-radius: 14px !important;
+  font-size: 12px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row {
+  gap: 10px !important;
+  margin-bottom: 16px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-top span {
+  font-size: 14px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-row-top strong {
+  font-size: 15px !important;
+}
+
+@container (min-width: 780px) {
+  body.coefficients-page .article-content .coefficient-calculator > h2 {
+    grid-column: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > p {
+    grid-column: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls {
+    grid-column: 1 !important;
+  }
+}
+
+@container (max-width: 779px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    position: static !important;
+    width: 100% !important;
+  }
+}
+
+
+@container (min-width: 780px) {
+  body.coefficients-page .article-content .coefficient-meter {
+    margin-bottom: 16px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-meta {
+    gap: 10px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-note,
+  body.coefficients-page .article-content .coefficient-result-empty,
+  body.coefficients-page .article-content .coefficient-result-row-top span {
+    line-height: 1.35 !important;
+  }
+}
+
+
+@container (min-width: 780px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    display: grid !important;
+    grid-template-rows: auto auto auto auto !important;
+    column-gap: 18px !important;
+    row-gap: 14px !important;
+    align-items: start !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > h2,
+  body.coefficients-page .article-content .coefficient-calculator > p,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > h2 {
+    grid-row: 1 !important;
+    max-width: none !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > p {
+    grid-row: 2 !important;
+    max-width: none !important;
+    font-size: 14px !important;
+    line-height: 1.42 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls {
+    grid-row: 3 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields {
+    grid-column: 1 !important;
+    grid-row: 4 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 2 !important;
+    grid-row: 4 !important;
+    position: relative !important;
+    top: auto !important;
+    margin-top: 112px !important;
+    width: 100% !important;
+    align-self: start !important;
+  }
+}
+
+@media (min-width: 1181px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    display: grid !important;
+    grid-template-rows: auto auto auto auto !important;
+    column-gap: 18px !important;
+    row-gap: 14px !important;
+    align-items: start !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > h2,
+  body.coefficients-page .article-content .coefficient-calculator > p,
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-controls {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-fields {
+    grid-column: 1 !important;
+    grid-row: 4 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-calculator > .coefficient-result {
+    grid-column: 2 !important;
+    grid-row: 4 !important;
+    position: relative !important;
+    top: auto !important;
+    margin-top: 112px !important;
+    width: 100% !important;
+    align-self: start !important;
+  }
+}
+
+
+@container (min-width: 780px) {
+  body.coefficients-page .article-content .coefficient-result-header {
+    border-bottom: 1px solid #ebe3df !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-heading {
+    gap: 10px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-label {
+    max-width: none !important;
+    letter-spacing: -0.015em !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-score {
+    border-bottom: 1px solid #ebe3df !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-score-main {
+    gap: 10px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-value {
+    font-size: 64px !important;
+    line-height: 0.86 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-max {
+    margin: 0 0 5px !important;
+    font-size: 17px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-meta {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: start !important;
+    column-gap: 10px !important;
+    row-gap: 6px !important;
+    margin-bottom: 12px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter-label-wrap {
+    gap: 7px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-title,
+  body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+    line-height: 1.18 !important;
+    letter-spacing: -0.01em !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-percent {
+    font-size: 20px !important;
+    line-height: 1 !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-note {
+    max-width: none !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+    color: #615752 !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-track,
+  body.coefficients-page .article-content .coefficient-result-row-bar {
+    height: 10px !important;
+    border: 1px solid #d8d0cc !important;
+    background: #e9e4e1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+    margin-bottom: 12px !important;
+    padding-bottom: 10px !important;
+    border-bottom: 1px solid #ebe3df !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-empty {
+    width: 100% !important;
+    padding: 12px !important;
+    border: 1px solid #e1d6d1 !important;
+    border-radius: 14px !important;
+    background: #fffafa !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-empty i {
+    font-size: 13px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-row {
+    gap: 7px !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-row-top span {
+    font-size: 11.5px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-row-top strong {
+    font-size: 12px !important;
+  }
+}
+
+
+@container (min-width: 780px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: minmax(0, 1fr) 364px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-heading {
+    display: grid !important;
+    grid-template-columns: 44px minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    column-gap: 12px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-icon {
+    width: 44px !important;
+    height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 30px !important;
+    line-height: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-label {
+    display: flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    font-size: 15px !important;
+    line-height: 1.12 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter,
+  body.coefficients-page .article-content .coefficient-result-breakdown {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 18px !important;
+    border-radius: 20px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter {
+    margin: 0 0 14px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-breakdown {
+    margin: 0 !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-title,
+  body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+    font-size: 15px !important;
+  }
+
+  body.coefficients-page
+    .article-content
+    .coefficient-result
+    .coefficient-meter
+    .coefficient-meter-note,
+  body.coefficients-page .article-content .coefficient-result-empty,
+  body.coefficients-page .article-content .coefficient-result-row-top span {
+    font-size: 12px !important;
+  }
+}
+
+@media (min-width: 1181px) {
+  body.coefficients-page .article-content .coefficient-calculator {
+    grid-template-columns: minmax(0, 1fr) 364px !important;
+  }
+}
+
+
+@container (min-width: 780px) {
+  body.coefficients-page .article-content .coefficient-result {
+    padding: 16px !important;
+    border: 1.5px solid #cfbfb8 !important;
+    border-radius: 28px !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-header {
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result-score {
+    margin: 0 0 12px !important;
+    padding: 0 0 12px !important;
+    border: 0 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-meter,
+  body.coefficients-page .article-content .coefficient-result-breakdown {
+    border: 1.5px solid #cfbfb8 !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+}
+
+@media (min-width: 1181px) {
+  body.coefficients-page .article-content .coefficient-result {
+    padding: 16px !important;
+    border: 1.5px solid #cfbfb8 !important;
+    border-radius: 28px !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+}
+
+
+body.coefficients-page .article-content .coefficient-result .coefficient-meter,
+body.coefficients-page .article-content .coefficient-result .coefficient-result-breakdown {
+  padding-left: 6px !important;
+  padding-right: 6px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-empty {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+
+body.coefficients-page .article-content .coefficient-result-heading {
+  column-gap: 12px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-label {
+  margin: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-score {
+  border-bottom: 1px solid #e7ddd8 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-meter {
+  padding-bottom: 16px !important;
+  border-bottom: 1px solid #e7ddd8 !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-meta {
+  column-gap: 12px !important;
+  row-gap: 8px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-breakdown {
+  padding-top: 16px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-breakdown h3 {
+  margin-bottom: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-empty i {
+  margin-top: 2px !important;
+}
+
+
+body.coefficients-page .article-content .coefficient-result {
+  box-sizing: border-box !important;
+}
+
+body.coefficients-page .article-content .coefficient-result {
+  padding: 26px 26px 24px !important;
+  border: 1.5px solid #ddd4ce !important;
+  border-radius: 32px !important;
+  background: #fff !important;
+  box-shadow: 0 18px 38px rgba(52, 35, 28, 0.08) !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-header {
+  margin: 0 0 20px !important;
+  padding: 0 0 18px !important;
+  border-bottom: 1px solid #ece4df !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-heading {
+  display: grid !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-icon {
+  width: 44px !important;
+  height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 30px !important;
+  line-height: 1 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-label {
+  min-height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+  line-height: 1.15 !important;
+  font-weight: 800 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-score {
+  border: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-value {
+  letter-spacing: -0.06em !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-max {
+  color: #171717 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-meter,
+body.coefficients-page .article-content .coefficient-result .coefficient-result-breakdown {
+  margin: 0 !important;
+  padding: 22px 18px 18px !important;
+  border: 1.5px solid #e4dcd7 !important;
+  border-radius: 22px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-meter {
+  margin-bottom: 18px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-meta {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: start !important;
+  gap: 12px !important;
+  margin-bottom: 18px !important;
+}
+
+body.coefficients-page .article-content .coefficient-meter-label-wrap {
+  gap: 10px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-title,
+body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+  line-height: 1.15 !important;
+  font-weight: 800 !important;
+  color: #171717 !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-note {
+  max-width: 215px !important;
+  font-size: 12px !important;
+  line-height: 1.45 !important;
+  color: #6c625d !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-percent {
+  line-height: 1 !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-track {
+  height: 12px !important;
+  border: 1px solid #ddd4ce !important;
+  border-radius: 999px !important;
+  background: #efebe8 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-breakdown h3 {
+  margin: 0 0 14px !important;
+  padding: 0 0 14px !important;
+  border-bottom: 1px solid #ece4df !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-empty {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  padding: 12px 8px 6px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  text-align: center !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  color: #7a716c !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .coefficient-result-empty i {
+  margin: 0 !important;
+  font-size: 26px !important;
+  color: #c9c4c0 !important;
+}
+
+@media (max-width: 640px) {
+  body.coefficients-page .article-content .coefficient-result {
+    padding: 22px 20px !important;
+    border-radius: 28px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .coefficient-meter,
+  body.coefficients-page .article-content .coefficient-result .coefficient-result-breakdown {
+    padding: 20px 16px 16px !important;
+  }
+}
+
+
+body.coefficients-page .article-content .coefficient-result .fa-circle-info,
+body.coefficients-page .article-content .coefficient-result .fa-info,
+body.coefficients-page .article-content .coefficient-result .fa-solid.fa-circle-info,
+body.coefficients-page .article-content .coefficient-result .fa-regular.fa-circle-info,
+body.coefficients-page .article-content .coefficient-result [class*='result-info'] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-header {
+  padding-right: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-heading {
+  grid-template-columns: 40px minmax(0, 1fr) !important;
+  justify-content: start !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-label {
+  font-size: 15px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-score {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 0 20px !important;
+  padding: 8px 0 2px !important;
+}
+
+body.coefficients-page .article-content .coefficient-result-score-main {
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: flex-end !important;
+  width: auto !important;
+  margin: 0 auto !important;
+  gap: 10px !important;
+  text-align: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-value {
+  font-size: 76px !important;
+  line-height: 0.9 !important;
+}
+
+body.coefficients-page .article-content .coefficient-result .result-max {
+  margin: 0 0 8px !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-title,
+body.coefficients-page .article-content .coefficient-result-breakdown h3 {
+  font-size: 14px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-percent {
+  font-size: 22px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-result
+  .coefficient-meter
+  .coefficient-meter-note,
+body.coefficients-page .article-content .coefficient-result .coefficient-result-empty {
+  font-size: 11px !important;
+}
+
+@media (max-width: 640px) {
+  body.coefficients-page .article-content .coefficient-result .result-value {
+    font-size: 68px !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-result .result-max {
+    font-size: 16px !important;
+  }
+}
+
+
+body.coefficients-page .article-content .coefficient-threshold-alert {
+  display: grid !important;
+  align-items: start !important;
+  gap: 11px !important;
+  margin: 18px 0 0 !important;
+  padding: 16px 2px 0 !important;
+  border: 0 !important;
+  border-top: 1px solid #e7ddd8 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #241f1d !important;
+}
+
+body.coefficients-page .article-content .coefficient-threshold-alert-content {
+  display: grid !important;
+  gap: 4px !important;
+  min-width: 0 !important;
+  padding-top: 1px !important;
+}
+
+body.coefficients-page .article-content .coefficient-threshold-alert-label {
+  display: block !important;
+  margin: 0 !important;
+  color: #8f141a !important;
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.045em !important;
+  text-transform: uppercase !important;
+}
+
+body.coefficients-page .article-content .coefficient-threshold-alert-subjects {
+  display: block !important;
+  margin: 0 !important;
+  color: #241f1d !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+  font-weight: 700 !important;
+  overflow-wrap: anywhere !important;
+}
+
+
+body.coefficients-page .article-content .coefficient-threshold-alert {
+  grid-template-columns: 20px minmax(0, 1fr) !important;
+  column-gap: 10px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-threshold-alert-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 20px !important;
+  height: 20px !important;
+  margin-top: 1px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #c40f19 !important;
+  font-size: 13px !important;
+  line-height: 1 !important;
+}
+
+
+body.coefficients-page .article-content .coefficient-result [class*='result-info'],
+body.coefficients-page .article-content .coefficient-result .fa-circle-info,
+body.coefficients-page .article-content .coefficient-result .fa-info-circle,
+body.coefficients-page .article-content .coefficient-result .fa-info,
+body.coefficients-page
+  .article-content
+  .coefficient-result-header
+  > :not(.coefficient-result-heading),
+body.coefficients-page
+  .article-content
+  .coefficient-result-heading
+  > :not(.coefficient-result-icon):not(.result-label) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+
+body.coefficients-page .article-content .coefficient-result .result-label::after,
+body.coefficients-page .article-content .coefficient-result .result-label::before {
+  content: none !important;
+  display: none !important;
+}
+
+                                                                       
+body.coefficients-page .article-content .coefficient-directory.coefficient-directory-modern {
+  display: block !important;
+  margin-top: 0 !important;
+  padding: clamp(24px, 2.6vw, 34px) !important;
+}
+
+body.coefficients-page .article-content .coefficient-directory-lead {
+  display: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-shell {
+  display: grid !important;
+  gap: 18px !important;
+  margin: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar {
+  position: static !important;
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1.45fr) repeat(4, minmax(170px, 0.85fr)) !important;
+  gap: 20px 24px !important;
+  align-items: end !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 0 18px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #e5dfdb !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading {
+  grid-column: 1 / -1 !important;
+  margin: 0 0 2px !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading h2 {
+  white-space: nowrap;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading::after {
+  margin-top: 14px !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-field {
+  display: grid !important;
+  gap: 10px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-field > span:first-child {
+  color: #7d8799 !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1.2 !important;
+  text-transform: uppercase !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-control {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  min-width: 0 !important;
+  min-height: 48px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #cfd5df !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-control-search {
+  padding-left: 42px !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-control-search > i {
+  position: absolute !important;
+  left: 10px !important;
+  top: 50% !important;
+  z-index: 1 !important;
+  margin: 0 !important;
+  color: #d51e2b !important;
+  font-size: 18px !important;
+  transform: translateY(-50%) !important;
+  pointer-events: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-control :where(input, select) {
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 48px !important;
+  margin: 0 !important;
+  padding: 0 38px 0 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #221f20 !important;
+  font: inherit !important;
+  font-size: 15px !important;
+  font-weight: 650 !important;
+  text-overflow: ellipsis !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-control-search input {
+  padding-right: 8px !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-control:focus-within {
+  border-bottom-color: #d51e2b !important;
+  box-shadow: inset 0 -1px 0 #d51e2b !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-tools {
+  grid-column: 1 / -1 !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-reset {
+  display: inline-flex !important;
+  flex-direction: row-reverse !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 36px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #d51e2b !important;
+  box-shadow: none !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-panel {
+  margin: 0 !important;
+}
+
+                                                                            
+body.coefficients-page .article-content .coefficient-fields {
+  display: block !important;
+  overflow: hidden !important;
+  border: 1px solid #dfe3ea !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+  box-shadow: 0 10px 28px rgba(27, 31, 39, 0.045) !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head,
+body.coefficients-page .article-content .coefficient-score-field {
+  display: grid !important;
+  grid-template-columns: minmax(0, 26%) minmax(0, 24%) minmax(0, 18%) minmax(0, 15%) minmax(0, 17%) !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  gap: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head {
+  min-height: 88px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #dfe3ea !important;
+  border-radius: 0 !important;
+  background: #f6f7f9 !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head > span {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  min-width: 0 !important;
+  padding: 16px 24px !important;
+  border: 0 !important;
+  color: #687284 !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1.15 !important;
+  text-transform: uppercase !important;
+  white-space: normal !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head > span:nth-child(2),
+body.coefficients-page .article-content .coefficient-table-head > span:nth-child(3),
+body.coefficients-page .article-content .coefficient-table-head > span:nth-child(4) {
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-table-head > span:nth-child(2) {
+  padding-inline: 12px !important;
+  white-space: nowrap !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field {
+  min-height: 112px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid #e7eaf0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field:last-child {
+  border-bottom: 0 !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field:hover {
+  background: #fff !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field::before {
+  display: none !important;
+  content: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > * {
+  min-width: 0 !important;
+  min-height: 112px !important;
+  margin: 0 !important;
+  padding: 18px 24px !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name {
+  display: grid !important;
+  grid-template-columns: 22px minmax(0, 1fr) !important;
+  gap: 10px !important;
+  align-items: center !important;
+  justify-content: start !important;
+  text-align: left !important;
+}
+
+body.coefficients-page .article-content .coefficient-exam-name span {
+  color: #242226 !important;
+  font-size: 16px !important;
+  font-weight: 750 !important;
+  line-height: 1.3 !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: nowrap !important;
+  -webkit-line-clamp: unset !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > small,
+body.coefficients-page .article-content .coefficient-score-field > .coefficient-minimum,
+body.coefficients-page .article-content .coefficient-input-wrap {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-score-field > small,
+body.coefficients-page .article-content .coefficient-score-field > .coefficient-minimum {
+  color: #29272a !important;
+  font-size: 16px !important;
+  font-weight: 750 !important;
+}
+
+body.coefficients-page .article-content .coefficient-input-wrap input {
+  width: 72px !important;
+  height: 56px !important;
+  padding: 0 8px !important;
+  border: 1px solid #d8dce4 !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  color: #242226 !important;
+  font-size: 16px !important;
+  font-weight: 750 !important;
+  text-align: center !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 0 !important;
+  align-items: center !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar {
+  display: grid !important;
+  grid-template-columns: repeat(8, minmax(0, 1fr)) !important;
+  gap: 7px !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-bar span {
+  height: 10px !important;
+  border-radius: 999px !important;
+  background: #e2e5ea !important;
+}
+
+body.coefficients-page .article-content .coefficient-impact-value {
+  display: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-tools {
+  grid-column: 1 / -1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  min-height: 30px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-reset,
+body.coefficients-page .coefficient-directory-modern .ui-reset {
+  margin: 0 !important;
+}
+
+@media (max-width: 1180px) {
+  body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.coefficients-page .coefficient-directory-modern .coeff-directory-field:first-child {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+@media (max-width: 760px) {
+  body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.coefficients-page .coefficient-directory-modern .coeff-directory-field:first-child,
+  body.coefficients-page .coefficient-directory-modern .coeff-directory-tools {
+    grid-column: 1 !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-fields {
+    overflow-x: auto !important;
+  }
+
+  body.coefficients-page .article-content .coefficient-table-head,
+  body.coefficients-page .article-content .coefficient-score-field {
+    min-width: 680px !important;
+  }
+}
+
+                                                                                      
+body.coefficients-page .coefficient-directory-modern > h2,
+body.coefficients-page .coefficient-directory-modern > .coefficient-directory-lead {
+  display: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading {
+  display: block !important;
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading h2 {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: var(--data-ink, #1d1f24) !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: clamp(18px, 1.8vw, 21px) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading::before {
+  content: none !important;
+  display: none !important;
+}
+
+body.coefficients-page .coefficient-directory-modern .coeff-directory-toolbar > .ui-filter-heading::after {
+  content: '' !important;
+  display: block !important;
+  width: 32px !important;
+  height: 3px !important;
+  margin: 16px 0 0 !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: var(--data-accent, #d71920) !important;
+  box-shadow: none !important;
+}
+
+
+                                                                             
+                                                            
+                                                                               
+                                                                                
+body.coefficients-page .article-content .coefficient-directory-rebuilt {
+  --cdr-accent: #d71920;
+  --cdr-ink: #201d1c;
+  --cdr-muted: #7f8898;
+  --cdr-line: #cfd5df;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 28px !important;
+  overflow: visible !important;
+  border: 1px solid rgba(32, 29, 28, 0.10) !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 14px 36px rgba(32, 29, 28, 0.045) !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-shell {
+  display: grid !important;
+  gap: 20px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-toolbar {
+  position: static !important;
+  display: grid !important;
+  grid-template-columns: minmax(260px, 1.45fr) repeat(4, minmax(160px, 0.85fr)) !important;
+  gap: 22px 24px !important;
+  align-items: end !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-filter-heading {
+  grid-column: 1 / -1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-filter-heading h2 {
+  margin: 0 !important;
+  color: var(--cdr-ink) !important;
+  font-size: clamp(24px, 2vw, 30px) !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.025em !important;
+  white-space: normal !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-filter-heading::after {
+  display: block !important;
+  width: 40px !important;
+  height: 3px !important;
+  margin: 14px 0 0 !important;
+  border-radius: 999px !important;
+  background: var(--cdr-accent) !important;
+  content: '' !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-field {
+  display: grid !important;
+  grid-template-rows: auto 48px !important;
+  gap: 7px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-field > span:first-child {
+  color: var(--cdr-muted) !important;
+  font-size: 12px !important;
+  font-weight: 750 !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.045em !important;
+  text-transform: uppercase !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-control {
+  position: relative !important;
+  display: block !important;
+  min-width: 0 !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-control-search {
+  padding-left: 42px !important;
+  border-bottom: 1px solid var(--cdr-line) !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-control-search > i {
+  position: absolute !important;
+  left: 10px !important;
+  top: 50% !important;
+  z-index: 2 !important;
+  right: auto !important;
+  bottom: auto !important;
+  margin: 0 !important;
+  color: var(--cdr-accent) !important;
+  font-size: 19px !important;
+  line-height: 1 !important;
+  transform: translateY(-50%) !important;
+  pointer-events: none !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-control-search input[type='search'] {
+  display: block !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 8px 0 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--cdr-ink) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-control-search:focus-within {
+  border-bottom-color: var(--cdr-accent) !important;
+  box-shadow: inset 0 -1px 0 var(--cdr-accent) !important;
+}
+
+                                                                               
+body.coefficients-page .coefficient-directory-rebuilt select.ui-custom-select__native {
+  position: absolute !important;
+  width: 1px !important;
+  min-width: 1px !important;
+  height: 1px !important;
+  min-height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-custom-select {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-custom-select__trigger {
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 4px 0 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--cdr-line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--cdr-ink) !important;
+  font-size: 15px !important;
+  font-weight: 650 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-custom-select__trigger:hover {
+  border-bottom-color: #aeb6c2 !important;
+  box-shadow: none !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-custom-select__trigger:focus-visible,
+body.coefficients-page .coefficient-directory-rebuilt .ui-custom-select.is-open .ui-custom-select__trigger {
+  border-bottom-color: var(--cdr-accent) !important;
+  box-shadow: inset 0 -1px 0 var(--cdr-accent) !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .ui-custom-select__chevron {
+  flex: 0 0 22px !important;
+  width: 22px !important;
+  height: 22px !important;
+  background: transparent !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-tools {
+  grid-column: 1 / -1 !important;
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset {
+  position: relative !important;
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 36px !important;
+  margin: 0 !important;
+  padding: 0 0 4px !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--cdr-accent) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset::after {
+  position: absolute !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  height: 2px !important;
+  border-radius: 999px !important;
+  background: currentColor !important;
+  content: '' !important;
+  transform: scaleX(0) !important;
+  transform-origin: left center !important;
+  transition: transform 260ms ease !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset:hover::after,
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset:focus-visible::after {
+  transform: scaleX(1) !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset i {
+  display: inline-block !important;
+  transform-origin: 50% 50% !important;
+  transition: transform 900ms cubic-bezier(0.2, 0.7, 0.2, 1) !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset:hover i,
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-reset:focus-visible i {
+  transform: rotate(-360deg) !important;
+}
+
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-panel,
+body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-list {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 1180px) {
+  body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  body.coefficients-page .article-content .coefficient-directory-rebuilt {
+    padding: 22px 18px !important;
+  }
+  body.coefficients-page .coefficient-directory-rebuilt .coeff-directory-toolbar {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+}

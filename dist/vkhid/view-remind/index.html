@@ -1,0 +1,170 @@
+<!doctype html>
+
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Нагадати логін</title>
+    <meta
+      content="Пошук логіна облікового запису за контактними даними, зазначеними під час реєстрації."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="../../js/main.js?v=20260716-4" type="module"></script>
+    <link href="../../css/main.css" rel="stylesheet" />
+    <link href="../../css/components/route-normalization.css?v=pagination-modern-20260715" rel="stylesheet" />
+    <link href="../../css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="../../css/components/data-system.css" rel="stylesheet" />
+      <link href="../../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+      <link href="../../css/pages/account.css?v=20260716-auth-2" rel="stylesheet" />
+    <link href="../../css/components/shared-ui-contract.css?v=20260716-reset-visibility-1" rel="stylesheet" />
+    <link href="../../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+</head>
+  <body class="auth-page admissions-layout site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section aria-labelledby="page-title" class="page-hero site-page-hero" id="top">
+        <div class="container faq-standard-shell site-hero-shell">
+          <h1 class="page-title" id="page-title">Нагадати логін</h1>
+          <p>
+            Пошук логіна облікового запису за контактними даними, зазначеними під час реєстрації.
+          </p>
+        </div>
+      </section>
+      <section class="faq-main-section site-page-main" id="main">
+        <div class="container content-layout faq-standard-layout inner site-layout">
+          <applicant-sidebar></applicant-sidebar>
+          <article class="account-auth-shell content-card article-content site-content-column">
+            <section
+              class="account-lead-card unified-info-block unified-info-lead site-info-block primary-info-block"
+            >
+              <div class="unified-info-head site-info-head">
+                <span aria-hidden="true" class="unified-info-icon"
+                  ><i class="fa-solid fa-user-tag"></i></span
+                ><span class="account-eyebrow rz-kicker">Відновлення доступу</span>
+                <h2>Знайти логін за контактними даними</h2>
+              </div>
+              <div class="site-info-description">
+                <p>
+                  Вкажіть email, який використовувався під час реєстрації. Телефон допоможе уточнити
+                  обліковий запис, якщо email використовувався в кількох зверненнях. Для безпеки
+                  сторінка не показує, чи існує обліковий запис із такими даними.
+                </p>
+              </div>
+              <section class="account-status-card">
+                <div class="account-status-item">
+                  <span class="account-status-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                  <div>
+                    <span class="account-status-label">Безпека</span
+                    ><strong>Не повідомляйте код або посилання стороннім особам</strong>
+                  </div>
+                </div>
+                <div class="account-status-item">
+                  <span class="account-status-icon"><i class="fa-regular fa-clock"></i></span>
+                  <div>
+                    <span class="account-status-label">Термін дії</span
+                    ><strong>Посилання для відновлення має обмежений час дії</strong>
+                  </div>
+                </div>
+              </section>
+            </section>
+            <div class="account-workspace account-reset-layout">
+              <div class="account-main-stack">
+                <section aria-labelledby="reset-form-title" class="account-form-card">
+                  <div class="account-form-card__head">
+                    <div>
+                      <span class="account-eyebrow">Нагадати логін</span>
+                      <h2 id="reset-form-title">Знайти логін за контактними даними</h2>
+                      <p>
+                        Після надсилання перевірте вхідні, спам і промо-розділи пошти. Повторний
+                        запит варто робити лише після кількох хвилин очікування.
+                      </p>
+                    </div>
+                  </div>
+                  <form action="#" class="account-form" method="post" novalidate="">
+                    <div class="account-field">
+                      <label for="email">Email</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-envelope"></i
+                        ><input
+                          autocomplete="email"
+                          id="email"
+                          name="email"
+                          placeholder="name@example.com"
+                          required=""
+                          type="email"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="phone">Телефон <small>необов’язково</small></label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-phone"></i
+                        ><input
+                          autocomplete="tel"
+                          id="phone"
+                          name="phone"
+                          placeholder="+380 XX XXX XX XX"
+                          type="tel"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-alert">
+                      <i class="fa-solid fa-circle-info"></i>
+                      <div>
+                        Якщо доступ до пошти втрачено, не створюйте дубльований кабінет. Зверніться
+                        до Приймальної комісії через форму звернення.
+                      </div>
+                    </div>
+                    <div class="account-actions site-action-group">
+                      <button class="account-btn-primary site-action-button" type="submit">
+                        <i class="fa-solid fa-user"></i> Нагадати логін</button
+                      ><a class="account-btn-secondary site-action-button" href="../../vkhid/index.html"
+                        ><i class="fa-solid fa-arrow-right-to-bracket"></i> Повернутися до входу</a
+                      >
+                    </div>
+                    <p class="account-form-note">
+                      Інша дія:
+                      <a href="../../reset/index.html">Відновити пароль</a>.
+                    </p>
+                  </form>
+                </section>
+              </div>
+              <section class="account-side-stack">
+                <section
+                  class="account-aside-card unified-info-block unified-info-compact site-info-block secondary-info-block"
+                >
+                  <div class="account-aside-head unified-info-head site-info-head">
+                    <span aria-hidden="true" class="unified-info-icon"
+                      ><i class="fa-solid fa-list-check"></i></span
+                    ><span class="rz-kicker">Підказка</span>
+                    <h3>Перед запитом</h3>
+                  </div>
+                  <ul class="account-checklist">
+                    <li>Переконайтеся, що ввели саме реєстраційний email.</li>
+                    <li>Перевірте розклад роботи поштового сервісу та папку «Спам».</li>
+                    <li>Не відкривайте підозрілі посилання з неофіційних листів.</li>
+                  </ul>
+                </section>
+              </section>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button aria-label="Повернутися нагору" data-icon="↑" id="btt" type="button">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </body>
+</html>

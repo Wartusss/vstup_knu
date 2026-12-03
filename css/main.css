@@ -1,0 +1,29 @@
+@import url('./base/variables.css');
+@import url('./base/reset.css');
+@import url('./base/typography.css');
+@import url('./base/animations.css');
+
+@import url('./layout/shell.css');
+@import url('./layout/header.css');
+@import url('./layout/footer.css');
+
+@import url('./components/navigation.css');
+@import url('./components/buttons.css');
+@import url('./components/cards.css');
+@import url('./components/forms.css');
+@import url('./components/accordions.css');
+
+@import url('./pages/service.css');
+@import url('./pages/special-conditions.css');
+@import url('./pages/news.css?v=20260717-action-motion-1');
+@import url('./pages/rules.css');
+@import url('./pages/schedule.css');
+@import url('./pages/olympiad.css');
+@import url('./pages/coefficients.css');
+@import url('./pages/payment.css');
+@import url('./pages/auth.css');
+@import url('./pages/commissions.css');
+@import url('./pages/meetings.css');
+@import url('./pages/search.css');
+
+@import url('./components/application-base.css');

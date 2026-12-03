@@ -1,0 +1,147 @@
+
+
+@keyframes knuKickerPulse {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes knuHeroSoftCut {
+  0% {
+    transform: translate3d(-3%, 0, 0) skewX(-2deg);
+    opacity: 0.92;
+  }
+  45% {
+    transform: translate3d(0.4%, 0, 0) skewX(-0.6deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(2.2%, 0, 0) skewX(0.8deg);
+    opacity: 0.96;
+  }
+}
+
+@keyframes knuHeroAurora {
+  0%,
+  18% {
+    transform: translate3d(-10%, 0, 0);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.58;
+  }
+  100% {
+    transform: translate3d(8%, 0, 0);
+    opacity: 0.24;
+  }
+}
+
+@keyframes knuHeroParallax {
+  0% {
+    background-position: center right;
+  }
+  100% {
+    background-position: 55% 48%;
+  }
+}
+
+@keyframes knuDiagonalPlane {
+  0% {
+    transform: translate3d(-1.8%, 0, 0) skewX(-1.2deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: translate3d(0.6%, 0, 0) skewX(-0.3deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(2.4%, 0, 0) skewX(0.8deg);
+    opacity: 0.95;
+  }
+}
+
+@keyframes knuLightSweep {
+  0%,
+  20% {
+    transform: translateX(-18%) skewX(-14deg);
+    opacity: 0.1;
+  }
+  48% {
+    transform: translateX(6%) skewX(-14deg);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateX(24%) skewX(-14deg);
+    opacity: 0.16;
+  }
+}
+
+@keyframes faqAnswerIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes homeHeroKenBurns {
+  0% {
+    transform: scale(1.05) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.14) translate3d(-1.4%, -0.8%, 0);
+  }
+}
+
+@keyframes homeHeroGlowDrift {
+  0% {
+    opacity: 0.55;
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    opacity: 0.95;
+    transform: translate3d(-2%, 1.5%, 0);
+  }
+}
+
+@keyframes homeKickerPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes homeFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes studyAccordionOpen {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

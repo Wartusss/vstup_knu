@@ -1,0 +1,557 @@
+<!doctype html>
+
+<html class="js" dir="ltr" lang="uk-ua">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="#760910" name="theme-color" />
+    <title>Приймальна комісія КНУ імені Тараса Шевченка</title>
+    <meta
+      content="Офіційна інформація для вступників КНУ імені Тараса Шевченка: освітні програми, правила прийому, строки, документи та контакти."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/main.css" rel="stylesheet" />
+    <script src="js/main.js?v=20260716-4" type="module"></script>
+    <script src="js/pages/home-program-search.js" type="module"></script>
+    <script src="js/pages/home-interactions.js" type="module"></script>
+    <script defer="" src="js/pages/home-google-map-controls.js"></script>
+    <link href="css/components/route-normalization.css" rel="stylesheet" />
+    <link href="css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="css/components/data-system.css" rel="stylesheet" />
+      <link href="css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+    <link href="css/components/shared-ui-contract.css?v=20260716-reset-visibility-1" rel="stylesheet" />
+    <link href="css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+    <link href="css/pages/home.css?v=20260717-action-motion-1" rel="stylesheet" />
+</head>
+  <body class="admissions-layout home-page site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section aria-labelledby="hero-title" class="admission-hero" id="hero">
+        <div aria-hidden="true" class="admission-hero-media"></div>
+        <div aria-hidden="true" class="admission-hero-shade"></div>
+        <div aria-hidden="true" class="admission-hero-gridlines"></div>
+        <div aria-hidden="true" class="hero-ambient-field">
+          <span class="hero-ambient-ring hero-ambient-ring-a"></span>
+          <span class="hero-ambient-ring hero-ambient-ring-b"></span>
+          <span class="hero-ambient-scan"></span>
+          <span class="hero-ambient-dot hero-ambient-dot-a"></span>
+          <span class="hero-ambient-dot hero-ambient-dot-b"></span>
+          <span class="hero-ambient-dot hero-ambient-dot-c"></span>
+        </div>
+        <div class="container admission-hero-grid">
+          <div class="admission-hero-copy">
+            <div class="admission-hero-kicker"><span></span> Приймальна комісія КНУ</div>
+            <h1 id="hero-title">
+              <span class="hero-title-line"><span>Вступ до КНУ —</span></span>
+              <span class="hero-title-line"><strong>від вибору програми</strong></span>
+              <span class="hero-title-line"><strong>до зарахування.</strong></span>
+            </h1>
+            <p>
+              Офіційні правила, освітні програми, календар вступної кампанії та сервіси для
+              вступників — без зайвих кроків і пошуку по різних джерелах.
+            </p>
+            <div
+              aria-live="polite"
+              class="hero-campaign-status"
+              data-applications-end="2026-08-01"
+              data-applications-start="2026-07-10"
+              data-cabinets-start="2026-07-01"
+              data-enrollment-date="2026-08-13"
+              data-recommendations-date="2026-08-06"
+            >
+              <span aria-hidden="true" class="hero-campaign-status-dot"></span>
+              <p class="hero-campaign-status-copy">
+                <strong data-campaign-status-lead="">Прийом заяв триває</strong>
+                <span data-campaign-status-tail=""
+                  >— до завершення подання документів
+                  <b data-campaign-status-count="">18 днів</b></span
+                >
+              </p>
+            </div>
+            <div aria-label="Основні дії вступника" class="admission-hero-actions">
+              <a class="hero-action hero-action-primary" href="study-programs/index.html"
+                ><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i
+                ><span>Обрати програму</span></a
+              >
+              <a class="hero-action hero-action-secondary" href="#etapy"
+                ><i aria-hidden="true" class="fa-regular fa-calendar"></i
+                ><span>Етапи вступу</span></a
+              >
+            </div>
+          </div>
+          <nav
+            aria-label="Швидкий вибір маршруту вступу"
+            class="hero-route-index"
+            data-active-step="0"
+          >
+            <div class="hero-route-caption">
+              <span>Маршрут вступника</span><small>Оберіть рівень освіти</small>
+            </div>
+            <div aria-hidden="true" class="hero-route-rail"><span></span></div>
+            <a class="is-active" data-hero-route="0" href="#route-bachelor">
+              <span aria-hidden="true" class="hero-route-node"><span>01</span></span>
+              <span><strong>Бакалаврат</strong><small>НМТ, програми, подання заяв</small></span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a data-hero-route="1" href="#route-master">
+              <span aria-hidden="true" class="hero-route-node"><span>02</span></span>
+              <span><strong>Магістратура</strong><small>ЄВІ / ЄФВВ, конкурсний відбір</small></span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a data-hero-route="2" href="#route-tot">
+              <span aria-hidden="true" class="hero-route-node"><span>03</span></span>
+              <span
+                ><strong>Спеціальні умови</strong><small>ТОТ, квоти та освітні центри</small></span
+              >
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </nav>
+        </div>
+        <div aria-hidden="true" class="hero-campaign-signature">
+          <span class="hero-campaign-name">Вступна кампанія</span>
+          <span class="hero-campaign-rule"><i></i></span>
+          <span class="hero-campaign-year"><em>20</em><strong>26</strong></span>
+        </div>
+        <div aria-hidden="true" class="hero-motion-track"><span></span></div>
+      </section>
+      <section aria-label="Пошук та основні сервіси" class="home-command-center">
+        <div class="container">
+          <div class="home-search-shell" data-reveal="">
+            <form
+              action="search/index.html"
+              autocomplete="off"
+              class="knu-program-search"
+              data-programs-source="data/home-programs.json"
+              method="get"
+              role="search"
+            >
+              <label class="sr-only" for="home-program-search">Пошук освітніх програм</label>
+              <div class="knu-search-field">
+                <span aria-hidden="true" class="knu-search-leading-icon"
+                  ><i class="fa-solid fa-magnifying-glass"></i
+                ></span>
+                <input
+                  aria-autocomplete="list"
+                  aria-controls="home-search-results"
+                  aria-expanded="false"
+                  aria-haspopup="listbox"
+                  id="home-program-search"
+                  name="q"
+                  placeholder="Назва програми, спеціальність або факультет"
+                  spellcheck="false"
+                  type="text"
+                />
+                <button
+                  aria-label="Очистити пошук"
+                  class="knu-search-clear"
+                  hidden=""
+                  type="button"
+                >
+                  <i aria-hidden="true" class="fa-solid fa-xmark"></i>
+                </button>
+              </div>
+              <button class="knu-search-submit site-search-submit" type="submit">
+                <span>Знайти</span>
+              </button>
+              <div
+                aria-label="Результати пошуку освітніх програм"
+                aria-live="polite"
+                class="knu-home-search-results"
+                id="home-search-results"
+                role="listbox"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="news-title" class="home-block home-news-section" id="news">
+        <div class="container">
+          <div class="home-section-heading" data-reveal="">
+            <div>
+              <span class="home-eyebrow">Актуально</span>
+              <h2 id="news-title">Новини та оголошення</h2>
+            </div>
+            <a class="home-section-link" href="vsi-novyny/index.html"
+              >Усі новини <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+          <div
+            aria-busy="true"
+            aria-live="polite"
+            class="home-news-grid"
+            data-news-source="data/news-archive.json"
+            id="home-news-feed"
+          >
+            <div class="home-news-loading" role="status">
+              <span></span><span></span><span></span
+              ><span class="sr-only">Завантаження актуальних новин</span>
+            </div>
+            <noscript
+              ><p class="home-news-fallback">
+                Актуальні матеріали доступні на сторінці
+                <a href="vsi-novyny/index.html">«Новини та оголошення»</a>.
+              </p></noscript
+            >
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="routes-title" class="home-block home-routes-section" id="routes">
+        <div class="container">
+          <div class="home-section-heading home-section-heading-left" data-reveal="">
+            <div>
+              <span class="home-eyebrow">Три сценарії вступу</span>
+              <h2 id="routes-title">Обери свій шлях до КНУ</h2>
+              <p>
+                Кожен маршрут містить лише ті сервіси та кроки, що потрібні для обраного рівня
+                вступу.
+              </p>
+            </div>
+          </div>
+          <div class="home-route-grid">
+            <article class="route-card" data-reveal="" id="route-bachelor">
+              <div class="route-card-top">
+                <span>01</span><i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3>Бакалаврат</h3>
+              <p>Перший рівень вищої освіти для випускників шкіл, коледжів і ліцеїв.</p>
+              <ul>
+                <li><i class="fa-regular fa-circle-check"></i> НМТ та конкурсні предмети</li>
+                <li><i class="fa-regular fa-circle-check"></i> Понад 200 освітніх програм</li>
+                <li><i class="fa-regular fa-circle-check"></i> Денна та заочна форми</li>
+              </ul>
+              <a href="study-programs/index.html"
+                >Детальніше про вступ <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </article>
+            <article class="route-card" data-reveal="" id="route-master">
+              <div class="route-card-top">
+                <span>02</span><i class="fa-solid fa-people-group"></i>
+              </div>
+              <h3>Магістратура</h3>
+              <p>Другий рівень вищої освіти для поглиблення професійної спеціалізації.</p>
+              <ul>
+                <li><i class="fa-regular fa-circle-check"></i> ЄВІ, ЄФВВ та фахові іспити</li>
+                <li><i class="fa-regular fa-circle-check"></i> Сучасні магістерські програми</li>
+                <li><i class="fa-regular fa-circle-check"></i> Бюджет і контракт</li>
+              </ul>
+              <a href="rules/index.html"
+                >Детальніше про вступ <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </article>
+            <article class="route-card route-card-special" data-reveal="" id="route-tot">
+              <div class="route-card-top">
+                <span>03</span><i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <h3>ТОТ і території активних бойових дій</h3>
+              <p>Окремі умови вступу, спеціальні квоти та підтримка освітніх центрів.</p>
+              <ul>
+                <li><i class="fa-regular fa-circle-check"></i> Спеціальні умови участі</li>
+                <li><i class="fa-regular fa-circle-check"></i> Підтримка на всіх етапах</li>
+                <li><i class="fa-regular fa-circle-check"></i> Індивідуальний підхід</li>
+              </ul>
+              <a href="special-conditions/index.html"
+                >Детальніше про умови <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="timeline-title" class="home-block home-timeline" id="etapy">
+        <div class="container">
+          <div class="home-section-heading timeline-heading" data-reveal="">
+            <div>
+              <span class="home-eyebrow">Календар вступника</span>
+              <h2 id="timeline-title">Етапи вступної кампанії 2026</h2>
+            </div>
+            <div aria-label="Оберіть рівень освіти" class="timeline-tabs" role="tablist">
+              <button
+                aria-controls="timeline-bachelor"
+                aria-selected="true"
+                class="is-active"
+                id="timeline-tab-bachelor"
+                role="tab"
+                type="button"
+              >
+                Бакалаврат
+              </button>
+              <button
+                aria-controls="timeline-master"
+                aria-selected="false"
+                id="timeline-tab-master"
+                role="tab"
+                type="button"
+              >
+                Магістратура
+              </button>
+            </div>
+          </div>
+          <div
+            aria-labelledby="timeline-tab-bachelor"
+            class="timeline-panel is-active"
+            id="timeline-bachelor"
+            role="tabpanel"
+          >
+            <ol class="admission-timeline">
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-regular fa-id-card"></i></span>
+                <div>
+                  <time>01 липня — 10 липня</time>
+                  <h3>Реєстрація кабінетів</h3>
+                  <p>Створення електронного кабінету вступника.</p>
+                </div>
+              </li>
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-regular fa-file-lines"></i></span>
+                <div>
+                  <time>10 липня — 01 серпня</time>
+                  <h3>Прийом заяв</h3>
+                  <p>Подання заяв і документів в електронній формі.</p>
+                </div>
+              </li>
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-regular fa-bell"></i></span>
+                <div>
+                  <time>до 06 серпня</time>
+                  <h3>Рекомендації</h3>
+                  <p>Оприлюднення рекомендацій до зарахування.</p>
+                </div>
+              </li>
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-solid fa-arrows-to-circle"></i></span>
+                <div>
+                  <time>13 серпня</time>
+                  <h3>Зарахування</h3>
+                  <p>Накази про зарахування та оприлюднення списків.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div
+            aria-labelledby="timeline-tab-master"
+            class="timeline-panel"
+            hidden=""
+            id="timeline-master"
+            role="tabpanel"
+          >
+            <ol class="admission-timeline">
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-regular fa-id-card"></i></span>
+                <div>
+                  <time>23 квітня — 14 травня</time>
+                  <h3>Реєстрація на ЄВІ / ЄФВВ</h3>
+                  <p>Реєстрація для складання вступних випробувань.</p>
+                </div>
+              </li>
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-regular fa-file-lines"></i></span>
+                <div>
+                  <time>07 серпня — 22 серпня</time>
+                  <h3>Прийом заяв</h3>
+                  <p>Подання заяв для участі у конкурсному відборі.</p>
+                </div>
+              </li>
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-regular fa-bell"></i></span>
+                <div>
+                  <time>до 25 серпня</time>
+                  <h3>Рекомендації</h3>
+                  <p>Рекомендації до зарахування за державним замовленням.</p>
+                </div>
+              </li>
+              <li data-reveal="">
+                <span class="timeline-icon"><i class="fa-solid fa-arrows-to-circle"></i></span>
+                <div>
+                  <time>29 серпня</time>
+                  <h3>Зарахування</h3>
+                  <p>Зарахування вступників, які виконали всі вимоги.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section
+        aria-label="Контакти Приймальної комісії"
+        class="home-block home-contacts"
+        id="contacts"
+      >
+        <div class="container">
+          <div class="hc9-layout">
+            <article class="hc9-route-card" data-reveal="">
+              <header class="hc9-card-head hc9-route-head">
+                <div class="hc9-title-block">
+                  <span class="hc9-card-kicker"
+                    ><i aria-hidden="true" class="fa-solid fa-location-dot"></i
+                    ><span>Особистий прийом</span></span
+                  >
+                  <h3>Проспект Академіка Глушкова, 4-е</h3>
+                  <p>
+                    Головний корпус <span aria-hidden="true">·</span> 1-й поверх
+                    <span aria-hidden="true">·</span> кабінет 6
+                  </p>
+                </div>
+                <div aria-label="Дії з адресою" class="hc9-route-actions site-action-group">
+                  <a
+                    class="site-action-button"
+                    href="https://www.google.com/maps/dir/?api=1&amp;origin=%D0%BC%D0%B5%D1%82%D1%80%D0%BE+%D0%92%D0%B8%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9+%D1%86%D0%B5%D0%BD%D1%82%D1%80%2C+%D0%9A%D0%B8%D1%97%D0%B2&amp;destination=%D0%9F%D0%A0%D0%98%D0%99%D0%9C%D0%90%D0%9B%D0%AC%D0%9D%D0%90+%D0%9A%D0%9E%D0%9C%D0%86%D0%A1%D0%86%D0%AF+%D0%9A%D0%9D%D0%A3+%D1%96%D0%BC%D0%B5%D0%BD%D1%96+%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%B0+%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C+%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82+%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D0%BA%D0%B0+%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2%D0%B0%2C+4%D0%95%2C+%D0%9A%D0%B8%D1%97%D0%B2%2C+02000&amp;travelmode=walking"
+                    rel="noopener"
+                    target="_blank"
+                    ><i aria-hidden="true" class="fa-solid fa-route"></i><span>Маршрут</span></a
+                  >
+                  <button
+                    class="site-action-button"
+                    data-copy-address="м. Київ, проспект Академіка Глушкова, 4-е"
+                    type="button"
+                  >
+                    <i aria-hidden="true" class="fa-regular fa-copy"></i
+                    ><span>Копіювати адресу</span>
+                  </button>
+                </div>
+              </header>
+              <div class="hc9-map-stage acm-stage acm-stage--enhanced">
+                <iframe
+                  allowfullscreen=""
+                  aria-label="Інтерактивна Google-карта пішого маршруту від метро Виставковий центр до Приймальної комісії КНУ"
+                  class="hc9-google-map acm-google-map acm-google-map--enhanced"
+                  id="admissions-google-map"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://maps.google.com/maps?saddr=%D0%BC%D0%B5%D1%82%D1%80%D0%BE+%D0%92%D0%B8%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9+%D1%86%D0%B5%D0%BD%D1%82%D1%80%2C+%D0%9A%D0%B8%D1%97%D0%B2&amp;daddr=%D0%9F%D0%A0%D0%98%D0%99%D0%9C%D0%90%D0%9B%D0%AC%D0%9D%D0%90+%D0%9A%D0%9E%D0%9C%D0%86%D0%A1%D0%86%D0%AF+%D0%9A%D0%9D%D0%A3+%D1%96%D0%BC%D0%B5%D0%BD%D1%96+%D0%A2%D0%B0%D1%80%D0%B0%D1%81%D0%B0+%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%B0%2C+%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82+%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D0%BA%D0%B0+%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2%D0%B0%2C+4%D0%95%2C+%D0%9A%D0%B8%D1%97%D0%B2%2C+02000&amp;dirflg=w&amp;hl=uk&amp;z=16&amp;output=embed"
+                  title="Google-карта маршруту до Приймальної комісії КНУ"
+                ></iframe>
+                <div aria-hidden="true" class="acm-map-loading">
+                  <i class="fa-solid fa-location-dot"></i><span>Завантаження карти…</span>
+                </div>
+              </div>
+            </article>
+            <aside aria-labelledby="quick-contact-title" class="hc9-contact-card" data-reveal="">
+              <header class="hc9-card-head hc9-contact-head">
+                <span class="hc9-card-kicker"
+                  ><i aria-hidden="true" class="fa-solid fa-headset"></i
+                  ><span>Консультації</span></span
+                >
+                <h3 id="quick-contact-title">Швидкий зв’язок</h3>
+                <p>Щодо правил вступу, строків, документів і організаційних питань.</p>
+              </header>
+              <div class="hc9-contact-content">
+                <section aria-label="Режим і формат консультацій" class="hc9-consultation-overview">
+                  <article class="hc9-overview-item hc9-overview-item--schedule">
+                    <span aria-hidden="true" class="hc9-overview-icon"
+                      ><i class="fa-regular fa-clock"></i
+                    ></span>
+                    <div>
+                      <small>Графік роботи</small><strong>Пн–пт · 09:00–17:00</strong>
+                      <p>Консультації у робочі дні</p>
+                    </div>
+                  </article>
+                  <article class="hc9-overview-item hc9-overview-item--format">
+                    <span aria-hidden="true" class="hc9-overview-icon"
+                      ><i class="fa-regular fa-comments"></i
+                    ></span>
+                    <div>
+                      <small>Формат звернення</small><strong>Телефоном або онлайн</strong>
+                      <p>
+                        Email і
+                        <a href="forma-zvorotnoho-zviazku/index.html">форма звернення</a>
+                      </p>
+                    </div>
+                  </article>
+                </section>
+                <section aria-labelledby="contact-channels-title" class="hc9-contact-section">
+                  <div class="hc9-section-head">
+                    <h4 id="contact-channels-title">Канали зв’язку</h4>
+                    <span>Оберіть зручний</span>
+                  </div>
+                  <div class="hc9-contact-list">
+                    <a href="tel:+380445213561">
+                      <span class="hc9-contact-icon"
+                        ><i aria-hidden="true" class="fa-solid fa-phone"></i
+                      ></span>
+                      <span class="hc9-contact-copy"
+                        ><small>Основний телефон</small><strong>(044) 521-35-61</strong></span
+                      >
+                      <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="tel:+380985213561">
+                      <span class="hc9-contact-icon"
+                        ><i aria-hidden="true" class="fa-solid fa-mobile-screen-button"></i
+                      ></span>
+                      <span class="hc9-contact-copy"
+                        ><small>Мобільний телефон</small><strong>+38 (098) 521-35-61</strong></span
+                      >
+                      <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="mailto:pk@knu.ua">
+                      <span class="hc9-contact-icon"
+                        ><i aria-hidden="true" class="fa-solid fa-envelope"></i
+                      ></span>
+                      <span class="hc9-contact-copy"
+                        ><small>Електронна пошта</small><strong>pk@knu.ua</strong></span
+                      >
+                      <i aria-hidden="true" class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </section>
+                <section aria-labelledby="consultation-topics-title" class="hc9-topics">
+                  <h4 id="consultation-topics-title">З якими питаннями звертатися</h4>
+                  <ul>
+                    <li>правила та строки вступу;</li>
+                    <li>перелік і подання документів;</li>
+                    <li>організаційні питання вступної кампанії.</li>
+                  </ul>
+                </section>
+                <p class="hc9-note">
+                  <i aria-hidden="true" class="fa-regular fa-circle-check"></i
+                  ><span>Перед особистим візитом радимо уточнити актуальний режим роботи.</span>
+                </p>
+              </div>
+              <div aria-label="Орієнтири для відвідувачів" class="hc9-route-facts">
+                <article>
+                  <span class="hc9-fact-icon"
+                    ><i aria-hidden="true" class="fa-solid fa-train-subway"></i
+                  ></span>
+                  <div>
+                    <small>Найближче метро</small><strong>«Виставковий центр»</strong>
+                    <p>Вихід у бік проспекту Академіка Глушкова.</p>
+                  </div>
+                </article>
+                <article>
+                  <span class="hc9-fact-icon"
+                    ><i aria-hidden="true" class="fa-solid fa-person-walking"></i
+                  ></span>
+                  <div>
+                    <small>Пішки від метро</small><strong>750 м · близько 9 хв</strong>
+                    <p>Маршрут до центральної Приймальної комісії Університету.</p>
+                  </div>
+                </article>
+                <article>
+                  <span class="hc9-fact-icon"
+                    ><i aria-hidden="true" class="fa-solid fa-building-columns"></i
+                  ></span>
+                  <div>
+                    <small>Місце прийому</small><strong>1-й поверх · кабінет 6</strong>
+                    <p>Перед візитом перевірте актуальний режим роботи.</p>
+                  </div>
+                </article>
+              </div>
+            </aside>
+          </div>
+          <p aria-live="polite" class="contact-copy-status visually-hidden" role="status"></p>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <div id="btt" title="Нагору"><i class="fa-solid fa-chevron-up"></i></div>
+  </body>
+</html>

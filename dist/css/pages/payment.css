@@ -1,0 +1,379 @@
+body.payment-page .payment-cost-program-table {
+border-spacing: 0 !important;
+  margin: 0 !important;
+}
+
+body.payment-page .payment-cost-program-table thead th {
+padding: 0 16px !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(1) {
+width: 31% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(2) {
+width: 26% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(3) {
+width: 17% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(4) {
+width: 15% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(5) {
+width: 11% !important;
+}
+
+body.payment-page .payment-cost-program-table tbody td {
+min-height: 96px !important;
+  height: 96px !important;
+  padding: 22px 16px !important;
+  overflow-wrap: normal !important;
+  hyphens: manual !important;
+}
+
+body.payment-page .payment-cost-program-table strong {
+display: block !important;
+  margin: 0 !important;
+  color: #171413 !important;
+  font-size: 14px !important;
+  line-height: 1.12 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.015em !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+body.payment-page .payment-cost-program-table {
+width: 100% !important;
+  max-width: 100% !important;
+  table-layout: fixed !important;
+  border-collapse: collapse !important;
+}
+
+body.payment-page .payment-cost-program-table thead th {
+height: 50px !important;
+  padding: 0 18px !important;
+  color: rgba(45, 38, 34, 0.56) !important;
+  font-size: 10px !important;
+  line-height: 1 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.085em !important;
+  text-transform: uppercase !important;
+  text-align: left !important;
+  vertical-align: middle !important;
+  white-space: nowrap !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(1) {
+width: 42% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(2) {
+width: 20% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(3) {
+width: 18% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(4) {
+width: 20% !important;
+}
+
+body.payment-page .payment-cost-program-table tbody td {
+height: 92px !important;
+  min-height: 92px !important;
+  padding: 20px 18px !important;
+  vertical-align: middle !important;
+  color: #171413 !important;
+
+  overflow-wrap: anywhere !important;
+  word-break: normal !important;
+}
+
+body.payment-page
+  .payment-cost-program-table
+  td
+  > strong:not(.payment-cost-status strong):not(.payment-cost-level strong) {
+display: block !important;
+  color: #171413 !important;
+  font-size: 14px !important;
+  line-height: 1.16 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.015em !important;
+}
+
+@media (max-width: 980px) {
+body.payment-page .payment-cost-program-table tbody td {
+padding: 14px 18px !important;
+}
+
+body.payment-page .payment-cost-program-table,
+body.payment-page .payment-cost-program-table thead,
+body.payment-page .payment-cost-program-table tbody,
+body.payment-page .payment-cost-program-table tr,
+body.payment-page .payment-cost-program-table th,
+body.payment-page .payment-cost-program-table td {
+display: block !important;
+    width: 100% !important;
+}
+
+body.payment-page .payment-cost-program-table thead {
+display: none !important;
+}
+
+body.payment-page .payment-cost-program-table tbody td {
+height: auto !important;
+    min-height: 0 !important;
+
+    padding: 14px 16px !important;
+}
+}
+
+@media (max-width: 1280px) {
+body.payment-page .payment-cost-program-table thead th {
+padding: 0 14px !important;
+}
+
+body.payment-page .payment-cost-program-table tbody td {
+padding: 18px 14px !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(1) {
+width: 40% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(2) {
+width: 20% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(3) {
+width: 18% !important;
+}
+
+body.payment-page .payment-cost-program-table th:nth-child(4) {
+width: 22% !important;
+}
+}
+
+                       
+
+.payment-page .page-hero h1 {
+  max-width: 980px;
+}
+
+body.payment-page .payment-cost-table-section {
+  padding: 0 !important;
+
+}
+
+body.payment-page .payment-cost-title-cell span,
+body.payment-page .payment-cost-level span {
+  display: block !important;
+  margin-top: 7px !important;
+  color: rgba(45, 38, 34, 0.58) !important;
+  font-size: 13px !important;
+  line-height: 1.25 !important;
+  font-weight: 500 !important;
+}
+
+body.payment-page .payment-cost-level {
+  text-align: center !important;
+}
+
+body.payment-page .payment-cost-level strong {
+  text-align: center !important;
+  font-size: 16px !important;
+}
+
+body.payment-page .payment-cost-status .status-dot {
+  margin: 0 7px 1px 0 !important;
+  background: #b78409 !important;
+  box-shadow: none !important;
+}
+
+body.payment-page .payment-cost-status strong {
+  font-size: 14px !important;
+}
+
+body.payment-page .payment-cost-action {
+  white-space: nowrap !important;
+}
+
+body.payment-page .payment-cost-action a,
+body.payment-page .payment-cost-action span {
+  gap: 8px !important;
+
+
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+}
+
+body.payment-page .payment-cost-action a:hover {
+  color: #8d000d !important;
+  text-decoration: none !important;
+}
+
+body.payment-page .payment-cost-table-section {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+
+
+}
+
+body.payment-page .payment-cost-title-cell strong {
+  display: block !important;
+  margin: 0 0 8px !important;
+  color: #171413 !important;
+  font-size: 17px !important;
+  line-height: 1.15 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.02em !important;
+}
+
+body.payment-page .payment-cost-title-cell span {
+  display: block !important;
+  margin: 0 !important;
+  color: rgba(45, 38, 34, 0.58) !important;
+  font-size: 13px !important;
+  line-height: 1.28 !important;
+  font-weight: 500 !important;
+}
+
+body.payment-page .payment-cost-level {
+  text-align: left !important;
+}
+
+body.payment-page .payment-cost-level strong {
+  display: block !important;
+  color: #171413 !important;
+  font-size: 15px !important;
+  line-height: 1.14 !important;
+  font-weight: 900 !important;
+  text-align: left !important;
+}
+
+body.payment-page .payment-cost-level span {
+  display: none !important;
+}
+
+body.payment-page .payment-cost-status {
+  white-space: nowrap !important;
+  overflow: visible !important;
+}
+
+
+body.payment-page .payment-cost-status .payment-status-pill {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+  padding: 10px 15px;
+  border-radius: 999px;
+  background: #f3f4f6;
+  white-space: nowrap;
+}
+
+body.payment-page .payment-cost-status .status-dot {
+  display: inline-block !important;
+  width: 8px !important;
+  height: 8px !important;
+  min-width: 8px !important;
+  margin: 0 8px 1px 0 !important;
+  border-radius: 50% !important;
+  vertical-align: middle !important;
+}
+
+body.payment-page .payment-cost-status .status-dot.is-ready {
+  background: #268a3d !important;
+}
+
+body.payment-page .payment-cost-status .status-dot.is-pending {
+  background: #b78409 !important;
+}
+
+body.payment-page .payment-cost-status strong {
+  display: inline !important;
+  font-size: 13px !important;
+  line-height: 1.1 !important;
+  font-weight: 900 !important;
+  vertical-align: middle !important;
+  white-space: nowrap !important;
+}
+
+body.payment-page .payment-cost-status .status-dot.is-ready + strong {
+  color: #268a3d !important;
+}
+
+body.payment-page .payment-cost-status .status-dot.is-pending + strong {
+  color: #171413 !important;
+}
+
+body.payment-page .payment-cost-action {
+  text-align: left !important;
+  white-space: normal !important;
+
+}
+
+body.payment-page .payment-cost-action a,
+body.payment-page .payment-cost-action span {
+  display: inline-flex !important;
+  align-items: center !important;
+  max-width: 100% !important;
+  gap: 7px !important;
+  padding: 0 !important;
+
+
+  color: #b00011 !important;
+  font-size: 12px !important;
+  line-height: 1.15 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.01em !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+body.payment-page .payment-cost-action a i {
+  flex: 0 0 auto !important;
+  font-size: 11px !important;
+}
+
+body.payment-page .payment-cost-action span {
+  color: rgba(45, 38, 34, 0.55) !important;
+}
+
+body.payment-page.payment-page {
+  --cost-red: #b5121b;
+  --cost-red-dark: #8f1017;
+  --cost-ink: #191414;
+  --cost-text: #514843;
+  --cost-muted: #8d837d;
+  --cost-line: #e7ddd6;
+  --cost-soft: #fbf7f4;
+  --cost-paper: #fffdfb;
+  --cost-gold: #b88409;
+}
+
+@media (max-width: 980px) {
+  body.payment-page .payment-cost-level,
+  body.payment-page .payment-cost-level strong {
+    text-align: left !important;
+  }
+}
+
+@media (max-width: 1280px) {
+  body.payment-page .payment-cost-status strong {
+    font-size: 12px !important;
+  }
+
+  body.payment-page .payment-cost-action a,
+  body.payment-page .payment-cost-action span {
+    font-size: 11px !important;
+    gap: 5px !important;
+  }
+}

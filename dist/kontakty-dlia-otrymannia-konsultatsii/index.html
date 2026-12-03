@@ -1,0 +1,692 @@
+<!doctype html>
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Контакти для отримання консультацій — Приймальна комісія КНУ</title>
+    <meta
+      name="description"
+      content="Контакти факультетів, інститутів і коледжів КНУ для консультацій вступників: телефони, email, відповідальні консультанти та робочий час."
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="../css/main.css" rel="stylesheet" />
+    <link
+      href="../css/components/route-normalization.css?v=pagination-modern-20260715"
+      rel="stylesheet"
+    />
+    <link
+      href="../css/components/site-shell-behavior.css?v=20260715-table-fix-1"
+      rel="stylesheet"
+    />
+    <link href="../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+    <link href="../css/pages/consultation.css?v=20260717-page-entry-1" rel="stylesheet" />
+    <script src="../js/main.js?v=20260716-3" type="module"></script>
+      <link href="../css/components/shared-ui-contract.css?v=20260716-icon-bg-reset-2" rel="stylesheet" />
+    <link href="../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+</head>
+  <body class="consultation-page admissions-layout site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section class="consultation-hero page-hero site-page-hero" id="top" aria-labelledby="page-title">
+        <div class="consultation-container container faq-standard-shell site-hero-shell">
+          <h1 id="page-title">Контакти для отримання консультацій</h1>
+          <p>
+            Перегляньте підрозділи, відповідальних консультантів, графік роботи та актуальні
+            канали зв’язку.
+          </p>
+        </div>
+      </section>
+
+      <section class="faq-main-section consultation-main-section site-page-main" id="main">
+        <div class="consultation-layout consultation-container container content-layout faq-standard-layout inner site-layout">
+        <applicant-sidebar></applicant-sidebar>
+
+        <article class="consultation-content site-content-column">
+          <section class="consultation-intro unified-info-block unified-info-lead site-info-block primary-info-block" aria-labelledby="consultation-intro-title">
+            <div class="consultation-intro__head unified-info-head site-info-head">
+              <span aria-hidden="true" class="consultation-intro__icon unified-info-icon">
+                <i class="fa-solid fa-address-book"></i>
+              </span>
+              <span class="consultation-intro__kicker rz-kicker">Довідник</span>
+              <h2 id="consultation-intro-title">Знайдіть потрібний контакт</h2>
+            </div>
+            <div class="consultation-intro__description site-info-description">
+              <p>
+              Скористайтеся довідником, щоб швидко знайти відповідальний підрозділ,
+              консультанта, прямий телефон, email і додаткові канали зв’язку для вступників.
+            </p>
+            </div>
+          </section>
+
+          <section
+            class="consultation-directory"
+            aria-labelledby="consultation-search-title"
+            data-directory-root
+          >
+            <div class="consultation-search" role="search">
+              <h2 id="consultation-search-title">Пошук контактів</h2>
+              <label class="consultation-search__field" for="consultation-contact-search">
+                <span class="visually-hidden">Пошук у контактах</span>
+                <i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i>
+                <input
+                  id="consultation-contact-search"
+                  type="search"
+                  data-filter-input="consultation-contacts"
+                  aria-label="Пошук консультаційних контактів"
+                  placeholder="Наприклад: економічний, Ковальчук, 481-45-71"
+                />
+              </label>
+            </div>
+
+            <p class="consultation-empty-state" data-filter-empty="consultation-contacts" hidden>
+              Нічого не знайдено. Спробуйте змінити запит.
+            </p>
+
+            <div class="consultation-toolbar">
+              <p>
+                Показано <strong data-directory-visible>21</strong> з
+                <strong data-directory-total>21</strong> підрозділів
+              </p>
+              <span>
+                <i aria-hidden="true" class="fa-regular fa-circle-check"></i>
+                Контакти та посилання відкриваються напряму
+              </span>
+            </div>
+
+            <div class="consultation-table-head" role="row">
+              <span role="columnheader">Підрозділ</span>
+              <span role="columnheader">Консультанти та графік</span>
+              <span role="columnheader">Телефон та email</span>
+              <span role="columnheader">Посилання</span>
+            </div>
+
+            <div class="consultation-rows" data-filter-list="consultation-contacts" role="rowgroup">
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-01">
+                    <h3 id="consultation-card-title-01">Економічний факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Степанова Алла Адамівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380630397013"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(063) 039-70-13</strong></a><a class="consultation-channel" href="mailto:vstup_econom@knu.ua"><i aria-hidden="true" class="fa-solid fa-envelope"></i><strong>vstup_econom@knu.ua</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://econom.knu.ua/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-02">
+                    <h3 id="consultation-card-title-02">Інститут післядипломної освіти</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Брижаненко Яна Олександрівна</span><span>Ковальчук Наталія Олександрівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380445213551"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 521-35-51</strong></a><a class="consultation-channel" href="tel:+380445213560"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 521-35-60</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://ipe.knu.ua/vstupna-kampaniya.html" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-03">
+                    <h3 id="consultation-card-title-03">Навчально-науковий інститут журналістики</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Філоненко Данило Валерійович</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380737451488"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(073) 745-14-88</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://abit.journ.knu.ua/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-04">
+                    <h3 id="consultation-card-title-04">Навчально-науковий інститут міжнародних відносин</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Хмара Марина Петрівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380509225321"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(050) 922-53-21</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://www.iir.edu.ua/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-05">
+                    <h3 id="consultation-card-title-05">Навчально-науковий інститут права</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Ведмідь Світлана Сергіївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380936120316"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(093) 612-03-16</strong></a><a class="consultation-channel" href="tel:+380442393269"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 239-32-69</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://law.knu.ua/vstupniku/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-06">
+                    <h3 id="consultation-card-title-06">Навчально-науковий інститут публічного управління та державної служби</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Павленко Катерина Анатоліївна</span><span>Матвієнко Галина Вікторівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380444314879"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 431-48-79</strong></a><a class="consultation-channel" href="tel:+380938505876"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(093) 850-58-76</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://ipacs.knu.ua/?lang=ukr&amp;tip=osn&amp;tipn=Page&amp;page=3" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-07">
+                    <h3 id="consultation-card-title-07">Факультет психології</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Пігіда Оксана Миколаївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380445213255"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 521-32-55</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://psy.knu.ua/entrant/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-08">
+                    <h3 id="consultation-card-title-08">Факультет соціології</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Бастіна Олена Сергіївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380973894846"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(097) 389-48-46</strong></a><a class="consultation-channel" href="mailto:olena.bastina@knu.ua"><i aria-hidden="true" class="fa-solid fa-envelope"></i><strong>olena.bastina@knu.ua</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://sociology.knu.ua/uk/vstupnikam" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-09">
+                    <h3 id="consultation-card-title-09">Філософський факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Луганська Олена Вікторівна</span><span>Скоробогатько Ольга Миколаївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380442393278"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 239-32-78</strong></a><a class="consultation-channel" href="tel:+380663821606"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(066) 382-16-06</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://philosophy.knu.ua/study/e-programs" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-10">
+                    <h3 id="consultation-card-title-10">Географічний факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Волошина Марина Віталіївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380638107793"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(063) 810-77-93</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://geo.knu.ua/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-11">
+                    <h3 id="consultation-card-title-11">Навчально-науковий інститут високих технологій</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Фаткова Наталія Олександрівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380979812284"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(097) 981-22-84</strong></a><a class="consultation-channel" href="mailto:vstup.iht@knu.ua"><i aria-hidden="true" class="fa-solid fa-envelope"></i><strong>vstup.iht@knu.ua</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://iht.knu.ua/abituriientu/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-12">
+                    <h3 id="consultation-card-title-12">Навчально-науковий інститут філології</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Скавронська Світлана Павлівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380442393341"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 239-33-41</strong></a><a class="consultation-channel" href="tel:+380936503189"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(093) 650-31-89</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://philology.knu.ua/vstup-do-if/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-13">
+                    <h3 id="consultation-card-title-13">Історичний факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Дробкова Наталія Василівна</span><span>Іваницька Лідія Василівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380444814571"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 481-45-71</strong></a><a class="consultation-channel" href="tel:+380442393116"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 239-31-16</strong></a><a class="consultation-channel" href="tel:+380442393274"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 239-32-74</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="http://www.history.univ.kiev.ua/abituriyentam-2/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-14">
+                    <h3 id="consultation-card-title-14">Механіко-математичний факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Клімчук Тарас Володимирович</span><span>Юсипів Тарас Васильович</span><span>Горбач Валентина Сергіївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380444814523"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 481-45-23</strong></a><a class="consultation-channel" href="tel:+380445213585"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 521-35-85</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://mechmat.knu.ua/golovna/abiturientu/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-15">
+                    <h3 id="consultation-card-title-15">Навчально-науковий центр «Інститут біології та медицини»</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Линчак Оксана Валеріївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380958647257"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(095) 864-72-57</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <span class="consultation-empty"><i aria-hidden="true" class="fa-solid fa-minus"></i>Не вказано</span>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-16">
+                    <h3 id="consultation-card-title-16">Навчально-науковий інститут «Інститут геології»</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Суркова Олена Станіславівна</span><span>Мещерякова Олена Вікторівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380507306727"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(050) 730-67-27</strong></a><a class="consultation-channel" href="tel:+380939907377"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(093) 990-73-77</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <span class="consultation-empty"><i aria-hidden="true" class="fa-solid fa-minus"></i>Не вказано</span>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-17">
+                    <h3 id="consultation-card-title-17">Факультет інформаційних технологій</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Шестак Яніна Володимирівна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380673694241"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(067) 369-42-41</strong></a><a class="consultation-channel" href="tel:+380957184566"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(095) 718-45-66</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://fit.knu.ua/vstupnykam" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-18">
+                    <h3 id="consultation-card-title-18">Факультет комп&#x27;ютерних наук та кібернетики</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Сімянчук Ірина Юріївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380501341318"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(050) 134-13-18</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <span class="consultation-empty"><i aria-hidden="true" class="fa-solid fa-minus"></i>Не вказано</span>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-19">
+                    <h3 id="consultation-card-title-19">Факультет радіофізики, електроніки та комп&#x27;ютерних систем</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Єржов Єгор Сергійович</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380444310470"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(044) 431-04-70</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <span class="consultation-empty"><i aria-hidden="true" class="fa-solid fa-minus"></i>Не вказано</span>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-20">
+                    <h3 id="consultation-card-title-20">Фізичний факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Курилюк Алла Миколаївна</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380669661650"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(066) 966-16-50</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://phys.knu.ua/abituriyentam/pro-fakultet" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+                <article class="consultation-row" data-filter-item role="row">
+                  <div class="consultation-row__unit" role="cell" aria-labelledby="consultation-card-title-21">
+                    <h3 id="consultation-card-title-21">Хімічний факультет</h3>
+                  </div>
+                  <div class="consultation-row__guidance" role="cell">
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-solid fa-user-tie"></i>
+                      <div>
+                        <span class="consultation-info__label">Консультанти</span>
+                        <div class="consultation-info__values"><span>Виноградов Олександр Сергійович</span></div>
+                      </div>
+                    </div>
+                    <div class="consultation-info">
+                      <i aria-hidden="true" class="fa-regular fa-clock"></i>
+                      <div>
+                        <span class="consultation-info__label">Графік</span>
+                        <div class="consultation-info__values"><span>Пн–Пт, 09:00–17:00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="consultation-row__contacts" role="cell">
+                    <a class="consultation-channel" href="tel:+380930303233"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(093) 030-32-33</strong></a><a class="consultation-channel" href="tel:+380665395335"><i aria-hidden="true" class="fa-solid fa-phone"></i><strong>(066) 539-53-35</strong></a>
+                  </div>
+                  <div class="consultation-row__links" role="cell">
+                    <a class="consultation-action" href="https://chem.knu.ua/ua/for_entrant/" target="_blank" rel="noopener"><span>Сайт підрозділу</span><i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+                  </div>
+                </article>
+            </div>
+          </section>
+        </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button id="btt" type="button" aria-label="Повернутися нагору" data-icon="↑">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </body>
+</html>

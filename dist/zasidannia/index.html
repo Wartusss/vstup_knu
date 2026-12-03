@@ -1,0 +1,1801 @@
+<!doctype html>
+
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Засідання приймальної комісії</title>
+    <meta
+      content="Архів засідань приймальної комісії КНУ імені Тараса Шевченка."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="../js/main.js?v=20260716-4" type="module"></script>
+    <link href="../css/main.css" rel="stylesheet" />
+    <link href="../css/components/route-normalization.css?v=pagination-modern-20260715" rel="stylesheet" />
+    <link href="../css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="../css/components/data-system.css" rel="stylesheet" />
+      <link href="../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+    <link href="../css/pages/meetings.css?v=20260717-action-motion-1" rel="stylesheet" />
+    <link href="../css/components/shared-ui-contract.css?v=20260716-reset-visibility-1" rel="stylesheet" />
+    <link href="../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+</head>
+  <body class="admissions-layout meetings-page meeting-archive-page site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section aria-labelledby="page-title" class="meetings-hero page-hero site-page-hero" id="top">
+        <div class="container faq-standard-shell site-hero-shell">
+          <div class="meetings-hero-copy">
+            <span class="page-kicker">Приймальна комісія</span>
+            <h1 class="page-title" id="page-title">Протоколи засідань</h1>
+            <p>
+              Архів протоколів і рішень згруповано за роками. Пошук працює за номером, датою або
+              змістом засідання.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="faq-main-section meetings-main-section site-page-main" id="main">
+        <div class="container content-layout faq-standard-layout inner site-layout">
+          <applicant-sidebar></applicant-sidebar>
+          <article
+            aria-label="Архів протоколів засідань"
+            class="meetings-content site-content-column"
+          >
+            <section
+              aria-labelledby="meeting-overview-title"
+              class="meeting-overview unified-info-block site-info-block primary-info-block"
+            >
+              <div class="meeting-section-head unified-info-head site-info-head page-section-header">
+                <span aria-hidden="true" class="unified-info-icon"
+                  ><i class="fa-solid fa-calendar-check"></i
+                ></span>
+                <span class="rz-kicker">Архів комісії</span>
+                <h2 id="meeting-overview-title">Протоколи та рішення</h2>
+              </div>
+              <div class="site-info-description">
+                <p>
+                  Скористайтеся пошуком і фільтрами, щоб знайти матеріал за темою, роком,
+                  номером або ключовими словами.
+                </p>
+              </div>
+            </section>
+            <div
+              aria-label="Пошук і фільтр архіву"
+              class="meeting-controls meeting-filter-panel"
+              id="meeting-archive-search"
+            >
+              <label class="meeting-search" for="meeting-search-input">
+                <span class="meeting-search-label">Пошук у матеріалах</span>
+                <span class="meeting-search-field"
+                  ><input
+                    autocomplete="off"
+                    id="meeting-search-input"
+                    placeholder="Назва, тема або ключові слова"
+                    type="search" /><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i
+                ></span>
+              </label>
+              <label class="meeting-select" for="meeting-topic-select">
+                <span>Тема/розділ</span>
+                <select aria-label="Тема або розділ" id="meeting-topic-select">
+                  <option value="">Усі теми</option>
+                  <option value="Поновлення та переведення">Поновлення та переведення</option>
+                  <option value="Зарахування">Зарахування</option>
+                  <option value="Бакалаврат">Бакалаврат</option>
+                  <option value="Магістратура">Магістратура</option>
+                  <option value="Аспірантура">Аспірантура</option>
+                  <option value="Ліцензований обсяг">Ліцензований обсяг</option>
+                  <option value="Організаційні питання">Організаційні питання</option>
+                </select>
+              </label>
+              <label class="meeting-select" for="meeting-year-select">
+                <span>Рік публікації</span>
+                <select aria-label="Рік публікації" id="meeting-year-select">
+                  <option value="">Усі роки</option>
+                  <option value="2026">2026</option>
+                  <option value="2025">2025</option>
+                  <option value="2024">2024</option>
+                </select>
+              </label>
+              <button class="meeting-reset" id="meeting-reset" type="button">
+                <span>Скинути фільтри</span
+                ><i aria-hidden="true" class="fa-solid fa-rotate-right"></i>
+              </button>
+            </div>
+            <div aria-live="polite" class="news-results-head meeting-results-head">
+              <div>
+                <span>Матеріали</span>
+                <strong class="news-result-count" data-meeting-pagination-summary=""></strong>
+              </div>
+            </div>
+            <p class="filter-empty-state" data-meeting-empty="" hidden="">
+              Нічого не знайдено. Спробуйте інший номер, дату або ключове слово.
+            </p>
+            <div class="meeting-archive-list" data-meeting-list="">
+              <section class="meeting-year-section meeting-year-section--featured" id="year-2026">
+                <div class="meeting-year-head">
+                  <h2>2026</h2>
+                  <span>1 засідання</span>
+                </div>
+                <div class="meeting-grid">
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="01"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2026"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2026-01-20">20.01.2026</time
+                      ><span class="meeting-card-number">№ 01</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="670-zasidannia-no-01-vid-2026-01-20/index.html"
+                        >Засідання № 01 від 2026-01-20</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення та
+                      переведення на навчання до Київського національного університету імені Тараса
+                      Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського націон…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="670-zasidannia-no-01-vid-2026-01-20/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                </div>
+              </section>
+              <section class="meeting-year-section" id="year-2025">
+                <div class="meeting-year-head">
+                  <h2>2025</h2>
+                  <span>28 засідань</span>
+                </div>
+                <div class="meeting-grid">
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="11"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-11-08">08.11.2025</time
+                      ><span class="meeting-card-number">№ 11</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="645-zasidannia-no-11-vid-2025-11-08/index.html"
+                        >Засідання № 11 від 2025-11-08</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      для на денну та заочну форму навчання на перший (бакалаврський) рівень освіти
+                      на основі повної загальної середньої освіти та НРК5 за заявами …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="645-zasidannia-no-11-vid-2025-11-08/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="28"
+                    data-meeting-topic="Ліцензований обсяг"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-10-17">17.10.2025</time
+                      ><span class="meeting-card-number">№ 28</span>
+                    </div>
+                    <span class="meeting-card-topic">Ліцензований обсяг</span>
+                    <h3>
+                      <a href="666-zasidannia-no-27-vid-2025-10-17/index.html"
+                        >Засідання № 28 від 2025-10-17</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: заступника Голови Приймальної комісії Гожика Андрія Петровича про
+                      внесення змін до Правил прийому до Київського національного університету імені
+                      Тараса Шевченка в частині ліцензованого обсягу. УХВАЛИЛИ: внести з…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="666-zasidannia-no-27-vid-2025-10-17/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="27"
+                    data-meeting-topic="Аспірантура"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-10-10">10.10.2025</time
+                      ><span class="meeting-card-number">№ 27</span>
+                    </div>
+                    <span class="meeting-card-topic">Аспірантура</span>
+                    <h3>
+                      <a href="665-zasidannia-no-27-vid-2025-10-10/index.html"
+                        >Засідання № 27 від 2025-10-10</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування здобувачів
+                      освіти на навчання на ІІІ рівень освіти (аспірантура). УХВАЛИЛИ: зарахувати
+                      здобувачів освіти на навчання на ІІІ рівень освіти (аспірантура) …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="665-zasidannia-no-27-vid-2025-10-10/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="26"
+                    data-meeting-topic="Аспірантура"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-10-06">06.10.2025</time
+                      ><span class="meeting-card-number">№ 26</span>
+                    </div>
+                    <span class="meeting-card-topic">Аспірантура</span>
+                    <h3>
+                      <a href="664-zasidannia-no-26-vid-2025-10-06/index.html"
+                        >Засідання № 26 від 2025-10-06</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про затвердження списків
+                      рекомендованих до зарахування на ІІІ рівень освіти (аспірантура) на місця за
+                      кошти фізичних та/або юридичних осіб. УХВАЛИЛИ: затвердити списки …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="664-zasidannia-no-26-vid-2025-10-06/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="25"
+                    data-meeting-topic="Зарахування"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-30">30.09.2025</time
+                      ><span class="meeting-card-number">№ 25</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="663-zasidannia-no-25-vid-2025-09-30/index.html"
+                        >Засідання № 25 від 2025-09-30</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування на
+                      навчання за кошти фізичних/юридичних осіб вступників на II (магістерський)
+                      рівень освіти в рамках додаткового набору. УХВАЛИЛИ: зарахувати на навчанн…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="663-zasidannia-no-25-vid-2025-09-30/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="24"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-26">26.09.2025</time
+                      ><span class="meeting-card-number">№ 24</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="662-zasidannia-no-23-vid-2025-09-26/index.html"
+                        >Засідання № 24 від 2025-09-26</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: відповідального секретаря Приймальної комісії Войтешенка Івана
+                      Сергійовича про надання рекомендацій до зарахування та оприлюднення списку
+                      рекомендованих вступників, що вступають на І (бакалаврський) рівень освіт…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="662-zasidannia-no-23-vid-2025-09-26/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="23"
+                    data-meeting-topic="Аспірантура"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-18">18.09.2025</time
+                      ><span class="meeting-card-number">№ 23</span>
+                    </div>
+                    <span class="meeting-card-topic">Аспірантура</span>
+                    <h3>
+                      <a href="660-zasidannia-no-07-vid-2025-09-18/index.html"
+                        >Засідання № 23 від 2025-09-18</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: завідувачку підготовчого відділення для іноземних громадян Галину
+                      Усатенко про зарахування іноземних громадян до аспірантури Київського
+                      національного університету імені Тараса Шевченка на навчання за кошти фізич…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="660-zasidannia-no-07-vid-2025-09-18/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="22"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-11">11.09.2025</time
+                      ><span class="meeting-card-number">№ 22</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="659-zasidannia-no-07-vid-2025-09-11/index.html"
+                        >Засідання № 22 від 2025-09-11</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних/юридичних осіб на перший (бакалаврський) рівень освіти у
+                      рамках додаткового набору. УХВАЛИЛИ: зарахувати вступників за кошт…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="659-zasidannia-no-07-vid-2025-09-11/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="21"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-09">09.09.2025</time
+                      ><span class="meeting-card-number">№ 21</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="658-zasidannia-no-21-vid-2025-09-09/index.html"
+                        >Засідання № 21 від 2025-09-09</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про затвердження списків
+                      вступників рекомендованих до зарахування за додатковим набором на місця за
+                      кошти фізичних та/або юридичних осіб на перший (бакалаврський) рівен…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="658-zasidannia-no-21-vid-2025-09-09/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="19"
+                    data-meeting-topic="Зарахування"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-03">03.09.2025</time
+                      ><span class="meeting-card-number">№ 19</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="656-zasidannia-no-19-vid-2025-09-03/index.html"
+                        >Засідання № 19 від 2025-09-03</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      на місця за кошти фізичних та/або юридичних осіб на небюджетні конкурсні
+                      пропозиції на другий (магістерський) рівень освіти УХВАЛИЛИ: зарахув…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="656-zasidannia-no-19-vid-2025-09-03/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="20"
+                    data-meeting-topic="Зарахування"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-03">03.09.2025</time
+                      ><span class="meeting-card-number">№ 20</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="657-zasidannia-no-20-vid-2025-09-03/index.html"
+                        >Засідання № 20 від 2025-09-03</a
+                      >
+                    </h3>
+                    <p>
+                      . СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування
+                      вступників на навчання за кошти фізичних/юридичних осіб на другий
+                      (магістерський) рівень освіти (І етап). УХВАЛИЛИ: зарахувати вступників на
+                      навчання …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="657-zasidannia-no-20-vid-2025-09-03/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="18"
+                    data-meeting-topic="Зарахування"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-09-01">01.09.2025</time
+                      ><span class="meeting-card-number">№ 18</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="655-zasidannia-no-18-vid-2025-09-01/index.html"
+                        >Засідання № 18 від 2025-09-01</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      на навчання до Київського національного університету імені Тараса Шевченка на
+                      другий (магістерський) рівень освіти. УХВАЛИЛИ: зарахувати всту…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="655-zasidannia-no-18-vid-2025-09-01/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="17"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-08-29">29.08.2025</time
+                      ><span class="meeting-card-number">№ 17</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="654-zasidannia-no-17-vid-2025-08-29/index.html"
+                        >Засідання № 17 від 2025-08-29</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних та/або юридичних осіб на денну та заочну форму навчання на
+                      перший (бакалаврський) рівень освіти на основі повної загальної …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="654-zasidannia-no-17-vid-2025-08-29/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="16"
+                    data-meeting-topic="Зарахування"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-08-27">27.08.2025</time
+                      ><span class="meeting-card-number">№ 16</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="652-zasidannia-no-15-vid-2025-08-27/index.html"
+                        >Засідання № 16 від 2025-08-27</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про затвердження списків
+                      вступників рекомендованих до зарахування за державним замовленням на відкриті
+                      та фіксовані конкурсні пропозиції, а також за кошти фізичних/юрид…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="652-zasidannia-no-15-vid-2025-08-27/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="15"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-08-26">26.08.2025</time
+                      ><span class="meeting-card-number">№ 15</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="651-zasidannia-no-15-vid-2025-08-26/index.html"
+                        >Засідання № 15 від 2025-08-26</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних та/або юридичних осіб на денну та заочну форму навчання на
+                      перший (бакалаврський) рівень освіти на основі повної загальної …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="651-zasidannia-no-15-vid-2025-08-26/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="14"
+                    data-meeting-topic="Зарахування"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-08-22">22.08.2025</time
+                      ><span class="meeting-card-number">№ 14</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="650-zasidannia-no-14-vid-2025-08-22/index.html"
+                        >Засідання № 14 від 2025-08-22</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: завідувачку підготовчого відділення для іноземних громадян Усатенко
+                      Галину Олегівну про зарахування на навчання до Київського національного
+                      університету імені Тараса Шевченка іноземних громадян за кошти фізичних…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="650-zasidannia-no-14-vid-2025-08-22/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="13"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-08-18">18.08.2025</time
+                      ><span class="meeting-card-number">№ 13</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="649-zasidannia-no-13-vid-2025-08-18/index.html"
+                        >Засідання № 13 від 2025-08-18</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних та/або юридичних осіб на денну та заочну форму навчання на
+                      перший (бакалаврський) рівень освіти на основі повної загальної …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="649-zasidannia-no-13-vid-2025-08-18/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="12"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-08-15">15.08.2025</time
+                      ><span class="meeting-card-number">№ 12</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="648-zasidannia-no-12-vid-2025-11-08/index.html"
+                        >Засідання № 12 від 2025-15-08</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних та/або юридичних осіб на денну та заочну форму навчання на
+                      перший (бакалаврський) рівень освіти на основі повної загальної …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="648-zasidannia-no-12-vid-2025-11-08/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="09"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-07-31">31.07.2025</time
+                      ><span class="meeting-card-number">№ 09</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="643-zasidannia-no-09-vid-2025-31-07/index.html"
+                        >Засідання № 09 від 2025-31-07</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: начальника Військового інституту полковника Сіроштана Олексій
+                      Олександровича про зарахування вступників на навчання на ОС Бакалавр до
+                      Військового інституту Київського національного університету імені Тараса Шевч…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="643-zasidannia-no-09-vid-2025-31-07/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="08"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-07-29">29.07.2025</time
+                      ><span class="meeting-card-number">№ 08</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="642-zasidannia-no-08-vid-2025-29-07/index.html"
+                        >Засідання № 08 від 2025-29-07</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: начальника Військового інституту полковника Сіроштана Олексія
+                      Олександровича про надання рекомендацій до зарахування на навчання на ОС
+                      Бакалавр до Військового інституту. УХВАЛИЛИ: затвердити рейтинговий список в…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="642-zasidannia-no-08-vid-2025-29-07/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="07"
+                    data-meeting-topic="Організаційні питання"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-07-14">14.07.2025</time
+                      ><span class="meeting-card-number">№ 07</span>
+                    </div>
+                    <span class="meeting-card-topic">Організаційні питання</span>
+                    <h3>
+                      <a href="641-zasidannia-no-07-vid-2025-07-14/index.html"
+                        >Засідання № 07 від 2025-07-14</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: відповідального секретаря Приймальної комісії Войтешенка Івана
+                      Сергійовича про внесення змін до Правил прийому до Київського національного
+                      університету імені Тараса Шевченка УХВАЛИЛИ: внести зміни до Правил прий…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="641-zasidannia-no-07-vid-2025-07-14/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="04"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-06-02">02.06.2025</time
+                      ><span class="meeting-card-number">№ 04</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="632-zasidannia-no-04-vid-2025-06-02/index.html"
+                        >Засідання № 04 від 2025-06-02</a
+                      >
+                    </h3>
+                    <p>
+                      ЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення та
+                      переведення на навчання до Київського національного університету імені Тараса
+                      Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського націона…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="632-zasidannia-no-04-vid-2025-06-02/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="06"
+                    data-meeting-topic="Магістратура"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-05-30">30.05.2025</time
+                      ><span class="meeting-card-number">№ 06</span>
+                    </div>
+                    <span class="meeting-card-topic">Магістратура</span>
+                    <h3>
+                      <a href="634-zasidannia-no-06-vid-2025-05-30/index.html"
+                        >Засідання № 06 від 2025-05-30</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:начальника Військового інституту полковника Сіроштана О.О про
+                      зарахування вступників рекомендованих до зарахування на ОС "Магістр" до
+                      Військового інституту Київського національного університету на другий
+                      (магісте…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="634-zasidannia-no-06-vid-2025-05-30/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="05"
+                    data-meeting-topic="Магістратура"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-05-29">29.05.2025</time
+                      ><span class="meeting-card-number">№ 05</span>
+                    </div>
+                    <span class="meeting-card-topic">Магістратура</span>
+                    <h3>
+                      <a href="633-zasidannia-no-05-vid-2025-05-29/index.html"
+                        >Засідання № 05 від 2025-05-29</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:начальника Військового інституту полковника Сіроштана О.О про
+                      затвердження рейтиногового списку вступників для здобуття ОС "Магістр" до
+                      Військового інституту Київського національного університету імені Тараса Шев…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="633-zasidannia-no-05-vid-2025-05-29/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="10"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-05-08">08.05.2025</time
+                      ><span class="meeting-card-number">№ 10</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="644-no-10-vid-2025-05-08/index.html"
+                        >Засідання № 10 від 2025-05-08</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про затвердження
+                      рейтингових списків вступників для зарахування на денну та заочну форму
+                      навчання на перший (бакалаврський) рівень освіти на основі повної загальної
+                      сер…
+                    </p>
+                    <a class="meeting-card-link" href="644-no-10-vid-2025-05-08/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="03"
+                    data-meeting-topic="Аспірантура"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-04-04">04.04.2025</time
+                      ><span class="meeting-card-number">№ 03</span>
+                    </div>
+                    <span class="meeting-card-topic">Аспірантура</span>
+                    <h3>
+                      <a href="631-zasidannia-no-03-vid-2025-04-04/index.html"
+                        >Засідання № 03 від 2025-04-04</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення та
+                      переведення на навчання до аспірантури до Київського національного
+                      університету імені Тараса Шевченка. УХВАЛИЛИ: поновити та перевести студентів
+                      до Ки…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="631-zasidannia-no-03-vid-2025-04-04/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="02"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-02-06">06.02.2025</time
+                      ><span class="meeting-card-number">№ 02</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="630-zasidannia-no-02-vid-2025-02-06/index.html"
+                        >Засідання № 02 від 2025-02-06</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення та
+                      переведення на навчання до Київського національного університету імені Тараса
+                      Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського націон…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="630-zasidannia-no-02-vid-2025-02-06/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="01"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2025"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2025-01-16">16.01.2025</time
+                      ><span class="meeting-card-number">№ 01</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="561-zasidannia-no-01-vid-2025-01-16/index.html"
+                        >Засідання № 01 від 2025-01-16</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення та
+                      переведення на навчання до Київського національного університету імені Тараса
+                      Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського націон…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="561-zasidannia-no-01-vid-2025-01-16/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                </div>
+              </section>
+              <section class="meeting-year-section" id="year-2024">
+                <div class="meeting-year-head">
+                  <h2>2024</h2>
+                  <span>29 засідань</span>
+                </div>
+                <div class="meeting-grid">
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="29"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-10-10">10.10.2024</time
+                      ><span class="meeting-card-number">№ 29</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="552-zasidannia-no-29-vid-2024-10-10/index.html"
+                        >Засідання № 29 від 2024-10-10</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:завідувачку підготовчого відділення для іноземних громадян Галину
+                      Усатенко про зарахування іноземних громадян до Київського національного
+                      університету імені Тараса Шевченка на навчання за кошти фізичних та/або юр…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="552-zasidannia-no-29-vid-2024-10-10/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="28"
+                    data-meeting-topic="Аспірантура"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-10-07">07.10.2024</time
+                      ><span class="meeting-card-number">№ 28</span>
+                    </div>
+                    <span class="meeting-card-topic">Аспірантура</span>
+                    <h3>
+                      <a href="551-zasidannia-no-28-vid-2024-10-07/index.html"
+                        >Засідання № 28 від 2024-10-07</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: проректорку з наукової роботи Толстанову Г.М. про затвердження
+                      рейтингового списку вступників, рекомендованих до зарахування на третій рівень
+                      вищої освіти (аспірантура) до Київського національного університету і…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="551-zasidannia-no-28-vid-2024-10-07/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="27"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-30">30.09.2024</time
+                      ><span class="meeting-card-number">№ 27</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="550-zasidannia-no-27-vid-2024-09-30/index.html"
+                        >Засідання № 27 від 2024-09-30</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директорів інститутів, деканів факультетів про зарахування
+                      рекомендованих вступників за кошти фізичних/юридичних осіб.
+                      УХВАЛИЛИ:зарахувати рекомендованих вступників за кошти фізичних/юридичних осіб
+                      до Київського …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="550-zasidannia-no-27-vid-2024-09-30/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="26"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-27">27.09.2024</time
+                      ><span class="meeting-card-number">№ 26</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="548-zasidannia-no-26-vid-2024-09-27/index.html"
+                        >Засідання № 26 від 2024-09-27</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директорів інститутів, деканів факультетів про затвердження
+                      рейтингового списку вступників рекомендованих до зарахування за кошти фізичних
+                      та/або юридичних осіб. УХВАЛИЛИ:затвердити рейтинговий список вступників …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="548-zasidannia-no-26-vid-2024-09-27/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="25"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-20">20.09.2024</time
+                      ><span class="meeting-card-number">№ 25</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="547-zasidannia-no-25-vid-2024-09-20/index.html"
+                        >Засідання № 25 від 2024-09-20</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директора навчально-наукового інституту публічного управління та
+                      державної служби Комаху Л.Г. про переведення студентів на навчання до
+                      Київського національного університету імені Тараса Шевченка. УХВАЛИЛИ: понови…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="547-zasidannia-no-25-vid-2024-09-20/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="24"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-16">16.09.2024</time
+                      ><span class="meeting-card-number">№ 24</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="546-zasidannia-no-24-vid-2024-09-16/index.html"
+                        >Засідання № 24 від 2024-09-16</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:завідувачку підготовчого відділення для іноземних громадян Усатенко
+                      Г.О про зарахування іноземних громадян за кошти фізичних та/або юридичних
+                      осіб. УХВАЛИЛИ:зарахувати іноземних громадян за кошти фізичних та/або …
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="546-zasidannia-no-24-vid-2024-09-16/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="23"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-09">09.09.2024</time
+                      ><span class="meeting-card-number">№ 23</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="545-zasidannia-no-23-vid-2024-09-09/index.html"
+                        >Засідання № 23 від 2024-09-09</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директорів інститутів, деканів факультетів про поновлення та
+                      переведення на навчання до Київського національного університету імені Тараса
+                      Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського націона…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="545-zasidannia-no-23-vid-2024-09-09/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="22"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-06">06.09.2024</time
+                      ><span class="meeting-card-number">№ 22</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="544-zasidannia-no-19-vid-2024-09-06/index.html"
+                        >Засідання № 22 від 2024-09-06</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів та деканів факультетів про зарахування
+                      рекомендованих вступників за кошти фізичних/юридичних осіб на другий
+                      (магістерський) рівень освіти (ІІІ етап). УХВАЛИЛИ: зарахувати рекомендованих
+                      вст…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="544-zasidannia-no-19-vid-2024-09-06/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="21"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-09-04">04.09.2024</time
+                      ><span class="meeting-card-number">№ 21</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="543-zasidannia-no-20-vid-2024-09-04/index.html"
+                        >Засідання № 21 від 2024-09-04</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування
+                      рекомендованих вступників за кошти фізичних/юридичних осіб на другий
+                      (магістерський) рівень освіти (ІІ етап). УХВАЛИЛИ: зарахувати рекомендованих
+                      вступн…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="543-zasidannia-no-20-vid-2024-09-04/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="20"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-30">30.08.2024</time
+                      ><span class="meeting-card-number">№ 20</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="539-zasidannia-no-20-vid-2024-08-30/index.html"
+                        >Засідання № 20 від 2024-08-30</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів та деканів факультетів про зарахування
+                      рекомендованих вступників за кошти фізичних/юридичних осіб на перший
+                      (бакалаврський) рівень освіти на основі повної загальної середньої освіти
+                      (ПЗСО).…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="539-zasidannia-no-20-vid-2024-08-30/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="19"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-28">28.08.2024</time
+                      ><span class="meeting-card-number">№ 19</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="538-zasidannia-no-19-vid-2024-08-28/index.html"
+                        >Засідання № 19 від 2024-08-28</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів та деканів факультетів про зарахування
+                      рекомендованих вступників за кошти державного замовлення на денну та заочну
+                      форму навчання на відкриті та фіксовані конкурсні пропозиції, а також за к…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="538-zasidannia-no-19-vid-2024-08-28/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="18"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-27">27.08.2024</time
+                      ><span class="meeting-card-number">№ 18</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="537-zasidannia-no-18-vid-2024-08-27/index.html"
+                        >Засідання № 18 від 2024-08-27</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних/юридичних осіб на перший (бакалаврський) рівень освіти (ІІІ
+                      етап). УХВАЛИЛИ:зарахувати вступників за кошти фізичних/юридичн…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="537-zasidannia-no-18-vid-2024-08-27/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="17"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-24">24.08.2024</time
+                      ><span class="meeting-card-number">№ 17</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="536-zasidannia-no-17-vid-2024-08-24/index.html"
+                        >Засідання № 17 від 2024-08-24</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директорів інститутів, деканів факультетів про затвердження списку
+                      рекомендованих вступників для зарахування за кошти державного замовлення на
+                      денну та заочну форму навчання на відкриті та фіксовані конкурсні про…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="536-zasidannia-no-17-vid-2024-08-24/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="16"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-16">16.08.2024</time
+                      ><span class="meeting-card-number">№ 16</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="535-zasidannia-no-16-vid-2024-08-16/index.html"
+                        >Засідання № 16 від 2024-08-16</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних/юридичних осіб (ІІ етап) на денну та заочну форму навчання
+                      на перший (бакалаврський) рівень освіти. УХВАЛИЛИ: зарахувати вст…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="535-zasidannia-no-16-vid-2024-08-16/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="15"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-13">13.08.2024</time
+                      ><span class="meeting-card-number">№ 15</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="534-zasidannia-no-15-vid-2024-08-13/index.html"
+                        >Засідання № 15 від 2024-08-13</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про зарахування вступників
+                      за кошти фізичних/юридичних осіб на денну та заочну форму навчання на перший
+                      (бакалаврський) рівень освіти на відкриті та фіксовані конкурсні…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="534-zasidannia-no-15-vid-2024-08-13/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="14"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-10">10.08.2024</time
+                      ><span class="meeting-card-number">№ 14</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="533-zasidannia-no-13-vid-2024-08-10/index.html"
+                        >Засідання № 14 від 2024-08-10</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ:директорів інститутів, деканів факультетів про зарахування вступників
+                      за державним замовленням на денну та заочну форму навчання на перший
+                      (бакалаврський) рівень освіти на відкриті та фіксовані конкурсні пропозиц…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="533-zasidannia-no-13-vid-2024-08-10/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="13"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-09">09.08.2024</time
+                      ><span class="meeting-card-number">№ 13</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="532-zasidannia-no-13-vid-2024-08-04/index.html"
+                        >Засідання № 13 від 2024-08-09</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про затвердження
+                      рейтингових списків осіб, які вступають для здобуття освітнього ступеня
+                      бакалавра на основі ПЗСО (І етап) та НРК5 (освітньо-кваліфікаційного рівня
+                      моло…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="532-zasidannia-no-13-vid-2024-08-04/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="12"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-03">03.08.2024</time
+                      ><span class="meeting-card-number">№ 12</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="531-zasidannia-no-12-vid-2024-08-03/index.html"
+                        >Засідання № 12 від 2024-08-03</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про затвердження
+                      рейтингового списку вступників для зарахування за державним замовленням на
+                      денну та заочну форму навчання на перший (бакалаврський) рівень освіти які в…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="531-zasidannia-no-12-vid-2024-08-03/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="11"
+                    data-meeting-topic="Бакалаврат"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-08-02">02.08.2024</time
+                      ><span class="meeting-card-number">№ 11</span>
+                    </div>
+                    <span class="meeting-card-topic">Бакалаврат</span>
+                    <h3>
+                      <a href="525-zasidannia-no-11-vid-2024-08-02/index.html"
+                        >Засідання № 11 від 2024-08-02</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: голову відбіркової комісії Військового інституту полковника Бойка
+                      Євгена Олеговича про затвердження рейтингового списку вступників для
+                      зарахування за державним замовленням денної форми навчання на перший (бакала…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="525-zasidannia-no-11-vid-2024-08-02/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="10"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-07-29">29.07.2024</time
+                      ><span class="meeting-card-number">№ 10</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="522-zasidannia-no-08-vid-2024-07-29/index.html"
+                        >Засідання № 10 від 2024-07-29</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: заступника начальника Військового інституту Київського національного
+                      університету імені Тараса Шевченка Бойка Є.О щодо затвердження рейтингового
+                      списку вступників для зарахування за державним замовленням. УХВАЛИ…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="522-zasidannia-no-08-vid-2024-07-29/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="09"
+                    data-meeting-topic="Організаційні питання"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-07-24">24.07.2024</time
+                      ><span class="meeting-card-number">№ 09</span>
+                    </div>
+                    <span class="meeting-card-topic">Організаційні питання</span>
+                    <h3>
+                      <a href="521-zasidannia-no-09-vid-2024-07-24/index.html"
+                        >Засідання № 09 від 2024-07-24</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: відповідальну секретарку Приймальної комісії Кобан О.Г. щодо перебігу
+                      вступної кампанії та внесення змін до Правил прийому до Київського
+                      національного університету імені Тараса Шевчена у 2024 році. УХВАЛИЛИ: вне…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="521-zasidannia-no-09-vid-2024-07-24/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="08"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-07-15">15.07.2024</time
+                      ><span class="meeting-card-number">№ 08</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="520-zasidannia-no-08-vid-2024-08-15/index.html"
+                        >Засідання № 08 від 2024-07-15</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення/переведення
+                      студентів до Київського національного університету імені Тараса Шевченка.
+                      УХВАЛИЛИ: поновити та перевести студентів до Київського національно…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="520-zasidannia-no-08-vid-2024-08-15/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="07"
+                    data-meeting-topic="Організаційні питання"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-07-03">03.07.2024</time
+                      ><span class="meeting-card-number">№ 07</span>
+                    </div>
+                    <span class="meeting-card-topic">Організаційні питання</span>
+                    <h3>
+                      <a href="512-zasidannia-no-07-vid-2024-07-03/index.html"
+                        >Засідання № 07 від 2024-07-03</a
+                      >
+                    </h3>
+                    <p>
+                      1. СЛУХАЛИ: Голову приймальної комісії Київського національного університету
+                      імені Тараса Шевченка Бугрова Володимира Анатолійовича про внесення змін до
+                      порядку денного засідання Приймальної комісії No 7 у зв’язку з лист…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="512-zasidannia-no-07-vid-2024-07-03/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="06"
+                    data-meeting-topic="Зарахування"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-07-01">01.07.2024</time
+                      ><span class="meeting-card-number">№ 06</span>
+                    </div>
+                    <span class="meeting-card-topic">Зарахування</span>
+                    <h3>
+                      <a href="511-zasidannia-no-06-vid-2024-07-01/index.html"
+                        >Засідання № 06 від 2024-07-01</a
+                      >
+                    </h3>
+                    <p>
+                      1. СЛУХАЛИ: голову відбіркової комісії Військового інституту полковника Бойка
+                      Євгена Олеговича про затвердження рейтингового списку вступників для
+                      зарахування за державним замовленням денної форми навчання на другий (маг…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="511-zasidannia-no-06-vid-2024-07-01/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="05"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-04-29">29.04.2024</time
+                      ><span class="meeting-card-number">№ 05</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="504-zasidannia-no-05-vid-2024-04-29/index.html"
+                        >Засідання № 05 від 2024-04-29</a
+                      >
+                    </h3>
+                    <p>
+                      1. СЛУХАЛИ: директорів інститутів, деканів факультетів про
+                      поновлення/переведення студентів до Київського національного університету
+                      імені Тараса Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського
+                      націонал…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="504-zasidannia-no-05-vid-2024-04-29/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="04"
+                    data-meeting-topic="Аспірантура"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-03-12">12.03.2024</time
+                      ><span class="meeting-card-number">№ 04</span>
+                    </div>
+                    <span class="meeting-card-topic">Аспірантура</span>
+                    <h3>
+                      <a href="482-zasidannia-no-04-vid-2024-03-12/index.html"
+                        >Засідання № 04 від 2024-03-12</a
+                      >
+                    </h3>
+                    <p>
+                      1. СЛУХАЛИ: директорів інститутів, деканів факультетів про
+                      поновлення/переведення аспірантів до Київського національного університету
+                      імені Тараса Шевченка. УХВАЛИЛИ: поновити та перевести аспірантів до
+                      Київського націон…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="482-zasidannia-no-04-vid-2024-03-12/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="03"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-02-19">19.02.2024</time
+                      ><span class="meeting-card-number">№ 03</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="475-zasidannia-no-03-vid-2024-02-19/index.html"
+                        >Засідання № 03 від 2024-02-19</a
+                      >
+                    </h3>
+                    <p>
+                      1. СЛУХАЛИ: директорів інститутів, деканів факультетів про
+                      поновлення/переведення студентів до Київського національного університету
+                      імені Тараса Шевченка. УХВАЛИЛИ: поновити та перевести студентів до Київського
+                      націонал…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="475-zasidannia-no-03-vid-2024-02-19/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="02"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-02-09">09.02.2024</time
+                      ><span class="meeting-card-number">№ 02</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="472-zasidannia-no-02-vid-2024-02-09/index.html"
+                        >Засідання № 02 від 2024-02-09</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення/переведення
+                      студентів до Київського національного університету імені Тараса Шевченка.
+                      УХВАЛИЛИ: поновити та перевести студентів до Київського національно…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="472-zasidannia-no-02-vid-2024-02-09/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                  <article
+                    class="meeting-card"
+                    data-filter-item=""
+                    data-meeting-number="01"
+                    data-meeting-topic="Поновлення та переведення"
+                    data-year="2024"
+                  >
+                    <div class="meeting-card-meta">
+                      <time datetime="2024-01-19">19.01.2024</time
+                      ><span class="meeting-card-number">№ 01</span>
+                    </div>
+                    <span class="meeting-card-topic">Поновлення та переведення</span>
+                    <h3>
+                      <a href="468-zasidannia-no-01-vid-2024-01-19/index.html"
+                        >Засідання № 01 від 2024-01-19</a
+                      >
+                    </h3>
+                    <p>
+                      СЛУХАЛИ: директорів інститутів, деканів факультетів про поновлення/переведення
+                      студентів до Київського національного університету імені Тараса Шевченка.
+                      УХВАЛИЛИ: поновити та перевести студентів до Київського національно…
+                    </p>
+                    <a
+                      class="meeting-card-link"
+                      href="468-zasidannia-no-01-vid-2024-01-19/index.html"
+                      >Відкрити матеріал <i class="fa-solid fa-arrow-right"></i
+                    ></a>
+                  </article>
+                </div>
+              </section>
+            </div>
+            <div class="meeting-pagination-block">
+              <nav
+                aria-label="Навігація матеріалами засідань"
+                class="news-source-pagination meeting-source-pagination"
+                data-meeting-pagination=""
+              ></nav>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button aria-label="Повернутися нагору" data-icon="↑" id="btt" type="button">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script data-meeting-pagination-script="" src="../js/pages/meetings-registry.js" type="module"></script>
+  </body>
+</html>

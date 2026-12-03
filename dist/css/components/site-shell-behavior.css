@@ -1,0 +1,3394 @@
+html body.site-shell main#content [data-reveal],
+html body.site-shell main#content [data-reveal].is-visible {
+opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  translate: none !important;
+  scale: none !important;
+  rotate: none !important;
+  filter: none !important;
+  animation: none !important;
+  transition: none !important;
+}
+
+html
+  body.site-shell:not(.home-page)
+  main#content
+  :where(.content-layout, .faq-standard-layout, .site-layout, #main .inner) {
+grid-template-columns: 280px minmax(0, 1fr) !important;
+  transition:
+    grid-template-columns 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    gap 320ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html
+  body.site-shell:not(.home-page)
+  main#content
+  :where(.content-layout, .faq-standard-layout, .site-layout, #main .inner).is-sidebar-collapsed {
+grid-template-columns: 132px minmax(0, 1fr) !important;
+  gap: 24px !important;
+}
+
+html body.site-shell main#content :where(.faq-side-nav, .unified-side-nav) {
+width: 280px !important;
+  min-width: 132px !important;
+  max-width: 280px !important;
+  transition:
+    width 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    max-width 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    box-shadow 180ms ease !important;
+  will-change: width, max-width;
+}
+
+html body.site-shell main#content :where(.faq-side-title) {
+position: relative !important;
+  width: 100% !important;
+  cursor: pointer !important;
+  user-select: none !important;
+  overflow: hidden !important;
+  transition:
+    padding 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html body.site-shell main#content :where(.faq-side-title):hover {
+background: #fbf7f5 !important;
+    color: #a5151a !important;
+}
+
+html body.site-shell main#content :where(.faq-side-title):hover > i:first-child {
+transform: translateX(2px) !important;
+}
+
+html body.site-shell main#content :where(.faq-side-title):hover :where(.sidebar-toggle-icon i) {
+transform: translateX(-3px) !important;
+}
+}
+
+html body.site-shell main#content :where(.sidebar-title-text, .faq-side-list a > span) {
+min-width: 0 !important;
+  max-width: 220px !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  opacity: 1 !important;
+  translate: 0 0 !important;
+  transition:
+    max-width 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease,
+    translate 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content :where(.sidebar-toggle-icon) {
+display: inline-grid !important;
+  flex: 0 0 18px !important;
+  place-items: center !important;
+  width: 18px !important;
+  height: 18px !important;
+  margin-left: auto !important;
+  overflow: visible !important;
+  transition: margin 320ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content :where(.faq-side-title > i:first-child) {
+flex: 0 0 18px !important;
+  width: 18px !important;
+  transform: translateX(0) !important;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content :where(.sidebar-toggle-icon i) {
+width: 18px !important;
+  transform: rotate(0deg) translateX(0) !important;
+  transform-origin: center !important;
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content :where(.sidebar-panel) {
+max-height: 1600px !important;
+  overflow: hidden !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition:
+    max-height 260ms cubic-bezier(0.2, 0, 0, 1),
+    opacity 160ms ease,
+    visibility 0s linear 0s !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list a) {
+padding-left: 20px !important;
+  overflow: hidden !important;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    padding 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    gap 220ms cubic-bezier(0.2, 0, 0, 1) !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list a > i:first-child) {
+flex: 0 0 18px !important;
+  width: 18px !important;
+  transform: translateX(0) !important;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list a)::after {
+content: "" !important;
+  position: absolute !important;
+  inset: auto 18px 8px 18px !important;
+  height: 1px !important;
+  background: currentColor !important;
+  opacity: 0 !important;
+  transform: scaleX(0) !important;
+  transform-origin: left center !important;
+  transition:
+    opacity 160ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html body.site-shell main#content :where(.faq-side-list a):hover {
+background: #fbf7f5 !important;
+    color: var(--site-red, #b71822) !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list a):hover > i:first-child {
+transform: translateX(4px) !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list a):hover > span {
+translate: 3px 0 !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list a):hover::after {
+opacity: 0.28 !important;
+    transform: scaleX(1) !important;
+}
+}
+
+html body.site-shell main#content :where(.faq-side-list a):is(.is-active, [aria-current="page"]) {
+padding-left: 20px !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list ul) {
+max-height: 800px !important;
+  overflow: hidden !important;
+  opacity: 1 !important;
+  transition:
+    max-height 220ms cubic-bezier(0.2, 0, 0, 1),
+    opacity 160ms ease !important;
+}
+
+html body.site-shell main#content :where(.faq-side-list [aria-expanded="false"] + ul) {
+max-height: 0 !important;
+  opacity: 0 !important;
+}
+
+html body.site-shell main#content :where(.faq-side-nav, .unified-side-nav).is-collapsed {
+width: 132px !important;
+  max-width: 132px !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.faq-side-nav, .unified-side-nav).is-collapsed
+  :where(.faq-side-title) {
+justify-content: center !important;
+  gap: 0 !important;
+  padding-inline: 0 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.faq-side-nav, .unified-side-nav).is-collapsed
+  :where(.faq-side-title > i:first-child, .sidebar-title-text, .sidebar-toggle-icon, .faq-side-list a > i:first-child, .faq-side-list a > span) {
+flex-basis: 0 !important;
+  width: 0 !important;
+  max-width: 0 !important;
+  opacity: 0 !important;
+  translate: -6px 0 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.faq-side-nav, .unified-side-nav).is-collapsed
+  :where(.sidebar-toggle-icon) {
+margin-left: 0 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.faq-side-nav, .unified-side-nav).is-collapsed
+  :where(.sidebar-toggle-icon i) {
+transform: rotate(180deg) translateX(0) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+html
+    body.site-shell
+    main#content
+    :where(.faq-side-nav, .unified-side-nav).is-collapsed
+    :where(.faq-side-title):hover
+    :where(.sidebar-toggle-icon i) {
+transform: rotate(180deg) translateX(3px) !important;
+}
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.faq-side-nav, .unified-side-nav).is-collapsed
+  :where(.faq-side-list a) {
+justify-content: center !important;
+  gap: 0 !important;
+  min-width: 0 !important;
+  padding-inline: 0 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.faq-side-nav, .unified-side-nav).is-collapsed
+  :where(.faq-side-list a):is(.is-active, [aria-current="page"])::before {
+inset-block: 9px !important;
+}
+
+html body.site-shell main#content :where(.faq-side-title, .faq-side-list a):focus-visible {
+outline: 2px solid rgba(165, 21, 26, 0.52) !important;
+  outline-offset: -3px !important;
+}
+
+@media (max-width: 820px) {
+html body.site-shell main#content :where(.faq-side-nav, .unified-side-nav) {
+width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    border-radius: 10px !important;
+    contain: paint;
+}
+
+html body.site-shell main#content :where(.faq-side-nav, .unified-side-nav).is-collapsed {
+width: 132px !important;
+    min-width: 132px !important;
+    max-width: 132px !important;
+    margin-inline: 0 auto !important;
+}
+
+html body.site-shell main#content :where(.faq-side-title) {
+min-height: 52px !important;
+    padding: 0 18px !important;
+    border-bottom-color: transparent !important;
+}
+
+html body.site-shell main#content :where(.sidebar-toggle-icon i) {
+transform: rotate(-90deg) !important;
+}
+
+html body.site-shell main#content :where(.sidebar-panel) {
+max-height: 0 !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transition:
+      max-height 260ms cubic-bezier(0.2, 0, 0, 1),
+      opacity 140ms ease,
+      visibility 0s linear 260ms !important;
+}
+
+html
+    body.site-shell
+    main#content
+    :where(.faq-side-nav, .unified-side-nav).is-mobile-open
+    :where(.faq-side-title) {
+border-bottom-color: var(--site-border, #e3dad5) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    :where(.faq-side-nav, .unified-side-nav).is-mobile-open
+    :where(.sidebar-toggle-icon i) {
+transform: rotate(90deg) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    :where(.faq-side-nav, .unified-side-nav).is-mobile-open
+    :where(.sidebar-panel) {
+max-height: 1600px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    transition-delay: 0s !important;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+html body.site-shell main#content :where(.faq-side-nav, .unified-side-nav, .faq-side-title, .sidebar-panel, .sidebar-title-text, .sidebar-toggle-icon, .sidebar-toggle-icon i, .faq-side-list, .faq-side-list a, .faq-side-list a > span),
+html
+    body.site-shell:not(.home-page)
+    main#content
+    :where(.content-layout, .faq-standard-layout, .site-layout, #main .inner) {
+scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+}
+}
+
+html
+  body.site-shell
+  main#content
+  :is(
+    .site-search-submit,
+    .knu-search-submit,
+    .ec-commission-btn,
+    .rules-cross-docs,
+    .olyw-stage-toggle,
+    .news-tab,
+    .news-material-image,
+    .news-material-open,
+    .phone-link,
+    .commission-map-card-action,
+    .directory-row-action,
+    .commission-clean-map-link
+  ) {
+animation: none !important;
+  translate: none !important;
+  scale: none !important;
+  rotate: none !important;
+  transform: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+  will-change: auto !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :is(
+    .site-search-submit,
+    .knu-search-submit,
+    .ec-commission-btn,
+    .olyw-stage-toggle,
+    .news-tab,
+    .news-material-open,
+    .phone-link
+  )
+  :where(i, svg) {
+animation: none !important;
+  translate: none !important;
+  scale: none !important;
+  rotate: none !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+html body.site-shell main#content :where(i[class*="fa-"], .ui-icon) {
+background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+html body.site-shell main#content :where(.ui-pagination, .news-source-pagination) {
+box-shadow: none !important;
+  transform: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :where(.ui-pagination, .news-source-pagination)
+  :where(.news-source-page, .ui-pagination-jump input) {
+border-radius: 8px !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+html body.site-shell main#content *,
+html body.site-shell main#content *::before,
+html body.site-shell main#content *::after {
+scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+}
+}
+
+@media (max-width: 1180px) {
+html body.auth-page main#content .account-lead-card {
+grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px !important;
+}
+
+html body.auth-page main#content .account-status-card {
+justify-self: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+}
+}
+
+html
+  body:is(.route-olymp-winners-page, .route-olymp-winners-page)
+  main#content
+  :where(.oly2-controls, .olyw-controls) {
+box-shadow: none !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content .unified-info-block {
+--uib-red: #b5121b;
+  --uib-red-dark: #961018;
+  --uib-ink: #211d1e;
+  --uib-text: #554e50;
+  --uib-line: rgba(128, 73, 75, 0.22);
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  border: 1px solid var(--uib-line) !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .unified-info-block::before {
+content: "" !important;
+  position: absolute !important;
+  z-index: 2 !important;
+  inset: 0 0 auto !important;
+  height: 2px !important;
+  background: linear-gradient(
+    90deg,
+    #c71925 0%,
+    rgba(199, 25, 37, 0.4) 48%,
+    rgba(199, 25, 37, 0.08) 100%
+  ) !important;
+  pointer-events: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-head {
+position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 5px !important;
+  margin: 0 !important;
+  padding: 20px 28px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-icon {
+position: absolute !important;
+  inset: 21px auto auto 28px !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 14px !important;
+  height: 14px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: var(--uib-red) !important;
+  color: #fff !important;
+  font-size: 7px !important;
+  line-height: 1 !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .unified-info-head
+  > :is(.rz-kicker, .route-eyebrow, .commission-section-kicker, .oly2-eyebrow) {
+display: flex !important;
+  align-items: center !important;
+  min-height: 14px !important;
+  margin: 0 !important;
+  padding: 0 0 0 22px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--uib-red) !important;
+  font-size: 10px !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.055em !important;
+  text-transform: uppercase !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .unified-info-head
+  > :is(.rz-kicker, .route-eyebrow, .commission-section-kicker, .oly2-eyebrow)
+  > i {
+display: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-head > :is(h2, h3),
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .rules-cross-head
+  .unified-info-head
+  > :is(h2, h3) {
+margin: 0 !important;
+  max-width: none !important;
+  color: var(--uib-ink) !important;
+  font-size: clamp(21px, 2.05vw, 30px) !important;
+  font-weight: 850 !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.042em !important;
+  text-wrap: balance !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-head > p {
+margin: 3px 0 0 !important;
+  max-width: 820px !important;
+  color: var(--uib-text) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+
+html body.site-shell main#content .unified-info-block > .rules-cross-head {
+display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+  background: #fff !important;
+}
+
+html body.site-shell main#content .unified-info-block > .rules-cross-head .unified-info-head {
+border-bottom: 0 !important;
+  background: transparent !important;
+}
+
+html body.site-shell main#content .unified-info-block > .rules-cross-head .rules-cross-docs {
+margin: 24px 30px 24px 0 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .rz-eligibility-board,
+    .rz-stage-flow,
+    .route-service-grid,
+    .route-steps,
+    .litsei-documents-grid,
+    .rules-calendar-grid,
+    .rules-audit-grid,
+    .rules-cross-grid,
+    .sc-quota-grid,
+    .olyw-guide-grid,
+    .useful-links-grid
+  ) {
+margin: 0 !important;
+  padding: 0 24px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .rz-eligibility-item,
+    .rz-stage-card,
+    .route-service-grid > article,
+    .route-steps > article,
+    .litsei-document-card,
+    .rules-calendar-grid > article,
+    .rules-audit-item,
+    .rules-cross-card,
+    .sc-quota-box,
+    .olyw-guide-card,
+    .useful-link-card
+  ) {
+position: relative !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 28px 24px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content .unified-info-block :is(.rz-eligibility-board, .olyw-guide-grid) {
+display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(.rz-eligibility-item, .olyw-guide-card)
+  + :is(.rz-eligibility-item, .olyw-guide-card) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-eligibility-item {
+display: grid !important;
+  grid-template-columns: 30px minmax(0, 1fr) !important;
+  gap: 14px !important;
+  align-items: start !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-eligibility-no {
+display: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-eligibility-icon {
+display: grid !important;
+  place-items: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--uib-red) !important;
+  font-size: 22px !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-eligibility-text strong,
+html body.site-shell main#content .unified-info-block .rz-stage-card strong,
+html body.site-shell main#content .unified-info-block .olyw-guide-card strong {
+display: block !important;
+  margin: 0 0 9px !important;
+  color: var(--uib-ink) !important;
+  font-size: 15px !important;
+  font-weight: 850 !important;
+  line-height: 1.3 !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-eligibility-text p,
+html body.site-shell main#content .unified-info-block .rz-stage-card p,
+html body.site-shell main#content .unified-info-block .olyw-guide-card p {
+margin: 0 !important;
+  color: var(--uib-text) !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(.rz-stage-flow, .sc-quota-grid, .litsei-documents-grid) {
+display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(.rz-stage-card, .sc-quota-box, .litsei-document-card)
+  + :is(.rz-stage-card, .sc-quota-box, .litsei-document-card) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-stage-card {
+display: grid !important;
+  grid-template-columns: 42px minmax(0, 1fr) !important;
+  gap: 14px !important;
+  align-items: start !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-step-number {
+display: grid !important;
+  place-items: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: rgba(181, 18, 27, 0.09) !important;
+  color: var(--uib-red) !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  letter-spacing: 0 !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-service-grid,
+html body.site-shell main#content .unified-info-block .rules-calendar-grid,
+html body.site-shell main#content .unified-info-block .rules-audit-grid {
+display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .route-service-grid
+  > article:not(:nth-child(3n + 1)),
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .rules-calendar-grid
+  > article:not(:nth-child(3n + 1)),
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .rules-audit-grid
+  > article:not(:nth-child(3n + 1)) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .route-service-grid
+  > article
+  > .route-item-no,
+html body.site-shell main#content .unified-info-block .rules-audit-item > .route-item-no {
+display: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-service-grid > article > i,
+html body.site-shell main#content .unified-info-block .rules-audit-item > i {
+display: block !important;
+  margin: 0 0 13px !important;
+  color: var(--uib-red) !important;
+  font-size: 21px !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(.route-service-grid > article, .rules-audit-item, .rules-calendar-grid > article)
+  :is(h3, strong) {
+margin: 0 0 8px !important;
+  color: var(--uib-ink) !important;
+  font-size: 15px !important;
+  font-weight: 850 !important;
+  line-height: 1.3 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(.route-service-grid > article, .rules-audit-item, .rules-calendar-grid > article)
+  p {
+margin: 0 !important;
+  color: var(--uib-text) !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-steps {
+display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-steps > article + article {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-steps > article > span:first-child {
+display: grid !important;
+  place-items: center !important;
+  width: 32px !important;
+  height: 32px !important;
+  margin: 0 0 12px !important;
+  border-radius: 50% !important;
+  background: rgba(181, 18, 27, 0.09) !important;
+  color: var(--uib-red) !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-steps > article h3 {
+margin: 0 0 8px !important;
+  color: var(--uib-ink) !important;
+  font-size: 15px !important;
+  font-weight: 850 !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-steps > article p {
+margin: 0 !important;
+  color: var(--uib-text) !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+html body.site-shell main#content .unified-info-block .litsei-document-card__head {
+display: flex !important;
+  align-items: center !important;
+  gap: 11px !important;
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+html body.site-shell main#content .unified-info-block .litsei-document-card__head i {
+color: var(--uib-red) !important;
+  font-size: 20px !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-check-list {
+margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-check-list li {
+position: relative !important;
+  margin: 0 !important;
+  padding: 5px 0 5px 19px !important;
+  color: var(--uib-text) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+
+html body.site-shell main#content .unified-info-block .route-check-list li::before {
+content: "" !important;
+  position: absolute !important;
+  left: 2px !important;
+  top: 12px !important;
+  width: 6px !important;
+  height: 6px !important;
+  border-radius: 50% !important;
+  background: var(--uib-red) !important;
+}
+
+html body.site-shell main#content .unified-info-block .sc-quota-ring {
+border: 0 !important;
+  border-color: rgba(181, 18, 27, 0.24) !important;
+  background: conic-gradient(from -90deg, var(--uib-red) 0 10%, #edc5c7 10% 100%) !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .sc-note {
+margin: 0 24px 24px !important;
+  border: 0 !important;
+  border-top: 1px solid rgba(128, 73, 75, 0.14) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .rules-cross-grid {
+display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+html body.site-shell main#content .unified-info-block .rules-cross-card + .rules-cross-card {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-card:hover,
+html body.site-shell main#content .unified-info-block .rules-cross-card:hover {
+background: rgba(181, 18, 27, 0.035) !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-links-grid {
+display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-card:nth-child(even) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-card {
+display: grid !important;
+  grid-template-columns: 34px minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 12px !important;
+  color: var(--uib-ink) !important;
+  text-decoration: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-index {
+color: var(--uib-red) !important;
+  font-size: 12px !important;
+  font-weight: 900 !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-copy {
+display: grid !important;
+  gap: 5px !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-copy strong {
+font-size: 13px !important;
+  font-weight: 850 !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-copy small {
+color: var(--uib-text) !important;
+  font-size: 12px !important;
+  line-height: 1.45 !important;
+}
+
+html body.site-shell main#content .unified-info-block .useful-link-arrow {
+color: var(--uib-red) !important;
+}
+
+body.coefficients-page .article-content .coefficient-intro.unified-info-block {
+padding: 0 !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-intro.unified-info-block
+  .coefficient-intro-body {
+padding: 22px 28px 26px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-intro.unified-info-block
+  .coefficient-intro-body
+  > p:first-child {
+margin-top: 0 !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-intro.unified-info-block
+  .coefficient-balance-visual {
+margin-top: 20px !important;
+}
+
+body.coefficients-page
+  .article-content
+  .coefficient-intro.unified-info-block
+  .coefficient-stat-grid {
+margin-top: 18px !important;
+}
+
+@media (max-width: 640px) {
+body.coefficients-page
+    .article-content
+    .coefficient-intro.unified-info-block
+    .coefficient-intro-body {
+padding: 18px 18px 22px !important;
+}
+}
+
+html body.site-shell :is(.site-breadcrumb, [class*="breadcrumb"], [aria-label="Хлібні крихти"]) {
+display: none !important;
+}
+
+@media (max-width: 900px) {
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .rz-eligibility-board,
+      .route-service-grid,
+      .rules-calendar-grid,
+      .rules-audit-grid,
+      .rules-cross-grid,
+      .olyw-guide-grid,
+      .route-steps
+    ) {
+grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .rz-eligibility-item,
+      .route-service-grid > article,
+      .rules-calendar-grid > article,
+      .rules-audit-item,
+      .rules-cross-card,
+      .olyw-guide-card,
+      .route-steps > article
+    ):nth-child(odd) {
+border-left: 0 !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .rz-eligibility-item,
+      .route-service-grid > article,
+      .rules-calendar-grid > article,
+      .rules-audit-item,
+      .rules-cross-card,
+      .olyw-guide-card,
+      .route-steps > article
+    ):nth-child(even) {
+border-left: 1px solid var(--uib-line) !important;
+}
+}
+
+@media (max-width: 640px) {
+html body.site-shell main#content .unified-info-block .unified-info-head {
+padding: 18px 18px 14px !important;
+    gap: 6px !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-icon {
+inset: 19px auto auto 18px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    .unified-info-head
+    > :is(.rz-kicker, .route-eyebrow, .commission-section-kicker, .oly2-eyebrow) {
+padding-left: 22px !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-head > :is(h2, h3) {
+font-size: clamp(19px, 6.8vw, 26px) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .rz-eligibility-board,
+      .rz-stage-flow,
+      .route-service-grid,
+      .route-steps,
+      .litsei-documents-grid,
+      .rules-calendar-grid,
+      .rules-audit-grid,
+      .rules-cross-grid,
+      .sc-quota-grid,
+      .olyw-guide-grid,
+      .useful-links-grid
+    ) {
+grid-template-columns: 1fr !important;
+    padding: 0 18px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .rz-eligibility-item,
+      .rz-stage-card,
+      .route-service-grid > article,
+      .route-steps > article,
+      .litsei-document-card,
+      .rules-calendar-grid > article,
+      .rules-audit-item,
+      .rules-cross-card,
+      .sc-quota-box,
+      .olyw-guide-card,
+      .useful-link-card
+    ) {
+padding: 22px 10px !important;
+    border-left: 0 !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid rgba(128, 73, 75, 0.14) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .rz-eligibility-item,
+      .rz-stage-card,
+      .route-service-grid > article,
+      .route-steps > article,
+      .litsei-document-card,
+      .rules-calendar-grid > article,
+      .rules-audit-item,
+      .rules-cross-card,
+      .sc-quota-box,
+      .olyw-guide-card,
+      .useful-link-card
+    ):last-child {
+border-bottom: 0 !important;
+}
+
+html body.site-shell main#content .unified-info-block > .rules-cross-head {
+grid-template-columns: 1fr !important;
+}
+
+html body.site-shell main#content .unified-info-block > .rules-cross-head .rules-cross-docs {
+margin: 0 20px 22px 66px !important;
+    justify-self: start !important;
+}
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .od-info-grid,
+    .od-step-grid,
+    .sc-step-grid,
+    .document-explainer-grid,
+    .quota-two-summary-grid,
+    .quota-two-path-grid
+  ) {
+display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .od-info-grid > article,
+    .od-step-grid > article,
+    .sc-step-grid > article,
+    .document-explainer-grid > article,
+    .quota-two-summary-grid > article,
+    .quota-two-path-grid > article
+  ) {
+position: relative !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 24px 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .od-info-grid > article,
+    .od-step-grid > article,
+    .sc-step-grid > article,
+    .document-explainer-grid > article,
+    .quota-two-summary-grid > article,
+    .quota-two-path-grid > article
+  )
+  + :is(
+    .od-info-grid > article,
+    .od-step-grid > article,
+    .sc-step-grid > article,
+    .document-explainer-grid > article,
+    .quota-two-summary-grid > article,
+    .quota-two-path-grid > article
+  ) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .od-info-grid > article,
+    .od-step-grid > article,
+    .sc-step-grid > article,
+    .document-explainer-grid > article,
+    .quota-two-summary-grid > article,
+    .quota-two-path-grid > article
+  )
+  :is(strong, h3) {
+color: var(--uib-ink) !important;
+  font-weight: 850 !important;
+  line-height: 1.3 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(
+    .od-info-grid > article,
+    .od-step-grid > article,
+    .sc-step-grid > article,
+    .document-explainer-grid > article,
+    .quota-two-summary-grid > article,
+    .quota-two-path-grid > article
+  )
+  p {
+color: var(--uib-text) !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  :is(.od-info-grid > article > i, .sc-step-icon, .document-explainer-label) {
+color: var(--uib-red) !important;
+}
+
+html body.site-shell main#content .study-program-intro.unified-info-block .study-meta-strip {
+display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .study-program-intro.unified-info-block .study-meta-item {
+margin: 0 !important;
+  padding: 22px 18px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .study-program-intro.unified-info-block
+  .study-meta-item
+  + .study-meta-item {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .quota-two-section.unified-info-block .quota-two-steps {
+display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  background: #fff !important;
+}
+
+html body.site-shell main#content .quota-two-section.unified-info-block .quota-two-step {
+margin: 0 !important;
+  padding: 22px 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .quota-two-section.unified-info-block
+  .quota-two-step:nth-child(even) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .quota-two-section.unified-info-block
+  .quota-two-step:nth-child(n + 3) {
+border-top: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .quota-two-actions.unified-info-block .quota-two-action-list {
+margin: 0 !important;
+  padding: 20px 28px 24px !important;
+  border: 0 !important;
+  background: #fff !important;
+}
+
+html body.site-shell main#content .voucher-unified-block .voucher-card-body {
+margin: 0 !important;
+  padding: 20px 28px 24px !important;
+  border: 0 !important;
+  background: #fff !important;
+}
+
+html body.site-shell main#content .voucher-unified-block .voucher-card-body > :first-child {
+margin-top: 0 !important;
+}
+
+html body.site-shell main#content .voucher-unified-block .voucher-card-body > :last-child {
+margin-bottom: 0 !important;
+}
+
+html body.site-shell main#content .unified-info-block.unified-info-compact .unified-info-head {
+padding: 18px 20px 15px !important;
+  gap: 5px !important;
+}
+
+html body.site-shell main#content .unified-info-block.unified-info-compact .unified-info-icon {
+inset: 19px auto auto 20px !important;
+  width: 13px !important;
+  height: 13px !important;
+  font-size: 6px !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block.unified-info-compact
+  .unified-info-head
+  > .rz-kicker {
+min-height: 13px !important;
+  padding-left: 20px !important;
+  font-size: 9px !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block.unified-info-compact
+  .unified-info-head
+  > :is(h2, h3) {
+font-size: 19px !important;
+  line-height: 1.1 !important;
+}
+
+html body.site-shell main#content .unified-info-block.unified-info-compact > :is(ul, ol, p) {
+margin: 0 !important;
+  padding: 17px 20px 19px !important;
+  border: 0 !important;
+  background: #fff !important;
+}
+
+@media (max-width: 900px) {
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid,
+      .od-step-grid,
+      .sc-step-grid,
+      .document-explainer-grid,
+      .quota-two-summary-grid,
+      .quota-two-path-grid,
+      .study-meta-strip
+    ) {
+grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid > article,
+      .od-step-grid > article,
+      .sc-step-grid > article,
+      .document-explainer-grid > article,
+      .quota-two-summary-grid > article,
+      .quota-two-path-grid > article,
+      .study-meta-item
+    ):nth-child(odd) {
+border-left: 0 !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid > article,
+      .od-step-grid > article,
+      .sc-step-grid > article,
+      .document-explainer-grid > article,
+      .quota-two-summary-grid > article,
+      .quota-two-path-grid > article,
+      .study-meta-item
+    ):nth-child(even) {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid > article,
+      .od-step-grid > article,
+      .sc-step-grid > article,
+      .document-explainer-grid > article,
+      .quota-two-summary-grid > article,
+      .quota-two-path-grid > article,
+      .study-meta-item
+    ):nth-child(n + 3) {
+border-top: 1px solid var(--uib-line) !important;
+}
+}
+
+@media (max-width: 640px) {
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid,
+      .od-step-grid,
+      .sc-step-grid,
+      .document-explainer-grid,
+      .quota-two-summary-grid,
+      .quota-two-path-grid,
+      .quota-two-steps,
+      .study-meta-strip
+    ) {
+grid-template-columns: 1fr !important;
+    padding: 0 16px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid > article,
+      .od-step-grid > article,
+      .sc-step-grid > article,
+      .document-explainer-grid > article,
+      .quota-two-summary-grid > article,
+      .quota-two-path-grid > article,
+      .quota-two-step,
+      .study-meta-item
+    ) {
+padding: 19px 4px !important;
+    border-left: 0 !important;
+    border-top: 0 !important;
+    border-bottom: 1px solid var(--uib-line) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block
+    :is(
+      .od-info-grid > article,
+      .od-step-grid > article,
+      .sc-step-grid > article,
+      .document-explainer-grid > article,
+      .quota-two-summary-grid > article,
+      .quota-two-path-grid > article,
+      .quota-two-step,
+      .study-meta-item
+    ):last-child {
+border-bottom: 0 !important;
+}
+
+html body.site-shell main#content .voucher-unified-block .voucher-card-body,
+html body.site-shell main#content .quota-two-actions.unified-info-block .quota-two-action-list {
+padding: 18px !important;
+}
+}
+
+html body.site-shell main#content .unified-info-block.unified-info-lead {
+display: block !important;
+  grid-template-columns: none !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  background: #fff !important;
+}
+
+html body.site-shell main#content .account-lead-card.unified-info-block .account-status-card,
+html body.site-shell main#content .route-lead-card.unified-info-block > .ec-work-card {
+display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .account-lead-card.unified-info-block .account-status-item,
+html
+  body.site-shell
+  main#content
+  .route-lead-card.unified-info-block
+  > .ec-work-card
+  > .ec-work-card__item {
+min-width: 0 !important;
+  margin: 0 !important;
+  padding: 22px 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .account-lead-card.unified-info-block
+  .account-status-item
+  + .account-status-item,
+html
+  body.site-shell
+  main#content
+  .route-lead-card.unified-info-block
+  > .ec-work-card
+  > .ec-work-card__item
+  + .ec-work-card__item {
+border-left: 1px solid var(--uib-line) !important;
+}
+
+html body.site-shell main#content .route-lead-card.unified-info-block > .litsei-school-card {
+grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+html body.site-shell main#content .voucher-lead.unified-info-block .voucher-badge {
+margin: 0 !important;
+  padding: 22px 28px 24px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  text-align: left !important;
+}
+
+@media (max-width: 760px) {
+html body.site-shell main#content .account-lead-card.unified-info-block .account-status-card,
+html body.site-shell main#content .route-lead-card.unified-info-block > .ec-work-card,
+html body.site-shell main#content .route-lead-card.unified-info-block > .litsei-school-card {
+grid-template-columns: 1fr !important;
+    padding: 0 16px !important;
+}
+
+html body.site-shell main#content .account-lead-card.unified-info-block .account-status-item,
+html
+    body.site-shell
+    main#content
+    .route-lead-card.unified-info-block
+    > .ec-work-card
+    > .ec-work-card__item {
+padding: 18px 4px !important;
+    border-left: 0 !important;
+    border-bottom: 1px solid var(--uib-line) !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .account-lead-card.unified-info-block
+    .account-status-item:last-child,
+html
+    body.site-shell
+    main#content
+    .route-lead-card.unified-info-block
+    > .ec-work-card
+    > .ec-work-card__item:last-child {
+border-bottom: 0 !important;
+}
+}
+
+html body.site-shell main#content .unified-info-block::after,
+html body.site-shell main#content .unified-info-block .unified-info-head::before,
+html body.site-shell main#content .unified-info-block .unified-info-head::after {
+content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+html body.site-shell main#content .unified-info-block {
+--uib-primary-line: linear-gradient(
+    90deg,
+    #c71925 0%,
+    rgba(199, 25, 37, 0.54) 42%,
+    rgba(199, 25, 37, 0.12) 78%,
+    rgba(199, 25, 37, 0.02) 100%
+  );
+  --uib-primary-fill: linear-gradient(
+    100deg,
+    rgba(181, 18, 27, 0.1) 0%,
+    rgba(181, 18, 27, 0.04) 46%,
+    rgba(181, 18, 27, 0.008) 100%
+  );
+}
+
+html body.site-shell main#content .unified-info-block::before {
+display: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-icon {
+display: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block
+  .unified-info-head
+  > :is(
+    .rz-kicker,
+    .route-eyebrow,
+    .commission-section-kicker,
+    .oly2-eyebrow,
+    .document-explainer-kicker
+  ) {
+display: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .unified-info-head > p {
+display: none !important;
+}
+
+html body.site-shell main#content .unified-info-block.secondary-info-block .unified-info-head,
+html body.site-shell main#content .unified-info-block:not(.primary-info-block) .unified-info-head {
+position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  padding: 18px 28px 14px !important;
+  background: #fff !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block.secondary-info-block
+  .unified-info-head
+  > :is(h2, h3),
+html
+  body.site-shell
+  main#content
+  .unified-info-block:not(.primary-info-block)
+  .unified-info-head
+  > :is(h2, h3) {
+margin: 0 !important;
+  font-size: clamp(20px, 2vw, 28px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.04em !important;
+}
+
+html body.site-shell main#content .unified-info-block.primary-info-block::before {
+display: block !important;
+  height: 2px !important;
+  background: var(--uib-primary-line) !important;
+}
+
+html body.site-shell main#content .unified-info-block.primary-info-block .unified-info-head {
+position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 5px !important;
+  padding: 20px 28px 16px !important;
+  background: linear-gradient(
+    100deg,
+    rgba(181, 18, 27, 0.034) 0%,
+    rgba(181, 18, 27, 0.012) 46%,
+    rgba(181, 18, 27, 0.002) 100%
+  ) !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+}
+
+html body.site-shell main#content .unified-info-block.primary-info-block .unified-info-icon {
+position: absolute !important;
+  inset: 21px auto auto 28px !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 14px !important;
+  height: 14px !important;
+  border-radius: 50% !important;
+  background: var(--uib-red) !important;
+  color: #fff !important;
+  font-size: 7px !important;
+  line-height: 1 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block.primary-info-block
+  .unified-info-head
+  > :is(
+    .rz-kicker,
+    .route-eyebrow,
+    .commission-section-kicker,
+    .oly2-eyebrow,
+    .document-explainer-kicker
+  ) {
+display: flex !important;
+  align-items: center !important;
+  min-height: 14px !important;
+  margin: 0 !important;
+  padding: 0 0 0 22px !important;
+  color: var(--uib-red) !important;
+  background: transparent !important;
+  font-size: 10px !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.055em !important;
+  text-transform: uppercase !important;
+}
+
+html body.site-shell main#content .unified-info-block.primary-info-block .unified-info-head > p {
+display: block !important;
+  margin: 3px 0 0 !important;
+  max-width: 820px !important;
+  color: var(--uib-text) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .unified-info-block.primary-info-block
+  .unified-info-head
+  > :is(h2, h3) {
+margin: 0 !important;
+  font-size: clamp(21px, 2.05vw, 30px) !important;
+  line-height: 1.04 !important;
+}
+
+@media (max-width: 640px) {
+html body.site-shell main#content .unified-info-block.secondary-info-block .unified-info-head,
+html
+    body.site-shell
+    main#content
+    .unified-info-block:not(.primary-info-block)
+    .unified-info-head {
+padding: 16px 18px 13px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block.secondary-info-block
+    .unified-info-head
+    > :is(h2, h3),
+html
+    body.site-shell
+    main#content
+    .unified-info-block:not(.primary-info-block)
+    .unified-info-head
+    > :is(h2, h3) {
+font-size: clamp(19px, 6.3vw, 25px) !important;
+}
+
+html body.site-shell main#content .unified-info-block.primary-info-block .unified-info-head {
+padding: 18px 18px 14px !important;
+}
+
+html body.site-shell main#content .unified-info-block.primary-info-block .unified-info-icon {
+inset: 19px auto auto 18px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block.primary-info-block
+    .unified-info-head
+    > :is(
+      .rz-kicker,
+      .route-eyebrow,
+      .commission-section-kicker,
+      .oly2-eyebrow,
+      .document-explainer-kicker
+    ) {
+padding-left: 22px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .unified-info-block.primary-info-block
+    .unified-info-head
+    > :is(h2, h3) {
+font-size: clamp(19px, 6.8vw, 26px) !important;
+}
+}
+
+html body.site-shell main#content .site-info-block {
+--site-info-red: #b5121b;
+  --site-info-ink: #211d1e;
+  --site-info-text: #554e50;
+  --site-info-line: rgba(128, 73, 75, 0.22);
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+html body.site-shell main#content .site-info-block::before,
+html body.site-shell main#content .site-info-block::after,
+html body.site-shell main#content .site-info-block .site-info-head::before,
+html body.site-shell main#content .site-info-block .site-info-head::after {
+display: none !important;
+  content: none !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block::before {
+content: "" !important;
+  position: absolute !important;
+  z-index: 5 !important;
+  inset: 0 0 auto 0 !important;
+  display: block !important;
+  width: auto !important;
+  height: 2px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: linear-gradient(
+    90deg,
+    #c71925 0%,
+    rgba(199, 25, 37, 0.54) 42%,
+    rgba(199, 25, 37, 0.12) 78%,
+    rgba(199, 25, 37, 0.02) 100%
+  ) !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head {
+position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  margin: 0 !important;
+  padding: 22px 28px 18px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+  border-radius: 0 !important;
+  background-image: linear-gradient(
+    100deg,
+    rgba(181, 18, 27, 0.1) 0%,
+    rgba(181, 18, 27, 0.04) 46%,
+    rgba(181, 18, 27, 0.008) 100%
+  ) !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.primary-info-block
+  .site-info-head
+  .unified-info-icon {
+position: absolute !important;
+  inset: 23px auto auto 28px !important;
+  display: grid !important;
+  place-items: center !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: var(--site-info-red) !important;
+  color: #fff !important;
+  line-height: 1 !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.primary-info-block
+  .site-info-head
+  :is([class*="kicker"], [class*="eyebrow"]) {
+display: flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 0 0 22px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--site-info-red) !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.055em !important;
+  text-transform: uppercase !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head :is(h2, h3) {
+max-width: none !important;
+  color: var(--site-info-ink) !important;
+  font-size: clamp(22px, 2.2vw, 31px) !important;
+  font-weight: 850 !important;
+  line-height: 1.06 !important;
+  text-wrap: balance !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.primary-info-block
+  .site-info-head:not(:has([class*="kicker"], [class*="eyebrow"]))
+  > :is(h2, h3),
+html
+  body.site-shell
+  main#content
+  .site-info-block.primary-info-block
+  .site-info-head:not(:has([class*="kicker"], [class*="eyebrow"]))
+  > div
+  > :is(h2, h3) {
+padding-left: 22px !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head > p,
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head > div > p {
+display: block !important;
+  margin: 3px 0 0 !important;
+  max-width: 820px !important;
+  color: var(--site-info-text) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+
+html body.site-shell main#content .site-info-block.secondary-info-block {
+border-top-width: 1px !important;
+  border-top-style: solid !important;
+  border-top-color: var(--site-info-line) !important;
+  background-color: #fff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .site-info-block.secondary-info-block::before,
+html body.site-shell main#content .site-info-block.secondary-info-block::after {
+display: none !important;
+  content: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: none !important;
+}
+
+html body.site-shell main#content .site-info-block.secondary-info-block .site-info-head {
+position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  margin: 0 !important;
+  padding: 18px 28px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+  border-radius: 0 !important;
+  background-color: #fff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.secondary-info-block
+  .site-info-head
+  .unified-info-icon,
+html
+  body.site-shell
+  main#content
+  .site-info-block.secondary-info-block
+  .site-info-head
+  :is([class*="kicker"], [class*="eyebrow"]),
+html body.site-shell main#content .site-info-block.secondary-info-block .site-info-head > p,
+html body.site-shell main#content .site-info-block.secondary-info-block .site-info-head > div > p {
+display: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.secondary-info-block
+  .site-info-head
+  :is(h2, h3) {
+display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  color: var(--site-info-ink) !important;
+  font-size: clamp(20px, 2vw, 28px) !important;
+  font-weight: 850 !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.04em !important;
+  text-wrap: balance !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.secondary-info-block
+  .site-info-head.oly2-results-head
+  > div
+  > :is(span, small) {
+display: none !important;
+}
+
+@media (max-width: 640px) {
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head {
+padding: 20px 18px 16px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .site-info-block.primary-info-block
+    .site-info-head
+    .unified-info-icon {
+inset: 21px auto auto 18px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .site-info-block.primary-info-block
+    .site-info-head
+    :is([class*="kicker"], [class*="eyebrow"]) {
+padding-left: 22px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .site-info-block.primary-info-block
+    .site-info-head
+    :is(h2, h3) {
+font-size: clamp(20px, 7vw, 28px) !important;
+}
+
+html body.site-shell main#content .site-info-block.secondary-info-block .site-info-head {
+padding: 16px 18px 13px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .site-info-block.secondary-info-block
+    .site-info-head
+    :is(h2, h3) {
+font-size: clamp(19px, 6.3vw, 25px) !important;
+}
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block.site-info-head > p {
+display: block !important;
+}
+
+html body.site-shell main#content .site-info-block.secondary-info-block.site-info-head > p {
+display: none !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head {
+gap: 5px !important;
+  padding: 20px 28px 16px !important;
+  background-color: #fff !important;
+  background-image: linear-gradient(
+    100deg,
+    rgba(181, 18, 27, 0.034) 0%,
+    rgba(181, 18, 27, 0.012) 46%,
+    rgba(181, 18, 27, 0.002) 100%
+  ) !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.primary-info-block
+  .site-info-head
+  .unified-info-icon {
+inset: 21px auto auto 28px !important;
+  width: 14px !important;
+  height: 14px !important;
+  font-size: 7px !important;
+}
+
+html
+  body.site-shell
+  main#content
+  .site-info-block.primary-info-block
+  .site-info-head
+  :is([class*="kicker"], [class*="eyebrow"]) {
+min-height: 14px !important;
+  padding-left: 22px !important;
+  font-size: 10px !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0.05em !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head :is(h2, h3) {
+margin: 0 !important;
+  max-width: 1120px !important;
+  font-size: clamp(22px, 2.15vw, 31px) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.042em !important;
+  text-wrap: wrap !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head > p,
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head > div > p {
+display: none !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block > .site-info-description {
+display: block !important;
+  margin: 0 !important;
+  padding: 14px 28px 16px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block > .site-info-description > p {
+display: block !important;
+  max-width: 980px !important;
+  margin: 0 !important;
+  color: var(--site-info-text) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.55 !important;
+}
+
+@media (max-width: 640px) {
+html body.site-shell main#content .site-info-block.primary-info-block .site-info-head {
+padding: 18px 18px 14px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .site-info-block.primary-info-block
+    .site-info-head
+    .unified-info-icon {
+inset: 19px auto auto 18px !important;
+}
+
+html
+    body.site-shell
+    main#content
+    .site-info-block.primary-info-block
+    .site-info-head
+    :is(h2, h3) {
+font-size: clamp(20px, 7vw, 27px) !important;
+}
+
+html body.site-shell main#content .site-info-block.primary-info-block > .site-info-description {
+padding: 12px 18px 14px !important;
+}
+}
+
+html
+  body.site-shell
+  main#content
+  :is(.route-lead-card.route-lead-card--split).site-info-block.primary-info-block {
+display: block !important;
+  grid-template-columns: none !important;
+  grid-template-rows: none !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :is(.route-lead-card.route-lead-card--split).site-info-block.primary-info-block
+  > .site-info-head,
+html
+  body.site-shell
+  main#content
+  :is(.route-lead-card.route-lead-card--split).site-info-block.primary-info-block
+  > .site-info-description,
+html
+  body.site-shell
+  main#content
+  :is(.route-lead-card.route-lead-card--split).site-info-block.primary-info-block
+  > .ec-work-card {
+width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  grid-column: 1 / -1 !important;
+}
+
+html body.site-shell main#content .route-steps > article > span:first-child,
+html body.site-shell main#content .unified-info-block .route-steps > article > span:first-child {
+position: relative !important;
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: transparent !important;
+  font-size: 0 !important;
+  line-height: 1 !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .route-steps > article > span:first-child::before {
+display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--site-info-red, #b5121b) !important;
+  font-size: 30px !important;
+  font-weight: 900 !important;
+  line-height: 0.92 !important;
+  letter-spacing: -0.05em !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .route-steps > article:nth-child(1) > span:first-child::before {
+content: "I" !important;
+}
+
+html body.site-shell main#content .route-steps > article:nth-child(2) > span:first-child::before {
+content: "II" !important;
+}
+
+html body.site-shell main#content .route-steps > article:nth-child(3) > span:first-child::before {
+content: "III" !important;
+}
+
+html body.site-shell main#content .route-steps > article:nth-child(4) > span:first-child::before {
+content: "IV" !important;
+}
+
+html body.site-shell main#content .route-steps > article > span:first-child::after {
+display: none !important;
+  content: none !important;
+}
+
+html body.site-shell main#content .rz-step-number {
+display: block !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--site-info-red, #b5121b) !important;
+  font-size: 28px !important;
+  font-weight: 900 !important;
+  line-height: 0.95 !important;
+  letter-spacing: -0.045em !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .rz-step-number::before,
+html body.site-shell main#content .rz-step-number::after {
+display: none !important;
+  content: none !important;
+  background: none !important;
+}
+
+html
+  body.site-shell
+  main#content
+  :is(.route-lead-card.route-lead-card--split).site-info-block.primary-info-block
+  > :is(.site-info-head, .site-info-description, .ec-work-card) {
+box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-step-number,
+html body.site-shell main#content .site-info-block .rz-step-number {
+display: block !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--site-info-red, #b5121b) !important;
+  font-size: 28px !important;
+  font-weight: 900 !important;
+  line-height: 0.95 !important;
+  letter-spacing: -0.045em !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content .unified-info-block .rz-step-number::before,
+html body.site-shell main#content .unified-info-block .rz-step-number::after,
+html body.site-shell main#content .site-info-block .rz-step-number::before,
+html body.site-shell main#content .site-info-block .rz-step-number::after {
+display: none !important;
+  content: none !important;
+  background: none !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block {
+display: block !important;
+  grid-template-columns: none !important;
+  grid-template-rows: none !important;
+  gap: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-description,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .feedback-status-card {
+position: relative !important;
+  grid-column: auto !important;
+  grid-row: auto !important;
+  align-self: auto !important;
+  justify-self: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card .account-eyebrow::before {
+display: none !important;
+  content: none !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card > .site-info-head {
+padding: 20px 34px 17px !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .site-info-head
+  .unified-info-icon {
+inset: 21px auto auto 34px !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .site-info-head
+  > .account-eyebrow {
+margin: 0 !important;
+  padding-left: 22px !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card > .site-info-head > h2 {
+max-width: 1120px !important;
+  font-size: clamp(22px, 2.15vw, 31px) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.042em !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card > .site-info-description {
+padding: 15px 34px 18px !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.12) !important;
+  background: #fff !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .site-info-description
+  > p {
+max-width: 1080px !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card > .feedback-status-card {
+display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-auto-rows: auto !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  min-height: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .feedback-status-card
+  > .account-status-item {
+display: grid !important;
+  grid-template-columns: 28px minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: 12px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 20px 24px !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .feedback-status-card
+  > .account-status-item
+  + .account-status-item {
+border-left: 1px solid rgba(128, 73, 75, 0.14) !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card .account-status-icon {
+display: grid !important;
+  place-items: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  min-width: 28px !important;
+  margin: 0 !important;
+  color: var(--account-red, #b5121b) !important;
+  font-size: 17px !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card .account-status-label {
+margin: 0 0 5px !important;
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.06em !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  .account-status-item
+  strong {
+margin: 0 !important;
+  max-width: none !important;
+  color: #211d1e !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: 1.45 !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+@media (max-width: 760px) {
+html body.site-shell.feedback-form-page main#content .feedback-lead-card > .site-info-head {
+padding: 18px 18px 14px !important;
+}
+
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card
+    > .site-info-head
+    .unified-info-icon {
+inset: 19px auto auto 18px !important;
+}
+
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card
+    > .site-info-description {
+padding: 13px 18px 15px !important;
+}
+
+html body.site-shell.feedback-form-page main#content .feedback-lead-card > .feedback-status-card {
+grid-template-columns: 1fr !important;
+    padding: 0 16px !important;
+}
+
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card
+    > .feedback-status-card
+    > .account-status-item {
+padding: 18px 2px !important;
+}
+
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card
+    > .feedback-status-card
+    > .account-status-item
+    + .account-status-item {
+border-left: 0 !important;
+    border-top: 1px solid rgba(128, 73, 75, 0.14) !important;
+}
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block {
+display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 380px) !important;
+  align-items: center !important;
+  column-gap: clamp(26px, 3.8vw, 54px) !important;
+  row-gap: 12px !important;
+  padding: 24px 28px !important;
+  background: linear-gradient(
+    100deg,
+    rgba(181, 18, 27, 0.034) 0%,
+    rgba(181, 18, 27, 0.012) 46%,
+    rgba(181, 18, 27, 0.002) 100%
+  ) !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-head,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head {
+grid-column: 1 !important;
+  grid-row: 1 !important;
+  align-self: end !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-description,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-description {
+grid-column: 1 !important;
+  grid-row: 2 !important;
+  align-self: start !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-description
+  > p,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-description
+  > p {
+max-width: 760px !important;
+  margin: 0 !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-head
+  > :is(h2, h3),
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head
+  > :is(h2, h3) {
+max-width: 760px !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card {
+grid-column: 2 !important;
+  grid-row: 1 / span 2 !important;
+  align-self: center !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  max-width: 380px !important;
+  min-width: 0 !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(128, 73, 75, 0.16) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  > .ec-work-card__item {
+margin: 0 !important;
+  padding: 18px 20px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(128, 73, 75, 0.14) !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  > .ec-work-card__item:last-child {
+border-bottom: 0 !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  .ec-work-card__icon {
+width: 28px !important;
+  min-width: 28px !important;
+  height: 28px !important;
+  margin-top: 1px !important;
+  background: transparent !important;
+  color: var(--site-info-red, #b5121b) !important;
+  font-size: 20px !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  .ec-work-card__body {
+gap: 4px !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  .ec-work-card__label {
+margin: 0 0 4px !important;
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0.06em !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  strong,
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  .litsei-map-link,
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  .ec-date-range,
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .ec-work-card
+  .ec-date-year {
+overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .feedback-status-card {
+grid-column: 2 !important;
+  grid-row: 1 / span 2 !important;
+  align-self: center !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  max-width: 380px !important;
+  min-width: 0 !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .feedback-status-card
+  > .account-status-item {
+margin: 0 !important;
+  padding: 18px 20px !important;
+  border: 0 !important;
+  border-bottom: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .feedback-status-card
+  > .account-status-item
+  + .account-status-item {
+border-left: 0 !important;
+  border-top: 0 !important;
+}
+
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card
+  > .feedback-status-card
+  > .account-status-item:last-child {
+border-bottom: 0 !important;
+}
+
+@media (max-width: 960px) {
+html
+    body.site-shell.service-layout
+    main#content
+    .route-lead-card.route-lead-card--split.site-info-block.primary-info-block,
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card.site-info-block.primary-info-block {
+grid-template-columns: 1fr !important;
+    row-gap: 16px !important;
+    padding: 20px 18px 18px !important;
+}
+
+html
+    body.site-shell.service-layout
+    main#content
+    .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+    > .site-info-head,
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card.site-info-block.primary-info-block
+    > .site-info-head {
+grid-column: 1 !important;
+    grid-row: 1 !important;
+}
+
+html
+    body.site-shell.service-layout
+    main#content
+    .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+    > .site-info-description,
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card.site-info-block.primary-info-block
+    > .site-info-description {
+grid-column: 1 !important;
+    grid-row: 2 !important;
+}
+
+html
+    body.site-shell.service-layout
+    main#content
+    .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+    > .ec-work-card,
+html
+    body.site-shell.feedback-form-page
+    main#content
+    .feedback-lead-card.site-info-block.primary-info-block
+    > .feedback-status-card {
+grid-column: 1 !important;
+    grid-row: 3 !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+}
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-head,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head {
+position: relative !important;
+  display: grid !important;
+  grid-template-columns: 16px auto !important;
+  column-gap: 8px !important;
+  row-gap: 8px !important;
+  align-items: center !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-head
+  .unified-info-icon,
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head
+  .unified-info-icon {
+position: static !important;
+  inset: auto !important;
+  display: inline-grid !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  place-items: center !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-head
+  > :is(.route-eyebrow, .rz-kicker),
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head
+  > :is(.account-eyebrow, .rz-kicker) {
+grid-column: 2 !important;
+  grid-row: 1 !important;
+  min-height: 16px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+html
+  body.site-shell.service-layout
+  main#content
+  .route-lead-card.route-lead-card--split.site-info-block.primary-info-block
+  > .site-info-head
+  > :is(h2, h3),
+html
+  body.site-shell.feedback-form-page
+  main#content
+  .feedback-lead-card.site-info-block.primary-info-block
+  > .site-info-head
+  > :is(h2, h3) {
+grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  margin: 0 !important;
+}
+
+html body.news-article-page main#content .news-detail-toolbar.primary-info-block {
+display: block !important;
+  margin: 0 0 26px !important;
+}
+
+html
+  body.news-article-page
+  main#content
+  .news-detail-toolbar.primary-info-block
+  > .news-detail-toolbar-actions {
+width: 100% !important;
+  padding: 14px 28px 16px !important;
+  justify-content: space-between !important;
+}
+
+@media (max-width: 640px) {
+html
+    body.news-article-page
+    main#content
+    .news-detail-toolbar.primary-info-block
+    > .news-detail-toolbar-actions {
+padding: 13px 18px 15px !important;
+    justify-content: flex-start !important;
+}
+}
+
+.site-shell .knu-logo-mark {
+display: grid;
+  width: 66px;
+  height: 66px;
+  flex: 0 0 66px;
+  place-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.74);
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1;
+  text-align: center;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms ease;
+}
+
+.site-shell .knu-logo-mark strong {
+display: block;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+.site-shell .knu-logo-mark small {
+display: block;
+  margin-top: 5px;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.site-shell #hdr .site-brand:hover .knu-logo-mark,
+.site-shell #hdr .site-brand:focus-visible .knu-logo-mark {
+transform: translate3d(2px, 0, 0) scale(1.022);
+  border-color: #fff;
+}
+
+.site-shell #footer .ft-logo-ico .knu-logo-mark {
+width: 58px;
+  height: 58px;
+  flex-basis: 58px;
+  border-radius: 50%;
+}
+
+@media (max-width: 640px) {
+.site-shell .knu-logo-mark {
+width: 52px;
+    height: 52px;
+    flex-basis: 52px;
+}
+
+.site-shell .knu-logo-mark strong {
+font-size: 14px;
+}
+}
+
+html,
+body.site-shell {
+background: #fff !important;
+  background-image: none !important;
+}
+
+body.site-shell main#content,
+body.site-shell main#content > :where(section, div),
+body.site-shell :where(.site-page-main, .faq-main-section, .route-main-section) {
+background-image: none !important;
+}
+
+body.site-shell main#content > :where(.site-page-main, .faq-main-section, .route-main-section),
+body.site-shell main#content > :where(.site-page-main, .faq-main-section, .route-main-section)::before,
+body.site-shell main#content > :where(.site-page-main, .faq-main-section, .route-main-section)::after {
+background: #fff !important;
+  box-shadow: none !important;
+}
+
+body.site-shell main#content > :where(.site-page-main, .faq-main-section, .route-main-section)::before,
+body.site-shell main#content > :where(.site-page-main, .faq-main-section, .route-main-section)::after {
+content: none !important;
+  display: none !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .content-card,
+    .article-content,
+    .site-content-column,
+    .route-content-card,
+    .route-section-card,
+    .rz-panel,
+    .rz-registry-card,
+    .sc-check-panel,
+    .sc-links-panel,
+    .sc-registry-card,
+    .sc-table-card,
+    .news-article-card,
+    .meeting-card,
+    .document-card,
+    .useful-link-card,
+    .sc-link-card,
+    .registry-table-panel,
+    .od-panel,
+    .od-registry,
+    .coefficient-intro,
+    .coefficient-calculator,
+    .coefficient-directory,
+    .admissions-catalog-controls,
+    .admissions-results,
+    .catalog-filter-panel,
+    .results-footer,
+    .olyw-section-block,
+    .accordion-item,
+    .filter-panel,
+    .search-panel
+  ),
+html body.site-shell main#content
+  :where(
+    .content-card,
+    .article-content,
+    .site-content-column,
+    .route-content-card,
+    .route-section-card,
+    .rz-panel,
+    .rz-registry-card,
+    .sc-check-panel,
+    .sc-links-panel,
+    .sc-registry-card,
+    .sc-table-card,
+    .news-article-card,
+    .meeting-card,
+    .document-card,
+    .useful-link-card,
+    .sc-link-card,
+    .registry-table-panel,
+    .od-panel,
+    .od-registry,
+    .coefficient-intro,
+    .coefficient-calculator,
+    .coefficient-directory,
+    .admissions-catalog-controls,
+    .admissions-results,
+    .catalog-filter-panel,
+    .results-footer,
+    .olyw-section-block,
+    .accordion-item,
+    .filter-panel,
+    .search-panel
+  ):hover,
+html body.site-shell main#content
+  :where(
+    .content-card,
+    .article-content,
+    .site-content-column,
+    .route-content-card,
+    .route-section-card,
+    .rz-panel,
+    .rz-registry-card,
+    .sc-check-panel,
+    .sc-links-panel,
+    .sc-registry-card,
+    .sc-table-card,
+    .news-article-card,
+    .meeting-card,
+    .document-card,
+    .useful-link-card,
+    .sc-link-card,
+    .registry-table-panel,
+    .od-panel,
+    .od-registry,
+    .coefficient-intro,
+    .coefficient-calculator,
+    .coefficient-directory,
+    .admissions-catalog-controls,
+    .admissions-results,
+    .catalog-filter-panel,
+    .results-footer,
+    .olyw-section-block,
+    .accordion-item,
+    .filter-panel,
+    .search-panel
+  ):focus-within {
+transform: none !important;
+  translate: none !important;
+  scale: 1 !important;
+  filter: none !important;
+  box-shadow: none !important;
+  animation: none !important;
+  transition-property: border-color, color, background-color !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-pagination,
+    .pagination,
+    .docs-pagination,
+    .documents-pagination,
+    .sc-pagination,
+    .meeting-source-pagination,
+    .news-source-pagination,
+    .generated-pagination-controls
+  ) {
+box-sizing: border-box !important;
+  display: flex !important;
+  width: 100% !important;
+  min-height: 0 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  margin: 24px 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.site-shell main#content
+  :where(.news-source-pages, .pagination-list, .pagination__list, .ui-pagination-pages) {
+display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-pagination,
+    .pagination,
+    .docs-pagination,
+    .documents-pagination,
+    .sc-pagination,
+    .meeting-source-pagination,
+    .news-source-pagination,
+    .generated-pagination-controls
+  )
+  :where(button, a, .news-source-page, .page-link) {
+box-sizing: border-box !important;
+  display: inline-flex !important;
+  min-width: 58px !important;
+  height: 58px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  padding: 0 18px !important;
+  border: 1px solid #ded5d0 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  color: #282321 !important;
+  font: inherit !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-pagination,
+    .pagination,
+    .docs-pagination,
+    .documents-pagination,
+    .sc-pagination,
+    .meeting-source-pagination,
+    .news-source-pagination,
+    .generated-pagination-controls
+  )
+  :where(.is-current, .active, [aria-current="page"]) {
+border-color: #b5121b !important;
+  background: #b5121b !important;
+  color: #fff !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-pagination,
+    .pagination,
+    .docs-pagination,
+    .documents-pagination,
+    .sc-pagination,
+    .meeting-source-pagination,
+    .news-source-pagination,
+    .generated-pagination-controls
+  )
+  :where(.is-side, .pagination-prev, .pagination-next, .prev, .next) {
+min-width: 164px !important;
+}
+
+html body.site-shell main#content
+  :where(
+    .ui-pagination,
+    .pagination,
+    .docs-pagination,
+    .documents-pagination,
+    .sc-pagination,
+    .meeting-source-pagination,
+    .news-source-pagination,
+    .generated-pagination-controls
+  )
+  :where(button, a, .news-source-page, .page-link):disabled,
+html body.site-shell main#content
+  :where(
+    .ui-pagination,
+    .pagination,
+    .docs-pagination,
+    .documents-pagination,
+    .sc-pagination,
+    .meeting-source-pagination,
+    .news-source-pagination,
+    .generated-pagination-controls
+  )
+  :where(.is-disabled, [aria-disabled="true"]) {
+opacity: 0.48 !important;
+  cursor: default !important;
+}
+
+html body.site-shell main#content .ui-pagination-jump,
+html body.site-shell main#content .ui-pagination-jump input {
+box-sizing: border-box !important;
+}
+
+html body.site-shell main#content .ui-pagination-jump input {
+width: 70px !important;
+  height: 58px !important;
+  padding: 0 10px !important;
+  border: 1px solid #ded5d0 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  text-align: center !important;
+  font-weight: 800 !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 760px) {
+html body.site-shell main#content
+    :where(
+      .ui-pagination,
+      .pagination,
+      .docs-pagination,
+      .documents-pagination,
+      .sc-pagination,
+      .meeting-source-pagination,
+      .news-source-pagination,
+      .generated-pagination-controls
+    )
+    :where(button, a, .news-source-page, .page-link) {
+min-width: 46px !important;
+    height: 46px !important;
+    padding: 0 13px !important;
+    border-radius: 13px !important;
+}
+
+html body.site-shell main#content
+    :where(
+      .ui-pagination,
+      .pagination,
+      .docs-pagination,
+      .documents-pagination,
+      .sc-pagination,
+      .meeting-source-pagination,
+      .news-source-pagination,
+      .generated-pagination-controls
+    )
+    :where(.is-side, .pagination-prev, .pagination-next, .prev, .next) {
+min-width: 46px !important;
+}
+
+html body.site-shell main#content
+    :where(
+      .ui-pagination,
+      .pagination,
+      .docs-pagination,
+      .documents-pagination,
+      .sc-pagination,
+      .meeting-source-pagination,
+      .news-source-pagination,
+      .generated-pagination-controls
+    )
+    :where(.is-side, .pagination-prev, .pagination-next, .prev, .next)
+    :where(span) {
+display: none !important;
+}
+}

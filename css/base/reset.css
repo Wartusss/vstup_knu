@@ -1,0 +1,38 @@
+                    
+
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  color: var(--txt);
+  background: linear-gradient(180deg, #fff 0, #fbf8f3 44%, #fff 100%);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-color: #fff;
+}
+
+html {
+  scroll-padding-top: 88px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::after,
+  ::before {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}
+
+@media (max-width: 1220px) {
+  html {
+    scroll-padding-top: 156px;
+  }
+}

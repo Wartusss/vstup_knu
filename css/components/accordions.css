@@ -1,0 +1,9 @@
+                               
+
+.oly2-controls {
+  overflow: hidden !important;
+  border: 1px solid var(--oly2-line) !important;
+  border-radius: 14px !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  box-shadow: 0 14px 40px rgba(37, 30, 25, 0.06) !important;
+}

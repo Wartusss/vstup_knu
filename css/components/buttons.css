@@ -1,0 +1,387 @@
+                            
+
+.btn-cab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.045);
+  color: #fff;
+  font-size: 12.2px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-cab:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.62);
+  color: #fff;
+}
+
+.tab-btn {
+  padding: 11px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  background: 0 0;
+  font-family: 'Montserrat', sans-serif;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.tab-btn.active {
+  color: var(--cr);
+  border-bottom-color: var(--cr);
+}
+
+[role='button'],
+a,
+button,
+input,
+select,
+summary,
+textarea {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 0.18s;
+  transition-timing-function: var(--interaction-ease);
+}
+
+[role='button']:active,
+a:active,
+button:active,
+summary:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.is-disabled,
+.is-disabled *,
+button:disabled {
+  transform: none !important;
+  box-shadow: none !important;
+  cursor: not-allowed !important;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-weight: 700;
+}
+
+.btn-primary {
+  border: 1px solid #8e1116;
+  background: #8e1116;
+  color: #fff;
+}
+
+a:hover,
+a:focus-visible,
+button:hover,
+button:focus-visible,
+[role='button']:hover,
+[role='button']:focus-visible,
+summary:hover,
+summary:focus-visible {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.level-button:first-child {
+  border-left: 0;
+}
+
+.pagination button {
+  cursor: pointer;
+}
+
+.pagination button:hover {
+  background: #f4eee9;
+  color: var(--ad-red);
+}
+
+.level-button:hover {
+  background: transparent;
+  color: var(--ad-red);
+}
+
+.level-button.is-active {
+  background: transparent;
+  color: var(--ad-red);
+}
+
+.level-button.is-active strong {
+  border-color: rgba(255, 255, 255, 0.25);
+  border: 0;
+  background: #f6e5e4;
+  color: var(--ad-red);
+}
+
+.pagination button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 34px;
+  border: 0;
+  border-right: 1px solid var(--ad-line);
+  background: #fff;
+  color: #312c29;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 760;
+  border-right-color: #ded7d2;
+}
+
+.pagination button.is-active {
+  color: #fff;
+  background: var(--ad-red);
+}
+
+.level-button strong,
+.filter-count {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.level-button.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--ad-red);
+  bottom: 0;
+}
+
+.level-button.is-active::before {
+  display: block;
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border-left: 2px solid var(--ad-red);
+  border-top: 2px solid var(--ad-red);
+  transform: translate(-50%, 50%) rotate(45deg);
+  z-index: 2;
+}
+
+.level-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--ad-soft-line);
+  cursor: pointer;
+  font: inherit;
+  white-space: nowrap;
+  transition:
+    background 0.12s ease,
+    color 0.12s ease;
+  position: relative;
+  min-height: 56px;
+  padding: 0 0;
+  border: 0;
+  background: transparent;
+  color: #231f1d;
+  gap: 9px;
+  font-size: 11px;
+}
+
+.level-button span {
+  font-weight: 850;
+  font-size: 12px;
+}
+
+.level-button strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 7px;
+  min-width: 28px;
+  height: 21px;
+  border: 0;
+  background: #f4eeec;
+  color: #6e6661;
+  font-weight: 850;
+  border-radius: 3px;
+  font-size: 9px;
+}
+
+@media (max-width: 760px) {
+  .btn-cab {
+    font-size: 0;
+    width: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .btn-cab i {
+    font-size: 14px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .btn-primary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 660px) {
+  .level-button {
+    min-height: 42px;
+    padding: 0 15px;
+  }
+}
+
+
+.site-action-group {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(106, 78, 70, 0.16);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 12px 34px rgba(37, 30, 25, 0.045);
+}
+
+.site-action-button {
+  position: relative;
+  display: inline-flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 54px;
+  padding: 0 16px;
+  border: 0;
+  border-right: 1px solid rgba(106, 78, 70, 0.12);
+  border-radius: 0;
+  background: transparent;
+  color: #282422;
+  box-shadow: none;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color 0.18s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.site-action-button:last-child {
+  border-right: 0;
+}
+
+.site-action-button::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  bottom: 0;
+  left: 14px;
+  height: 2px;
+  background: #b5121b;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.22s ease;
+}
+
+.site-action-button :where(i, svg) {
+  flex: 0 0 auto;
+  color: #b5121b;
+  font-size: 13px;
+  line-height: 1;
+}
+
+@media (max-width: 680px) {
+  .site-action-group {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .site-action-button {
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid rgba(106, 78, 70, 0.12);
+  }
+
+  .site-action-button:last-child {
+    border-bottom: 0;
+  }
+}
+
+html body.site-shell main#content .site-action-group--underlined .site-action-button {
+  position: relative !important;
+  background: transparent !important;
+  color: #2d292b !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html body.site-shell main#content .site-action-group--underlined .site-action-button::after {
+  content: '' !important;
+  position: absolute !important;
+  right: 14px !important;
+  bottom: 0 !important;
+  left: 14px !important;
+  height: 2px !important;
+  background: var(--review-red, #b5121b) !important;
+  opacity: 0.95 !important;
+  transform: scaleX(0) !important;
+  transform-origin: left center !important;
+  transition: transform 0.22s ease !important;
+}
+
+html body.site-shell main#content .site-action-group--underlined .site-action-button i {
+  color: var(--review-red, #b5121b) !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html body.site-shell main#content .site-action-group--underlined .site-action-button:hover,
+html body.site-shell main#content .site-action-group--underlined .site-action-button:focus-visible {
+  background: transparent !important;
+  color: var(--review-red-dark, #8e1116) !important;
+  box-shadow: none !important;
+  transform: none !important;
+  outline: 0 !important;
+}
+
+html body.site-shell main#content .site-action-group--underlined .site-action-button:hover::after,
+html body.site-shell main#content .site-action-group--underlined .site-action-button:focus-visible::after {
+  transform: scaleX(1) !important;
+}
+
+html body.site-shell main#content .site-action-group--underlined .site-action-button:hover i,
+html body.site-shell main#content .site-action-group--underlined .site-action-button:focus-visible i {
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body.site-shell main#content .site-action-group--underlined .site-action-button::after {
+    transition: none !important;
+  }
+}

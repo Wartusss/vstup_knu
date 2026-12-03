@@ -1,0 +1,258 @@
+<!doctype html>
+
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Форма зворотного зв’язку</title>
+    <meta
+      content="Сервісна сторінка Приймальної комісії Київського національного університету імені Тараса Шевченка"
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="../css/pages/account.css" rel="stylesheet" />
+    <script src="../js/main.js?v=20260716-4" type="module"></script>
+    <link href="../css/main.css" rel="stylesheet" />
+    <link href="../css/components/route-normalization.css?v=pagination-modern-20260715" rel="stylesheet" />
+    <link href="../css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="../css/components/data-system.css" rel="stylesheet" />
+      <link href="../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+    <link href="../css/components/shared-ui-contract.css?v=20260716-reset-visibility-1" rel="stylesheet" />
+    <link href="../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+</head>
+  <body class="auth-page admissions-layout feedback-form-page site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section aria-labelledby="page-title" class="page-hero site-page-hero" id="top">
+        <div class="container faq-standard-shell site-hero-shell">
+          <h1 class="page-title" id="page-title">Форма зворотного зв’язку</h1>
+          <p>
+            Надішліть звернення до Приймальної комісії: питання щодо вступу, документів, особистого
+            кабінету або технічної проблеми.
+          </p>
+        </div>
+      </section>
+      <section class="faq-main-section site-page-main" id="main">
+        <div class="container content-layout faq-standard-layout inner site-layout">
+          <applicant-sidebar></applicant-sidebar>
+          <article
+            class="account-auth-shell content-card feedback-auth-shell article-content site-content-column"
+          >
+            <section
+              class="account-lead-card feedback-lead-card unified-info-block unified-info-lead site-info-block primary-info-block"
+            >
+              <div class="unified-info-head site-info-head">
+                <span aria-hidden="true" class="unified-info-icon"
+                  ><i class="fa-solid fa-envelope-open-text"></i></span
+                ><span class="account-eyebrow rz-kicker">Звернення</span>
+                <h2>Один структурований запит замість листування в різних каналах</h2>
+              </div>
+              <div class="site-info-description">
+                <p>
+                  Опишіть ситуацію, оберіть категорію та додайте файл за потреби. Це допоможе швидше
+                  передати звернення відповідальному підрозділу й уникнути повторного уточнення
+                  базових даних.
+                </p>
+              </div>
+              <section class="account-status-card feedback-status-card">
+                <div class="account-status-item">
+                  <span class="account-status-icon"><i class="fa-regular fa-envelope"></i></span>
+                  <div>
+                    <span class="account-status-label">Відповідь</span
+                    ><strong>Надійде на вказаний email</strong>
+                  </div>
+                </div>
+                <div class="account-status-item">
+                  <span class="account-status-icon"><i class="fa-regular fa-file-lines"></i></span>
+                  <div>
+                    <span class="account-status-label">Додатки</span
+                    ><strong>Можна прикріпити документ або зображення</strong>
+                  </div>
+                </div>
+              </section>
+            </section>
+            <div class="account-workspace feedback-workspace">
+              <div class="account-main-stack">
+                <section
+                  aria-labelledby="feedback-form-title"
+                  class="account-form-card feedback-form-card"
+                >
+                  <div class="account-form-card__head">
+                    <div>
+                      <span class="account-eyebrow">Форма звернення</span>
+                      <h2 id="feedback-form-title">Дані для опрацювання запиту</h2>
+                      <p>
+                        Заповніть обов’язкові поля. Формулюйте тему коротко, а в тексті звернення
+                        зазначайте деталі, які допоможуть ідентифікувати вашу ситуацію.
+                      </p>
+                    </div>
+                  </div>
+                  <form
+                    action="#"
+                    class="account-form account-form--two feedback-form"
+                    enctype="multipart/form-data"
+                    method="post"
+                    novalidate=""
+                  >
+                    <div class="account-field">
+                      <label for="name">Прізвище та ім’я</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-user"></i
+                        ><input autocomplete="name" id="name" name="name" required="" type="text" />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="email">Email <small>для відповіді</small></label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-envelope"></i
+                        ><input
+                          autocomplete="email"
+                          id="email"
+                          name="email"
+                          required=""
+                          type="email"
+                        />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="phone">Телефон <small>необов’язково</small></label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-phone"></i
+                        ><input autocomplete="tel" id="phone" name="phone" type="tel" />
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="category">Категорія звернення</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-list-check"></i
+                        ><select id="category" name="category" required="">
+                          <option value="">Оберіть категорію</option>
+                          <option>Загальні питання вступу</option>
+                          <option>Бакалаврат</option>
+                          <option>Магістратура</option>
+                          <option>Аспірантура</option>
+                          <option>Спеціальні умови вступу</option>
+                          <option>Документи</option>
+                          <option>Особистий кабінет</option>
+                          <option>Технічна проблема</option>
+                          <option>Інше</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="level">Рівень вступу</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-solid fa-graduation-cap"></i
+                        ><select id="level" name="level">
+                          <option value="">Оберіть рівень</option>
+                          <option>Бакалаврат</option>
+                          <option>Магістратура</option>
+                          <option>Аспірантура</option>
+                          <option>Інше</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="account-field">
+                      <label for="faculty">Факультет / інститут</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-building"></i
+                        ><input id="faculty" name="faculty" type="text" />
+                      </div>
+                    </div>
+                    <div class="account-field account-field--full">
+                      <label for="subject">Тема звернення</label>
+                      <div class="account-input-wrap">
+                        <i class="fa-regular fa-pen-to-square"></i
+                        ><input id="subject" name="subject" required="" type="text" />
+                      </div>
+                    </div>
+                    <div class="account-field account-field--full">
+                      <label for="message">Текст звернення</label>
+                      <div class="account-input-wrap account-textarea-wrap">
+                        <i class="fa-regular fa-message"></i
+                        ><textarea id="message" name="message" required=""></textarea>
+                      </div>
+                    </div>
+                    <div class="account-field account-field--full feedback-file-field">
+                      <label for="file">Додати файл <small>необов’язково</small></label>
+                      <div class="account-file-upload">
+                        <i aria-hidden="true" class="fa-regular fa-folder-open"></i
+                        ><label class="account-file-button" for="file">Обрати файл</label
+                        ><span class="account-file-name" data-empty="Файл не обрано"
+                          >Файл не обрано</span
+                        ><input id="file" name="file" type="file" />
+                      </div>
+                      <small
+                        >За потреби додайте документ або зображення, що стосується звернення.</small
+                      >
+                    </div>
+                    <label class="account-check-row"
+                      ><input id="consent" name="consent" required="" type="checkbox" />
+                      <span
+                        >Погоджуюся з обробкою персональних даних для розгляду мого звернення.</span
+                      ></label
+                    >
+                    <div class="account-actions site-action-group">
+                      <button class="account-btn-primary site-action-button" type="submit">
+                        <i class="fa-regular fa-paper-plane"></i> Надіслати звернення
+                      </button>
+                    </div>
+                  </form>
+                </section>
+              </div>
+              <section class="account-side-stack">
+                <section
+                  class="account-aside-card feedback-help-card unified-info-block unified-info-compact site-info-block secondary-info-block"
+                >
+                  <div class="account-aside-head unified-info-head site-info-head">
+                    <span aria-hidden="true" class="unified-info-icon"
+                      ><i class="fa-regular fa-circle-question"></i></span
+                    ><span class="rz-kicker">Підказка</span>
+                    <h3>Що варто вказати</h3>
+                  </div>
+                  <ul class="account-checklist">
+                    <li>ПІБ вступника та актуальний email для відповіді.</li>
+                    <li>
+                      Рівень вступу, освітню програму або факультет, якщо питання стосується
+                      конкретного напряму.
+                    </li>
+                    <li>Номер заяви чи інші ідентифікатори, якщо вони вже є.</li>
+                  </ul>
+                </section>
+                <section
+                  class="account-aside-card feedback-help-card unified-info-block unified-info-compact site-info-block secondary-info-block"
+                >
+                  <div class="account-aside-head unified-info-head site-info-head">
+                    <span aria-hidden="true" class="unified-info-icon"
+                      ><i class="fa-regular fa-clock"></i></span
+                    ><span class="rz-kicker">Підказка</span>
+                    <h3>Перед надсиланням</h3>
+                  </div>
+                  <p>
+                    Перевірте правильність email і додайте вкладення лише тоді, коли воно допомагає
+                    пояснити звернення.
+                  </p>
+                </section>
+              </section>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button aria-label="Повернутися нагору" data-icon="↑" id="btt" type="button">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="../js/pages/feedback-form.js"></script>
+  </body>
+</html>

@@ -1,0 +1,846 @@
+                                                               
+
+body.open-days-page {
+  --od-red: var(--data-accent, #e01b24);
+  --od-red-dark: var(--data-accent-dark, #b70f17);
+  --od-ink: #17181b;
+  --od-text: #565c66;
+  --od-muted: #858d9b;
+  --od-line: #e5e8ed;
+  --od-head: #f7f7f9;
+}
+
+body.open-days-page .od-content {
+  display: grid;
+  min-width: 0;
+  gap: 24px;
+}
+
+body.open-days-page .od-kicker {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--od-red);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.075em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+body.open-days-page .od-panel,
+body.open-days-page .od-registry {
+  min-width: 0;
+}
+
+body.open-days-page #prep-open-days {
+  overflow: hidden;
+  border: 1px solid var(--od-line);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: none;
+}
+
+body.open-days-page .od-section-head,
+body.open-days-page .od-registry-head {
+  padding: 22px 27px 17px;
+}
+
+body.open-days-page .od-section-head {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 10px;
+  row-gap: 8px;
+}
+
+body.open-days-page .od-section-head .unified-info-icon {
+  grid-column: 1;
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  min-height: 16px;
+  color: var(--od-red);
+}
+
+body.open-days-page .od-section-head .od-kicker {
+  grid-column: 2;
+  margin-bottom: 0;
+}
+
+body.open-days-page #prep-open-days > .od-section-head {
+  display: block;
+  padding: 28px 28px 18px;
+}
+
+body.open-days-page #prep-open-days > .od-step-grid {
+  border-top: 1px solid var(--od-line);
+}
+
+body.open-days-page .od-section-head h2,
+body.open-days-page .od-registry-head h2 {
+  margin: 0;
+  color: var(--od-ink);
+  font-size: clamp(21px, 2.25vw, 29px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+body.open-days-page .od-section-head p,
+body.open-days-page .od-registry-head p {
+  max-width: 900px;
+  margin: 10px 0 0;
+  color: var(--od-text);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+body.open-days-page .od-section-head > h2,
+body.open-days-page .od-section-head > p {
+  grid-column: 1 / -1;
+}
+
+body.open-days-page .od-info-grid,
+body.open-days-page .od-step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+body.open-days-page .od-info-grid article,
+body.open-days-page .od-step-grid article {
+  position: relative;
+  min-width: 0;
+  min-height: 126px;
+  padding: 23px 27px;
+  border-right: 1px solid var(--od-line);
+  background: #fff;
+}
+
+body.open-days-page .od-info-grid article {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-content: start;
+  column-gap: 12px;
+  row-gap: 10px;
+}
+
+body.open-days-page .od-info-grid article:last-child,
+body.open-days-page .od-step-grid article:last-child {
+  border-right: 0;
+}
+
+body.open-days-page .od-info-grid article > i,
+body.open-days-page .od-step-grid article > i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--od-red);
+  font-size: 15px;
+  line-height: 1;
+}
+
+body.open-days-page .od-info-grid article > i {
+  grid-column: 1;
+  grid-row: 1;
+  margin-top: 2px;
+}
+
+body.open-days-page .od-info-grid strong,
+body.open-days-page .od-step-grid strong {
+  display: block;
+  margin: 0 0 9px;
+  color: var(--od-ink);
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+body.open-days-page .od-info-grid p,
+body.open-days-page .od-step-grid p {
+  margin: 0;
+  color: #676d77;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+body.open-days-page .od-info-grid strong,
+body.open-days-page .od-info-grid p {
+  grid-column: 2;
+}
+
+body.open-days-page .od-step-grid article {
+  display: grid;
+  grid-template-columns: 42px 18px minmax(0, 1fr);
+  align-content: start;
+  column-gap: 12px;
+  row-gap: 10px;
+}
+
+body.open-days-page .od-step-grid article > span {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  color: var(--od-red);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+body.open-days-page .od-step-grid article > i {
+  grid-column: 2;
+  grid-row: 1;
+  margin-top: 2px;
+}
+
+body.open-days-page .od-step-grid article > strong,
+body.open-days-page .od-step-grid article > p {
+  grid-column: 3;
+}
+
+                                                                                      
+body.open-days-page .od-registry {
+  padding: 0 26px 26px;
+
+
+}
+
+body.open-days-page .od-registry-head {
+  margin: 0 -26px 0;
+  padding: 31px 26px 20px;
+
+
+}
+
+body.open-days-page .od-filter-card {
+  --ui-filter-cols: 4;
+  grid-template-columns: minmax(200px, 1.3fr) repeat(3, minmax(150px, 1fr));
+  margin-bottom: 36px;
+}
+
+body.open-days-page .od-filter-card .od-search {
+  position: relative;
+}
+
+body.open-days-page .od-filter-card .od-search > i {
+  top: auto !important;
+  bottom: 15px;
+  left: 9px !important;
+  transform: none !important;
+}
+
+body.open-days-page .od-filter-card button > i {
+  order: 0;
+}
+
+body.open-days-page .od-filter-card button > span {
+  order: 1;
+}
+
+body.open-days-page .od-table-toolbar {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 18px;
+  padding: 0 2px;
+
+
+}
+
+body.open-days-page .od-table-toolbar > span {
+  margin: 0;
+  padding: 0;
+
+
+  color: #2d3036;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+body.open-days-page .od-table {
+  min-width: 0;
+
+
+}
+
+body.open-days-page .od-table-head,
+body.open-days-page .od-event-row {
+  display: grid;
+  grid-template-columns:
+    minmax(220px, 2.15fr)
+    minmax(90px, 0.76fr)
+    minmax(76px, 0.6fr)
+    minmax(92px, 0.72fr)
+    minmax(100px, 0.72fr);
+  min-width: 0;
+}
+
+body.open-days-page .od-table-head {
+  min-height: 49px;
+
+
+}
+
+body.open-days-page .od-table-head > span {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+
+  color: #727b8a;
+  font-size: 10.5px;
+  font-weight: 750;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+}
+
+body.open-days-page .od-event-row {
+  min-height: 116px;
+
+
+  transition: background-color 0.16s ease;
+}
+
+body.open-days-page .od-event-row[hidden] {
+  display: none !important;
+}
+
+body.open-days-page .od-col {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  padding: 20px;
+  border-right: 1px solid var(--od-line);
+}
+
+body.open-days-page .od-col:last-child {
+  border-right: 0;
+}
+
+body.open-days-page .od-unit {
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 9px;
+}
+
+body.open-days-page .od-unit h3 {
+  margin: 0;
+  color: var(--od-ink);
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+body.open-days-page .od-unit h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+body.open-days-page .od-unit h3 a:hover,
+body.open-days-page .od-unit h3 a:focus-visible {
+  color: var(--od-red);
+}
+
+body.open-days-page .od-meta {
+  display: grid;
+  gap: 5px;
+}
+
+body.open-days-page .od-detail-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0;
+  color: #727986;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+body.open-days-page .od-detail-line i {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--od-red);
+  font-size: 12px;
+}
+
+body.open-days-page .od-date,
+body.open-days-page .od-format,
+body.open-days-page .od-status,
+body.open-days-page .od-action {
+  justify-content: center;
+  text-align: center;
+}
+
+body.open-days-page .od-date-stack {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+}
+
+body.open-days-page .od-date-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
+body.open-days-page .od-date-chips span {
+  color: var(--od-ink);
+  font-size: 13px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+body.open-days-page .od-date-chips span + span::before {
+  margin-right: 4px;
+  color: var(--od-red);
+  content: "//";
+  font-weight: 500;
+}
+
+body.open-days-page .od-date-year,
+body.open-days-page .od-date-note {
+  color: #858c99;
+  font-size: 11px;
+  font-weight: 550;
+  line-height: 1.4;
+}
+
+body.open-days-page .od-format strong {
+  color: #2c3036;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+body.open-days-page .od-status span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #343840;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+body.open-days-page .od-status i {
+  display: none;
+}
+
+body.open-days-page .od-status span::before {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+  background: #caa20a;
+  content: "";
+}
+
+body.open-days-page .od-status .od-status-pending::before {
+  background: #8b929f;
+}
+
+body.open-days-page .od-action a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0 9px;
+  border-bottom: 1px solid currentColor;
+  color: var(--od-red);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+
+body.open-days-page .od-action a i {
+  display: none;
+}
+
+body.open-days-page .od-action a::after {
+  content: "→";
+  font-size: 16px;
+  line-height: 1;
+  transition: transform 0.16s ease;
+}
+
+body.open-days-page .od-action a:hover,
+body.open-days-page .od-action a:focus-visible {
+  color: var(--od-red-dark);
+}
+
+body.open-days-page .od-action a:hover::after,
+body.open-days-page .od-action a:focus-visible::after {
+  transform: translateX(4px);
+}
+
+html body.site-shell.open-days-page main#content section#open-days-consultation > .ec-commission-card__copy.site-info-head {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+}
+
+html body.site-shell.open-days-page main#content section#open-days-consultation > .ec-commission-card__copy.site-info-head > h2 {
+  max-width: 520px !important;
+  margin: 0 !important;
+}
+
+
+@media (max-width: 1080px) {
+  body.open-days-page .od-filter-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  body.open-days-page .od-info-grid,
+  body.open-days-page .od-step-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.open-days-page .od-info-grid article,
+  body.open-days-page .od-step-grid article {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--od-line);
+  }
+
+  body.open-days-page .od-info-grid article:last-child,
+  body.open-days-page .od-step-grid article:last-child {
+    border-bottom: 0;
+  }
+
+  body.open-days-page .od-table {
+    overflow: visible;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  body.open-days-page .od-table-head {
+    display: none;
+  }
+
+  body.open-days-page .od-table-body {
+    display: grid;
+    gap: 14px;
+  }
+
+  body.open-days-page .od-event-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--od-line);
+    border-radius: var(--data-radius, 11px);
+    box-shadow: var(--data-shadow-soft, 0 6px 20px rgba(26, 31, 41, 0.055));
+  }
+
+  body.open-days-page .od-unit {
+    grid-column: 1 / -1;
+    border-right: 0;
+    border-bottom: 1px solid var(--od-line);
+  }
+
+  body.open-days-page .od-col {
+    min-height: 76px;
+    border-bottom: 1px solid var(--od-line);
+  }
+
+  body.open-days-page .od-status {
+    border-right: 0;
+  }
+
+  body.open-days-page .od-action {
+    grid-column: 1 / -1;
+    min-height: 58px;
+    border: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  body.open-days-page .od-registry {
+    padding-inline: 0;
+  }
+
+  body.open-days-page .od-registry-head {
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+
+  body.open-days-page .od-filter-card {
+    grid-template-columns: 1fr;
+  }
+
+  body.open-days-page .od-event-row {
+    grid-template-columns: 1fr;
+  }
+
+  body.open-days-page .od-unit,
+  body.open-days-page .od-status,
+  body.open-days-page .od-col {
+    grid-column: 1;
+    border-right: 0;
+  }
+
+  body.open-days-page .od-col {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  body.open-days-page .od-date-stack {
+    justify-items: start;
+  }
+
+  body.open-days-page .od-date-chips {
+    justify-content: flex-start;
+  }
+}
+
+                                                                             
+                               
+                                                                             
+                                                                          
+                                                                              
+                                                                
+  
+
+html body.open-days-page.site-shell main#content .od-registry {
+  display: block !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 1px solid #e3ddd8 !important;
+  border-radius: 20px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-registry-head {
+  margin: 0 !important;
+  padding: 28px 40px 20px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #e3ddd8 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-registry-head .od-kicker,
+html body.open-days-page.site-shell main#content .od-registry > .od-registry-head p {
+  display: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-registry-head h2 {
+  margin: 0 !important;
+  color: #211d1b !important;
+  font-size: clamp(24px, 2.4vw, 30px) !important;
+  font-weight: 850 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.04em !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-registry-head h2::after {
+  content: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-filter-card {
+  --ui-filter-cols: 4;
+  display: grid !important;
+  grid-template-columns: minmax(210px, 1.22fr) repeat(3, minmax(150px, 1fr)) !important;
+  align-items: end !important;
+  gap: 24px 28px !important;
+  margin: 0 !important;
+  padding: 22px 40px 28px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-filter-card > .ui-filter-heading {
+  grid-column: 1 / -1 !important;
+  margin: 0 0 2px !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-filter-card > .ui-filter-heading h2 {
+  margin: 0 !important;
+  color: #211d1b !important;
+  font-size: 27px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.025em !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-filter-card > .ui-filter-heading::after {
+  display: block !important;
+  width: 36px !important;
+  height: 3px !important;
+  margin-top: 22px !important;
+  border-radius: 999px !important;
+  background: #c91f2a !important;
+  content: '' !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-filter-card > button {
+  grid-column: 1 / -1 !important;
+  justify-self: start !important;
+  margin-top: -2px !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-table-toolbar {
+  display: flex !important;
+  min-height: 72px !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  margin: 0 !important;
+  padding: 18px 28px !important;
+  border: 0 !important;
+  border-top: 1px solid #e3ddd8 !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-table-toolbar > span {
+  margin: 0 !important;
+  color: #2d2825 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.35 !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry > .od-table {
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: auto !important;
+  border: 0 !important;
+  border-top: 1px solid #dfe3ea !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-table-head,
+html body.open-days-page.site-shell main#content .od-registry .od-event-row {
+  min-width: 840px !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-table-head {
+  min-height: 54px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #dfe3ea !important;
+  border-radius: 0 !important;
+  background: #f5f6f8 !important;
+  box-shadow: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-table-head > span {
+  padding: 0 20px !important;
+  border: 0 !important;
+  color: #737b8b !important;
+  font-size: 10.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.075em !important;
+  text-transform: uppercase !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-event-row {
+  min-height: 112px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #dfe3ea !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-event-row:last-child {
+  border-bottom: 0 !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-event-row:hover {
+  background: #fff !important;
+  transform: none !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-event-row > .od-col {
+  border-right: 0 !important;
+}
+
+html body.open-days-page.site-shell main#content .od-registry .od-empty {
+  margin: 0 !important;
+  padding: 28px !important;
+  border: 0 !important;
+  border-top: 1px solid #dfe3ea !important;
+  background: #fff !important;
+}
+
+@media (max-width: 1080px) {
+  html body.open-days-page.site-shell main#content .od-registry > .od-filter-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 820px) {
+  html body.open-days-page.site-shell main#content .od-registry {
+    border-radius: 14px !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry > .od-registry-head,
+  html body.open-days-page.site-shell main#content .od-registry > .od-filter-card {
+    padding-right: 20px !important;
+    padding-left: 20px !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry > .od-table-toolbar {
+    min-height: 60px !important;
+    padding-right: 20px !important;
+    padding-left: 20px !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry > .od-table {
+    padding: 0 20px 20px !important;
+    overflow: visible !important;
+    border-top: 0 !important;
+    background: #fff !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry .od-table-head {
+    display: none !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry .od-table-body {
+    display: grid !important;
+    gap: 14px !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry .od-event-row {
+    min-width: 0 !important;
+    overflow: hidden !important;
+    border: 1px solid #dfe3ea !important;
+    border-radius: 12px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  html body.open-days-page.site-shell main#content .od-registry > .od-filter-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  html body.open-days-page.site-shell main#content .od-registry > .od-filter-card > button {
+    grid-column: 1 !important;
+  }
+}

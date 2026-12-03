@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 230" role="img" aria-label="Схема розташування корпусів">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#efe4df" stroke-width="1" opacity=".75"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#980d19" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="700" height="230" rx="10" fill="#fffaf7"/>
+  <rect width="700" height="230" fill="url(#grid)" opacity=".9"/>
+  <path d="M42 142 C155 126 216 96 329 84 S510 60 662 38" fill="none" stroke="#e9b7b4" stroke-width="12" stroke-linecap="round" opacity=".48"/>
+  <path d="M118 34 C210 74 265 102 360 122 S528 165 645 196" fill="none" stroke="#d98080" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+  <path d="M214 0 L414 230" stroke="#c5c9c9" stroke-width="22" opacity=".32"/>
+  <path d="M0 44 L230 116 L355 148" stroke="#e4b1ae" stroke-width="8" opacity=".34" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(114 82)"><circle r="13" fill="#fff"/><circle r="7" fill="#b30d1b"/></g>
+    <g transform="translate(317 120)"><circle r="15" fill="#fff"/><circle r="8" fill="#b30d1b"/></g>
+    <g transform="translate(496 96)"><circle r="13" fill="#fff"/><circle r="7" fill="#b30d1b"/></g>
+    <g transform="translate(604 148)"><circle r="13" fill="#fff"/><circle r="7" fill="#b30d1b"/></g>
+  </g>
+  <rect x="0.5" y="0.5" width="699" height="229" rx="9.5" fill="none" stroke="#eadfda"/>
+</svg>

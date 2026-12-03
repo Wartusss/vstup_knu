@@ -1,0 +1,117 @@
+<!doctype html>
+
+<html class="js" lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Пошук на сайті</title>
+    <meta
+      content="Пошук сторінок, документів і розділів сайту вступної кампанії КНУ."
+      name="description"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script src="../js/pages/search-page.js?v=20260716-search-repair-1" defer></script>
+    <script src="../js/main.js?v=20260716-4" type="module"></script>
+    <link href="../css/main.css?v=20260716-search-actions-2" rel="stylesheet" />
+    <link href="../css/pages/search.css?v=20260716-search-repair-1" rel="stylesheet" />
+    <link href="../css/components/route-normalization.css?v=pagination-modern-20260715" rel="stylesheet" />
+    <link href="../css/components/site-shell-behavior.css?v=20260715-table-fix-1" rel="stylesheet" />
+    <link href="../css/components/data-system.css" rel="stylesheet" />
+    <link href="../css/components/registry-blocks.css?v=20260716-3" rel="stylesheet" />
+      <link href="../css/components/sidebar-geometry.css?v=20260715-4" rel="stylesheet" />
+    <link href="../css/components/shared-ui-contract.css?v=20260716-search-button-topline-2" rel="stylesheet" />
+    <link href="../css/components/section-heading-blocks.css?v=20260716-heading-blocks-5" rel="stylesheet" />
+</head>
+  <body class="admissions-layout search-page site-shell">
+    <a class="skip-link" href="#content">Перейти до змісту</a>
+    <site-header></site-header>
+    <main id="content">
+      <section aria-labelledby="page-title" class="page-hero site-page-hero" id="top">
+        <div class="container faq-standard-shell site-hero-shell">
+          <span class="page-kicker">Матеріал</span>
+          <h1 class="page-title" id="page-title">Пошук на сайті</h1>
+          <p>Знайдіть сторінку, документ або потрібний розділ сайту вступної кампанії КНУ.</p>
+        </div>
+      </section>
+      <section class="faq-main-section site-page-main" id="main">
+        <div class="container content-layout faq-standard-layout inner site-layout">
+          <applicant-sidebar></applicant-sidebar>
+          <article class="article-content search-page-content site-content-column">
+            <section
+              class="search-directory-intro unified-info-block site-info-block primary-info-block"
+            >
+              <page-section-header
+                eyebrow="Навігація сайтом"
+                heading-id="search-directory-title"
+                icon="fa-solid fa-magnifying-glass"
+                title="Знайдіть потрібний матеріал"
+              ></page-section-header>
+              <div class="site-info-description">
+                <p>
+                  Введіть назву сторінки, документа або розділу, щоб перейти безпосередньо до
+                  потрібного матеріалу.
+                </p>
+              </div>
+            </section>
+            <section
+              class="site-search"
+              data-site-search=""
+              data-site-search-base="../"
+            >
+              <form class="site-search-form ui-filter-panel" role="search">
+                <label class="site-search-field ui-field" for="site-search-input">
+                  <span class="ui-field-label">Пошуковий запит</span>
+                  <span class="site-search-control ui-search-control">
+                    <input
+                      autocomplete="off"
+                      class="ui-input ui-search-input"
+                      data-site-search-input=""
+                      id="site-search-input"
+                      name="q"
+                      placeholder="Назва сторінки, документа або розділу"
+                      type="search"
+                    />
+                    <i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i>
+                  </span>
+                </label>
+                <button class="site-search-submit" type="submit">
+                  <span>Шукати</span>
+                </button>
+              </form>
+              <p
+                aria-live="polite"
+                class="site-search-status"
+                data-site-search-status=""
+                role="status"
+              >
+                Введіть запит, щоб знайти сторінки та документи.
+              </p>
+              <div
+                aria-label="Результати пошуку"
+                class="site-search-results"
+                data-site-search-results=""
+              >
+                <p class="site-search-results-message ui-empty-state">
+                  Результати пошуку з’являться тут після введення запиту.
+                </p>
+              </div>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+    <site-footer></site-footer>
+    <button aria-label="Повернутися нагору" data-icon="↑" id="btt" type="button">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </body>
+</html>

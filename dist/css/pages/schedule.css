@@ -1,0 +1,115 @@
+                        
+
+body.service-layout .ec-date-range,
+body.service-layout .ec-date-year,
+body.service-layout .ec-schedule-time span {
+  display: block !important;
+}
+
+body.service-layout .ec-schedule-time {
+  display: grid !important;
+  gap: 8px !important;
+  align-items: start !important;
+}
+
+body.service-layout .ec-schedule-time span:first-child {
+  display: block !important;
+  color: var(--service-ink) !important;
+  font-size: 16px !important;
+  font-weight: 850 !important;
+  line-height: 1.18 !important;
+}
+
+body.service-layout .ec-schedule-time span:last-child {
+  display: inline-flex !important;
+  width: fit-content !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 0 12px !important;
+  border-radius: 8px !important;
+  background: var(--service-red) !important;
+  color: #fff !important;
+  font-size: 18px !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  letter-spacing: -0.015em !important;
+}
+
+body.service-layout .ec-schedule-time time {
+  color: inherit !important;
+  font: inherit !important;
+}
+
+.registry-layout .page-hero {
+  min-height: 250px;
+}
+
+.registry-layout .page-hero .container {
+  padding-top: 44px;
+  padding-bottom: 46px;
+}
+
+.registry-layout .page-title {
+  max-width: 940px;
+  font-size: clamp(36px, 5.2vw, 72px);
+  line-height: 1.02;
+}
+
+.registry-layout .page-hero p {
+  max-width: 760px;
+  font-size: 18px;
+}
+
+.registry-layout .filter-empty-state {
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px dashed #d8c4b0;
+  border-radius: 12px;
+  background: #fffaf6;
+  color: #756b65;
+  font-weight: 800;
+}
+
+.article-content h2 {
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.oly2-winner-subject {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--oly2-line);
+  border-radius: 20px;
+  background: linear-gradient(180deg, #fff 0%, #fffaf8 100%);
+  box-shadow: var(--oly2-shadow);
+}
+
+.oly2-winner-subject h3 {
+  margin: 0;
+  color: var(--oly2-ink);
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.08;
+}
+
+.oly2-winner-subject {
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: 0 12px 30px rgba(37, 30, 25, 0.05) !important;
+}
+
+.oly2-winner-list {
+  gap: 18px !important;
+}
+
+@media (max-width: 680px) {
+  .registry-layout .page-title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 640px) {
+  .open-days-page .content-card.article-content {
+    padding: 14px !important;
+  }
+}
